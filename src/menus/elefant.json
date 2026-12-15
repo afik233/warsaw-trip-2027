@@ -1,0 +1,595 @@
+{
+ "placeId": "elefant",
+ "source": "https://derelefant.com/images/menu-der-elefant/derelefant-menu-en-11-2026.pdf",
+ "checked": "2026-12-15",
+ "notes": [
+  "התפריט הראשי מנובמבר 2026 מהאתר. הקינוחים בתפריט נפרד – לבקש מהמלצר (Desserts).",
+  "השף הישראלי – חומוס, חציל בטחינה ותה נענע בתפריט.",
+  "כמעט אין חזיר (רק בייקון כתוספת לבורגר). הרבה פירות ים – מסומנים.",
+  "10% שירות רק לשולחן של 6 ומעלה – אצלנו לא, טיפ כרגיל."
+ ],
+ "sections": [
+  {
+   "he": "בר נא",
+   "en": "Raw bar",
+   "items": [
+    {
+     "he": "צדפת \"המינגוויי\"",
+     "en": "Hemingway's oyster",
+     "local": "Hemingway's Oyster",
+     "desc": "צדפה אחת עם רוטב עגבניות וסלרי",
+     "pln": 23,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "צדפות טריות",
+     "en": "Fresh oysters",
+     "local": "Fresh Oysters",
+     "variants": [
+      {
+       "he": "3 יח'",
+       "pln": 47
+      },
+      {
+       "he": "6 יח'",
+       "pln": 95
+      },
+      {
+       "he": "12 יח'",
+       "pln": 185
+      }
+     ],
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "קרפצ'יו פילה בקר",
+     "en": "Beef tenderloin carpaccio",
+     "local": "Beef Tenderloin Carpaccio",
+     "desc": "80 ג', ויניגרט, רוקט וגרנה פדנו מיושנת",
+     "pln": 59
+    },
+    {
+     "he": "סביצ'ה \"יוקוהמה\"",
+     "en": "Ceviche Yokohama",
+     "local": "Ceviche Yokohama",
+     "desc": "דג נא עם ליים, כוסברה ובצל סגול",
+     "pln": 59,
+     "tags": [
+      "fish"
+     ],
+     "note": "לשאול איזה דג ושאין בו פירות ים"
+    },
+    {
+     "he": "קרפצ'יו תמנון",
+     "en": "Octopus carpaccio",
+     "local": "Octopus Carpaccio",
+     "desc": "שומר, שמן זית, פלפל חריף ועשבי תיבול",
+     "pln": 79,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "טרטר פילה בקר",
+     "en": "Tenderloin tartare",
+     "local": "Tenderloin Tartare",
+     "desc": "150 ג', קצוץ ביד, צלפים ואיולי חזרת",
+     "pln": 59
+    },
+    {
+     "he": "טרטר סלמון",
+     "en": "Salmon tartare",
+     "local": "Salmon Tartare",
+     "desc": "עם אבוקדו, בצל, צ'ילי וויניגרט שומשום",
+     "pln": 65,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "מגש פירות ים \"רויאל\" לשניים",
+     "en": "Fresh seafood mix \"Royal\" for two",
+     "local": "Fresh Seafood Mix Royal",
+     "pln": 390,
+     "tags": [
+      "seafood"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "ראשונות",
+   "en": "Starters",
+   "items": [
+    {
+     "he": "לובסטר רול",
+     "en": "Lobster roll",
+     "local": "Lobster Roll",
+     "desc": "לחמנייה חמאתית עם לובסטר",
+     "pln": 129,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "חומוס ופיתה",
+     "en": "Hummus & pita",
+     "local": "Hummus & Pita",
+     "desc": "חומוס עם טחינה, 2 פיתות",
+     "pln": 39,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "חציל צלוי",
+     "en": "Grilled eggplant",
+     "local": "Grilled Eggplant",
+     "desc": "עם טחינה ועשבי תיבול",
+     "pln": 39,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "הרינג ליטאי",
+     "en": "Lithuanian herring",
+     "local": "Lithuanian Herring",
+     "desc": "עם קרם חזרת וסלט תפוחי אדמה",
+     "pln": 45,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "פטה כבד עוף ואווז",
+     "en": "Chicken and goose liver pâté",
+     "local": "Chicken and Goose Liver Pâté",
+     "desc": "עם בצל מקורמל ובריוש קלוי",
+     "pln": 39
+    },
+    {
+     "he": "מח עצם",
+     "en": "Bone marrow",
+     "local": "Bone Marrow",
+     "desc": "עם שום וריבת בצל סגול",
+     "pln": 49
+    },
+    {
+     "he": "רביולי ריקוטה",
+     "en": "Ravioli with ricotta",
+     "local": "Ravioli with Ricotta",
+     "desc": "5 יח', תרד, רוטב חמאה וגרנה פדנו",
+     "pln": 49,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "קלמרי פריך",
+     "en": "Crispy calamari",
+     "local": "Crispy Calamari",
+     "desc": "עם איולי לימון וסלסת עגבניות",
+     "pln": 57,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "תמנון צלוי",
+     "en": "Grilled octopus",
+     "local": "Grilled Octopus",
+     "desc": "רוטב רומסקו, שעועית ירוקה ושקדים",
+     "pln": 129,
+     "tags": [
+      "seafood"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "מרקים",
+   "en": "Soups",
+   "items": [
+    {
+     "he": "מרק עוף פולני",
+     "en": "Polish chicken broth",
+     "local": "Polish Chicken Broth",
+     "desc": "עם ליבסטיק",
+     "pln": 29
+    },
+    {
+     "he": "מרק בצל צרפתי",
+     "en": "French onion soup",
+     "local": "French Onion Soup",
+     "desc": "עם גבינת אמנטל",
+     "pln": 36,
+     "tags": [
+      "veg"
+     ],
+     "note": "בדרך כלל על ציר בקר – לא צמחוני באמת"
+    },
+    {
+     "he": "מרק דגים בזעפרן",
+     "en": "Fish soup with saffron",
+     "local": "Fish Soup with Saffron",
+     "pln": 47,
+     "tags": [
+      "fish"
+     ],
+     "note": "לשאול שאין בו פירות ים (bez owoców morza)"
+    }
+   ]
+  },
+  {
+   "he": "סלטים",
+   "en": "Salads",
+   "items": [
+    {
+     "he": "סלט יווני",
+     "en": "Greek salad",
+     "local": "Greek Salad",
+     "desc": "עגבנייה, מלפפון, בצל סגול, זיתים וגבינה לבנה",
+     "pln": 45,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "סלט פורט סעיד",
+     "en": "Port Said salad",
+     "local": "Port Said Salad",
+     "desc": "עם עוף בגריל או פילה בקר – לבחירה",
+     "pln": 59
+    },
+    {
+     "he": "חסה רומית צלויה",
+     "en": "Light grilled romaine",
+     "local": "Grilled Romaine Lettuce",
+     "desc": "רוטב טונאטו (טונה), גרנה פדנו ופנקו",
+     "pln": 39,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סלט שופסקה",
+     "en": "Shopska salad",
+     "local": "Shopska Salad",
+     "desc": "סלט בולגרי: עגבנייה, מלפפון, פלפל וגבינה",
+     "pln": 25,
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "קלאסיקה פולנית",
+   "en": "Polish classics",
+   "items": [
+    {
+     "he": "דה-וולאי",
+     "en": "De volaille (chicken Kyiv)",
+     "local": "De Volaille",
+     "desc": "חזה עוף ממולא חמאה, פירה ואפונה",
+     "pln": 63
+    },
+    {
+     "he": "ברווז קונפי",
+     "en": "Duck confit",
+     "local": "Duck Confit",
+     "desc": "כרוב אדום, פירה, אגס ורוטב דמי-גלאס",
+     "pln": 75
+    }
+   ]
+  },
+  {
+   "he": "בורגרים וסטייקים",
+   "en": "Steaks & burgers",
+   "note": "הבורגרים בלחמניית הוקאידו. תוספת חינם לבחירה: גבינה, בייקון, ביצת עין או בצל צלוי – לאמא ונועם לא לבחור בייקון.",
+   "items": [
+    {
+     "he": "בורגר קלאסי",
+     "en": "Classic burger",
+     "local": "Classic Brgr",
+     "desc": "בקר טחון עם איולי דיז'ון",
+     "pln": 49
+    },
+    {
+     "he": "בורגר טלה",
+     "en": "Lamb burger",
+     "local": "Lamb Brgr",
+     "desc": "בקר וטלה, רוקט, בצל, עגבנייה וצזיקי",
+     "pln": 59
+    },
+    {
+     "he": "בורגר כמהין",
+     "en": "Truffle burger",
+     "local": "Truffle Brgr",
+     "desc": "פטריות, בצל סגול, חמוץ ואיולי כמהין",
+     "pln": 53
+    },
+    {
+     "he": "בורגר כפול",
+     "en": "Double burger",
+     "local": "Double Brgr",
+     "desc": "קציצה כפולה עם איולי דיז'ון",
+     "pln": 65
+    },
+    {
+     "he": "שדרוג לאנגוס 100%",
+     "en": "Upgrade to 100% Angus beef",
+     "local": "100% Angus Beef",
+     "pln": 12
+    },
+    {
+     "he": "פילה מיניון",
+     "en": "Filet mignon",
+     "local": "Filet Mignon",
+     "desc": "200 ג'",
+     "pln": 139
+    },
+    {
+     "he": "סטייק ניו יורק",
+     "en": "New York strip steak",
+     "local": "New York Strip Steak",
+     "desc": "250 ג', מיושן 40 יום לפחות",
+     "pln": 139
+    },
+    {
+     "he": "אנטריקוט",
+     "en": "Rib-eye steak",
+     "local": "Rib-Eye Steak",
+     "desc": "300 ג', מיושן 40 יום לפחות",
+     "pln": 249
+    },
+    {
+     "he": "פורטרהאוס",
+     "en": "Porterhouse steak",
+     "local": "Porterhouse Steak",
+     "desc": "500 ג', יישון יבש 4–6 שבועות",
+     "pln": 269
+    },
+    {
+     "he": "רוטב לבחירה",
+     "en": "Sauce",
+     "local": "Sauce",
+     "desc": "יין אדום ושאלוט / קוניאק ופלפל / צ'ימיצ'ורי",
+     "pln": 13
+    },
+    {
+     "he": "רוטב ברביקיו שמכינים ליד השולחן",
+     "en": "BBQ sauce prepared at your table",
+     "local": "BBQ Sauce",
+     "pln": 18
+    },
+    {
+     "he": "צלעות טלה",
+     "en": "Lamb chops",
+     "local": "Lamb Chops",
+     "desc": "4 יח' על העצם, עם צזיקי",
+     "pln": 169
+    }
+   ]
+  },
+  {
+   "he": "מן הים",
+   "en": "From the sea",
+   "items": [
+    {
+     "he": "לברק אפוי",
+     "en": "Oven-baked sea bass",
+     "local": "Oven-baked Sea Bass",
+     "desc": "עם רוטב עגבניות וצ'ילי ירוק",
+     "pln": 109,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "שרימפס",
+     "en": "Shrimps",
+     "local": "Shrimps",
+     "desc": "6 יח', ברוסקטה, רוטב חמאה, יין ושום",
+     "pln": 85,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "סלמון מטוגן",
+     "en": "Fried salmon",
+     "local": "Fried Salmon",
+     "desc": "ירקות ירוקים, פירה בטטה ורוטב בר בלאן",
+     "pln": 89,
+     "tags": [
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "צמחוני",
+   "en": "Vege",
+   "items": [
+    {
+     "he": "בורגר צמחוני",
+     "en": "Veggie burger",
+     "local": "Veggie Brgr",
+     "desc": "בורגר סויה, גבינה טבעונית ואיולי דיז'ון",
+     "pln": 49,
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "תוספות",
+   "en": "Extras",
+   "items": [
+    {
+     "he": "חמוצים",
+     "en": "Pickles",
+     "local": "Dr Fischer's Pickles",
+     "pln": 18,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "פירה",
+     "en": "Mashed potatoes",
+     "local": "Mashed Potatoes",
+     "pln": 12,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "סלט ירוק",
+     "en": "Green salad",
+     "local": "Green Salad",
+     "pln": 12,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "תרד בשום ושמן זית",
+     "en": "Spinach with garlic",
+     "local": "Spinach with Garlic",
+     "pln": 19,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "צ'יפס",
+     "en": "French fries",
+     "local": "French Fries",
+     "pln": 13,
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "שתייה וקפה",
+   "en": "Drinks & coffee",
+   "items": [
+    {
+     "he": "מיץ תפוזים סחוט",
+     "en": "Fresh orange juice",
+     "local": "Orange Juice",
+     "desc": "300 מ\"ל",
+     "pln": 23
+    },
+    {
+     "he": "לימונדה ביתית",
+     "en": "Homemade lemonade",
+     "local": "Homemade Lemonade",
+     "desc": "300 מ\"ל",
+     "pln": 21
+    },
+    {
+     "he": "תה קר ביתי",
+     "en": "Fresh iced tea",
+     "local": "Fresh Ice Tea",
+     "desc": "ארל גריי או לבן",
+     "pln": 18
+    },
+    {
+     "he": "מים רגילים / מוגזים",
+     "en": "Still / sparkling water",
+     "local": "Water",
+     "variants": [
+      {
+       "he": "330 מ\"ל",
+       "pln": 13
+      },
+      {
+       "he": "750 מ\"ל",
+       "pln": 23
+      }
+     ]
+    },
+    {
+     "he": "טוניק / ספרייט",
+     "en": "Tonic / Sprite",
+     "local": "Tonic / Sprite",
+     "pln": 13
+    },
+    {
+     "he": "אספרסו",
+     "en": "Espresso",
+     "local": "Espresso",
+     "pln": 15
+    },
+    {
+     "he": "אמריקנו",
+     "en": "Americano",
+     "local": "Americano",
+     "pln": 19
+    },
+    {
+     "he": "קפוצ'ינו",
+     "en": "Cappuccino",
+     "local": "Cappuccino",
+     "pln": 23
+    },
+    {
+     "he": "לאטה",
+     "en": "Latte",
+     "local": "Latte",
+     "pln": 23
+    },
+    {
+     "he": "תה נענע",
+     "en": "Nana tea (black tea with fresh mint)",
+     "local": "Tea Nana",
+     "pln": 19
+    },
+    {
+     "he": "תה בקנקן",
+     "en": "Tea in a teapot",
+     "local": "Tea in the Teapot",
+     "pln": 23
+    },
+    {
+     "he": "יין הבית – גרינר וולטלינר (כוס)",
+     "en": "House wine Grüner Veltliner (1/8 l)",
+     "local": "Grüner Veltliner",
+     "pln": 21,
+     "tags": [
+      "alcohol"
+     ]
+    },
+    {
+     "he": "בירה מהחבית",
+     "en": "Draught beer",
+     "local": "Golden Wheat 0.5 l",
+     "pln": 25,
+     "tags": [
+      "alcohol"
+     ]
+    },
+    {
+     "he": "אפרול שפריץ",
+     "en": "Aperol spritz",
+     "local": "Aperol Spritz",
+     "pln": 45,
+     "tags": [
+      "alcohol"
+     ]
+    }
+   ]
+  }
+ ]
+}

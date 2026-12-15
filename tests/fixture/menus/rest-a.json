@@ -1,0 +1,18 @@
+{
+  "placeId": "rest-a",
+  "source": "https://example.com/menu.pdf",
+  "checked": "2026-12-15",
+  "notes": ["דמה: 12% שירות לשולחן של 6 ומעלה"],
+  "sections": [
+    { "he": "ראשונות", "en": "Starters", "items": [
+      { "he": "מרק עוף", "en": "Chicken soup", "local": "Rosół", "desc": "מרק עוף צלול עם אטריות", "pln": 29 },
+      { "he": "שרימפס בחמאה", "en": "Butter shrimps", "desc": "שרימפס בחמאת שום", "pln": 52, "tags": ["seafood"] },
+      { "he": "צדפות טריות", "en": "Fresh oysters", "desc": "עם לימון", "variants": [{ "he": "3 יח'", "pln": 47 }, { "he": "6 יח'", "pln": 95 }], "tags": ["seafood"] }
+    ]},
+    { "he": "עיקריות", "en": "Mains", "items": [
+      { "he": "קרבונרה", "en": "Spaghetti carbonara", "desc": "עם גואנצ'לה (לחי חזיר)", "pln": 48, "tags": ["pork"], "note": "אפשר לבקש בלי גואנצ'לה" },
+      { "he": "סלמון צלוי", "en": "Grilled salmon", "desc": "עם פירה", "pln": 89, "tags": ["fish"] },
+      { "he": "פירוגי תפוחי אדמה וגבינה", "en": "Ruskie dumplings", "local": "Pierogi ruskie", "desc": "8 יחידות", "pln": 39, "tags": ["veg"] }
+    ]}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "placeId": "hood",
+  "source": "https://hood.choiceqr.com/",
+  "checked": "2026-12-15",
+  "notes": [
+    "תפריט בוקר 9:00–16:00. תפריט ערב מ-13:00 (קרפצ'יו וקרודו רק מ-16:00).",
+    "\"פרושוטו קוטו\" (prosciutto cotto) = נקניק חזיר מבושל – לאפיק בלבד.",
+    "דמי שירות 10% רק לקבוצות של 6 ומעלה – אצלנו אין.",
+    "תפריט השתייה לא מופיע כאן."
+  ],
+  "sections": [
+    { "he": "ארוחות בוקר", "en": "Breakfast (9:00–16:00)", "items": [
+      { "he": "ארוחת בוקר עם פרושוטו קוטו וגבינה", "en": "Breakfast with prosciutto cotto & cheese", "local": "Śniadanie z szynką prosciutto cotto i serem", "desc": "ביצים רכות, לחם מחמצת, חמאה וריבת אוכמניות", "pln": 46, "tags": ["pork"] },
+      { "he": "ארוחת בוקר עם סלמון ואבוקדו", "en": "Breakfast with salmon & avocado", "local": "Śniadanie z łososiem i awokado", "desc": "סלמון במליחה קלה, ביצים רכות, אבוקדו, לחם מחמצת, חמאה מוקצפת ורוטב הולנדז", "pln": 56, "tags": ["fish"] },
+      { "he": "ארוחת בוקר עם חומוס, פלפל קלוי וסטרצ'טלה", "en": "Breakfast with hummus, sweet pepper & stracciatella", "local": "Śniadanie z hummusem, słodką papryką i stracciatellą", "desc": "רוטב אונאגי (מתוק-סויה), ביצים רכות, לחם מחמצת, חמאה וריבה", "pln": 48, "tags": ["veg"] },
+      { "he": "ביצים עלומות בסגנון אסייתי עם לבנה", "en": "Asian-style poached eggs with labneh", "local": "Jajka w koszulkach po azjatycku z labneh", "desc": "שעועית מותססת בשמן צ'ילי, מלפפון ולחם", "pln": 48, "tags": ["veg", "spicy"] },
+      { "he": "טוסט רוסטביף", "en": "Roast beef toast", "local": "Tost z rostbefem", "desc": "לחם מחמצת, מיונז ביתי וצ'דר", "pln": 56 },
+      { "he": "קרוק מאדאם", "en": "Croque madame", "local": "Croque madam", "desc": "לחם הוקאידו, רוטב בצל לבן, ריבת בצל, רוסטביף וצ'דר", "pln": 48 },
+      { "he": "טוסט אבוקדו", "en": "Avocado toast (+ salmon or shrimp)", "local": "Awokado tost", "desc": "לחם מחמצת מלא, אבוקדו ועגבניות שרי. אפשר להוסיף סלמון או שרימפס", "pln": 38, "tags": ["veg"], "seafoodChecked": true, "note": "התוספת – לבחור סלמון, לא שרימפס (krewetka)" },
+      { "he": "טוסט ביצים מקושקשות", "en": "Scrambled egg toast (+ ham / salmon / shrimp)", "local": "Scramble tost", "desc": "לחם הוקאידו וביצים מקושקשות. תוספת לבחירה: פרושוטו קוטו, סלמון או שרימפס", "pln": 38, "tags": ["veg"], "porkChecked": true, "seafoodChecked": true, "note": "לאמא ונועם: בלי תוספת או עם סלמון" },
+      { "he": "טוסט בנדיקט עם סלמון", "en": "Eggs Benedict toast with salmon", "local": "Tost Benedykta z łososiem", "desc": "לחם הוקאידו, קרם אבוקדו, סלמון, ביצה עלומה, קוויאר ורוטב הולנדז", "pln": 54, "tags": ["fish"] },
+      { "he": "טוסט טונה ואבוקדו", "en": "Tuna & avocado toast", "local": "Tost z tuńczykiem i awokado", "desc": "ממרח ביצים וטונה עם אבוקדו", "pln": 42, "tags": ["fish"] },
+      { "he": "דייסת שיבולת שועל מלוחה עם רוסטביף", "en": "Savory oatmeal with roast beef", "local": "Owsianka z rostbefem", "desc": "דייסה על ציר עם פרמזן, רוסטביף וביצה", "pln": 42 },
+      { "he": "דייסת שיבולת שועל מלוחה עם שרימפס", "en": "Savory oatmeal with shrimp", "local": "Owsianka z krewetkami", "desc": "דייסה על ציר עם שרימפס ועשבי תיבול", "pln": 48, "tags": ["seafood"] },
+      { "he": "קרפ סוזט", "en": "Crêpes Suzette", "local": "Naleśniki Crêpes Suzette", "desc": "קרפים דקים ברוטב חמאה-תפוזים עם קרם טירמיסו", "pln": 42, "tags": ["veg"] },
+      { "he": "קערת יוגורט ופירות", "en": "Sweet bowl with seasonal fruit", "local": "Słodki bowl z sezonowymi owocami", "desc": "יוגורט, גרנולה, קומפוט דובדבנים וקליפת ליים", "pln": 38, "tags": ["veg"] },
+      { "he": "סירניקי (לביבות גבינה)", "en": "Syrniki (cottage cheese pancakes)", "local": "Syrniki", "desc": "עם שמנת וקומפוט דובדבנים וטרגון", "pln": 38, "tags": ["veg"] },
+      { "he": "מרק בקר בסגנון אסייתי", "en": "Asian-style beef broth", "local": "Bulion wołowy w stylu azjatyckim", "desc": "ציר בקר עם ביצה, סלרי, תרד, כרישה, פטריות אנוקי ורוסטביף", "pln": 38 }
+    ]},
+    { "he": "ראשונות (מ-13:00)", "en": "Starters (from 13:00)", "items": [
+      { "he": "פלטת אנטיפסטי", "en": "Antipasti", "local": "Antipasti", "desc": "גבינה מיושנת ופרושוטו קרודו, זיתים, צלפים, עגבניות מיובשות, שקדים, פירות, גריסיני ודבש", "pln": 69, "tags": ["pork"] },
+      { "he": "קרפצ'יו", "en": "Beef carpaccio", "local": "Carpaccio wołowe", "desc": "פילה עגל, רוטב קיסר, צלפים ורוקולה. רק מ-16:00", "pln": 59, "porkChecked": true, "note": "רוטב קיסר בדרך כלל עם אנשובי (דג)" },
+      { "he": "טרטר בקר", "en": "Beef tartare", "local": "Tatar wołowy", "desc": "צלפים, רוטב טרטר, ביצה, שאלוט ונבטים", "pln": 54 },
+      { "he": "ויטלו טונאטו", "en": "Vitello tonnato", "local": "Vitello Tonnato", "desc": "פרוסות עגל דקות ברוטב טונה עם צלפים ואנשובי", "pln": 48, "tags": ["fish"] },
+      { "he": "קרודו סלמון", "en": "Salmon crudo", "local": "Crudo z łososia", "desc": "סלמון נא, רוטב חריף, קומקווט וקוויאר. רק מ-16:00", "pln": 56, "tags": ["fish", "spicy"] },
+      { "he": "סטרצ'טלה עם פלפל קלוי", "en": "Stracciatella with roasted pepper", "local": "Stracciatella z pieczoną papryką", "desc": "רוטב אונאגי, פוריקקה, שמן זית ולחם מחמצת", "pln": 42, "tags": ["veg"] },
+      { "he": "פטה כבד עוף", "en": "Chicken liver pâté", "local": "Pasztet z wątróbki drobiowej", "desc": "עם ריבת דומדמניות", "pln": 34 },
+      { "he": "זיתים (100 ג')", "en": "Olives (100 g)", "local": "Oliwki", "pln": 16, "tags": ["vegan"] }
+    ]},
+    { "he": "עיקריות (מ-13:00)", "en": "Mains (from 13:00)", "items": [
+      { "he": "לחיי עגל", "en": "Veal cheeks", "local": "Policzki cielęce", "desc": "עם פירה ורוטב דמי-גלאס כמהין", "pln": 64 },
+      { "he": "סטייק סלמון", "en": "Salmon steak", "local": "Stek z łososia", "desc": "עם ברוקולי, כרובית ורוטב מיסו קרמי", "pln": 66, "tags": ["fish"] },
+      { "he": "פסטה פטריות יער וכמהין", "en": "Wild mushroom & truffle pasta", "local": "Pasta z leśnymi grzybami i truflami", "desc": "פסטה ברוטב שמנת", "pln": 48, "tags": ["veg"] },
+      { "he": "ריזוטו זעפרן ושרימפס", "en": "Saffron risotto with shrimp", "local": "Risotto z szafranem i krewetkami", "pln": 56, "tags": ["seafood"] },
+      { "he": "סלט סטרצ'טלה ועגבניות", "en": "Stracciatella & tomato salad", "local": "Sałatka ze stracciatellą i pomidorami", "pln": 46, "tags": ["veg"] },
+      { "he": "סלט קיסר עם עוף", "en": "Caesar salad with chicken", "local": "Cezar z kurczakiem", "desc": "חזה עוף סו-ויד", "pln": 52 },
+      { "he": "סלט קיסר עם שרימפס", "en": "Caesar salad with shrimp", "local": "Cezar z krewetkami", "pln": 56, "tags": ["seafood"] },
+      { "he": "קערת עוף", "en": "Chicken bowl", "local": "Bowl z kurczakiem", "desc": "חזה עוף סו-ויד, קינואה, אבוקדו, מלפפון, בצל כבוש, רוטב שומשום, רוקולה, זרעים ובצל קריספי", "pln": 54 },
+      { "he": "קערת שרימפס", "en": "Shrimp bowl", "local": "Bowl z krewetkami", "desc": "שרימפס מטוגנים, קינואה, אבוקדו ורוטב שומשום", "pln": 58, "tags": ["seafood"] },
+      { "he": "קערת סלמון", "en": "Salmon bowl", "local": "Bowl z łososiem", "desc": "סלמון במליחה קלה, קינואה, אבוקדו ורוטב שומשום", "pln": 56, "tags": ["fish"] }
+    ]},
+    { "he": "קינוחים ומאפים", "en": "Desserts & pastries", "items": [
+      { "he": "עוגת גבינה סן סבסטיאן", "en": "San Sebastián cheesecake", "local": "San Sebastián Cheesecake", "pln": 32, "tags": ["veg"] },
+      { "he": "בראוניז עם קרם טירמיסו", "en": "Brownie with tiramisu cream", "local": "Brownie z kremem tiramisu", "desc": "עם אגוזי מיסו וקפה טחון", "pln": 32, "tags": ["veg"] },
+      { "he": "גלידה Mr.Pops", "en": "Mr.Pops ice cream", "local": "Lody Mr.Pops", "pln": 20, "tags": ["veg"] },
+      { "he": "קרואסון", "en": "Croissant", "local": "Croissant", "desc": "חמאה, שקדים, פטל או מנגו – לבחירה", "pln": 16, "tags": ["veg"] },
+      { "he": "לחמניית פרג", "en": "Poppy seed bun", "local": "Bułka makowa", "pln": 22, "tags": ["veg"] },
+      { "he": "מאפה הל", "en": "Cardamom bun", "local": "Cardamonka", "pln": 20, "tags": ["veg"] },
+      { "he": "מאפה שוקולד", "en": "Chocolate bun", "local": "Czekoladówka", "pln": 20, "tags": ["veg"] },
+      { "he": "קראפין 3 חלבים", "en": "Tres leches cruffin", "local": "Cruffin 3 mleka", "pln": 22, "tags": ["veg"] }
+    ]}
+  ]
+}

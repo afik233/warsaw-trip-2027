@@ -1,0 +1,106 @@
+{
+  "placeId": "paros",
+  "source": "https://paros-restauracja.pl/wp-content/uploads/2026/10/PAROS-MENU-PL.pdf",
+  "checked": "2026-12-15",
+  "notes": [
+    "טברנה יוונית – הרבה מנות דגים, צמחוניות ובשר בקר/טלה/עוף. רוב החזיר מסומן בבירור (hirino = חזיר).",
+    "דמי שירות לא כלולים; 10% רק לקבוצות של 6 ומעלה.",
+    "תפריט שתייה מלא בתפריט המקורי – כאן רק שתייה קלה וקפה."
+  ],
+  "sections": [
+    { "he": "מארזי השף לשניים (כולל קנקן יין 0.5 ל')", "en": "Chef's sets for two (incl. 0.5 l wine carafe)", "items": [
+      { "he": "מארז \"פארוס\"", "en": "PAROS set", "local": "Zestaw PAROS", "desc": "צזיקי ופיתה, סלט יווני, חלומי, גירוס, מוסקה ובקלאווה", "pln": 230, "porkChecked": true, "note": "הגירוס – לבקש מעוף (z kurczaka). אז מתאים לכולם" },
+      { "he": "מארז \"מיקונוס\"", "en": "MYKONOS set", "local": "Zestaw MYKONOS", "desc": "טרמה ופיתה, סלט יווני, פילה לברק, שרימפס סגנאקי, קלמרי מטוגן ותמנון בגריל", "pln": 280, "tags": ["fish", "seafood"] }
+    ]},
+    { "he": "מרקים", "en": "Soups", "items": [
+      { "he": "מרק היום", "en": "Soup of the day", "local": "Zupa dnia", "desc": "לשאול את המלצר מה יש היום", "pln": 18, "note": "לשאול אם יש חזיר או פירות ים" },
+      { "he": "פאקס – מרק עדשים יווני", "en": "Fakes – Greek lentil soup", "local": "Fakes", "desc": "עדשים, עגבניות, שום וגזר, עם פטה וזיתים", "pln": 24, "tags": ["veg"] },
+      { "he": "מרק דגים", "en": "Fish soup", "local": "Psarosoupa", "desc": "מרק שמנת עם בקלה, קלמרי ושרימפס", "pln": 45, "tags": ["fish", "seafood"] }
+    ]},
+    { "he": "ראשונות קרות", "en": "Cold starters", "items": [
+      { "he": "טירוקפטרי – ממרח פטה חריף", "en": "Tyrokafteri – spicy feta dip", "local": "Tyrokafteri", "desc": "עם פפריקה ושמן זית, מוגש עם פיתה", "pln": 24, "tags": ["veg", "spicy"] },
+      { "he": "טרמה – ממרח ביצי בקלה", "en": "Taramas – cod roe dip with pita", "local": "Taramas me pita", "pln": 24, "tags": ["fish"] },
+      { "he": "צזיקי", "en": "Tzatziki", "local": "Tzatziki", "desc": "יוגורט יווני, מלפפון, שום ושמיר, עם פיתה", "pln": 24, "tags": ["veg"] },
+      { "he": "חומוס", "en": "Hummus", "local": "Humus", "desc": "עם טחינה, שמן זית ושום, מוגש עם פיתה", "pln": 26, "tags": ["vegan"] },
+      { "he": "דולמדס – עלי גפן ממולאים", "en": "Dolmadakia – stuffed vine leaves", "local": "Dolmadakia", "desc": "אורז ועשבים, עם רוטב יוגורט-לימון", "pln": 28, "tags": ["veg"] },
+      { "he": "סלט שרימפס", "en": "Shrimp salad", "local": "Garidosalata", "desc": "שרימפס עם סלרי כבוש, ליים, צ'ילי, מיונז ושמן כמהין", "pln": 35, "tags": ["seafood"] },
+      { "he": "עגבנייה עם גבינת מנורי", "en": "Tomato with manouri cheese", "local": "Tomata me manouri", "desc": "פיסטוקים, רוקולה ושמן בזיליקום", "pln": 38, "tags": ["veg"] },
+      { "he": "טרטר בקר", "en": "Beef tartare", "local": "Tatar", "desc": "חלמון, בצל, מלפפון חמוץ, צלפים, פרמזן ובגט", "pln": 48 },
+      { "he": "מזה לשניים", "en": "Meze for two", "local": "Meze dla 2 os.", "desc": "דולמדס, צזיקי, זיתים, פלפלי פדרון, טירוקפטרי, סלט שרימפס, דגיגים כבושים, גבינת גרביירה וחומוס", "pln": 85, "tags": ["fish", "seafood"], "note": "לבקש בלי סלט השרימפס (bez garidosalaty)" }
+    ]},
+    { "he": "ראשונות חמות", "en": "Hot starters", "items": [
+      { "he": "ספנקופיטה – משולשי בצק פילו תרד ופטה", "en": "Spanakotyropitakia – spinach & feta filo", "local": "Spanakotyropitakia", "pln": 28, "tags": ["veg"] },
+      { "he": "לביבות קישוא", "en": "Zucchini fritters", "local": "Kolokithokeftedes", "desc": "קישוא, פטה, חלומי ועשבים, עם צזיקי", "pln": 28, "tags": ["veg"] },
+      { "he": "צ'יפס קישוא", "en": "Fried zucchini chips", "local": "Kolokithakia tiganita", "desc": "עם צזיקי", "pln": 28, "tags": ["veg"] },
+      { "he": "קציצות בקר", "en": "Keftedakia – beef meatballs", "local": "Keftedakia", "desc": "עם שום ונענע, מוגש עם צזיקי", "pln": 30 },
+      { "he": "דגיגים מטוגנים", "en": "Fried Aegean sprats", "local": "Gavros tiganitos", "desc": "עם טרמה ולימון", "pln": 30, "tags": ["fish"] },
+      { "he": "חלומי בגריל", "en": "Grilled halloumi", "local": "Halloumi", "desc": "עם רוקולה, פיתה ושמן בזיליקום", "pln": 36, "tags": ["veg"] },
+      { "he": "פטה אפויה", "en": "Baked feta", "local": "Feta psiti", "desc": "עם עגבנייה, פלפל ושום", "pln": 36, "tags": ["veg"] },
+      { "he": "שרימפס סגנאקי", "en": "Shrimp saganaki", "local": "Garides saganaki", "desc": "ברוטב עגבניות חריף קלות עם שום ופטה", "pln": 47, "tags": ["seafood", "spicy"] },
+      { "he": "שרימפס בשום", "en": "Garlic shrimp", "local": "Garides me skordo", "desc": "ביין לבן, חמאה, שום וצ'ילי", "pln": 47, "tags": ["seafood", "alcohol"] },
+      { "he": "קלמרי מטוגן", "en": "Fried calamari", "local": "Kalamarakia tiganita", "desc": "עם טרמה ולימון", "pln": 48, "tags": ["seafood"] },
+      { "he": "תמנון קטן בגריל", "en": "Grilled baby octopus", "local": "Oktapodaki scharas", "desc": "עם רוטב שמן זית-לימון ותפוחי אדמה", "pln": 48, "tags": ["seafood"] },
+      { "he": "פיקיליה – מגש ראשונות חמות לשניים", "en": "Pikilia – hot meze platter for two", "local": "Pikilia (dla 2 osób)", "desc": "ספנקופיטה, קציצות, נקניק קפריסאי, חלומי, לביבות קישוא, שרימפס, צזיקי ופיתה", "pln": 88, "tags": ["pork", "seafood"] },
+      { "he": "פיתה יוונית", "en": "Greek pita", "local": "Grecka pita", "pln": 8, "tags": ["vegan"] }
+    ]},
+    { "he": "סלטים", "en": "Salads", "items": [
+      { "he": "סלט יווני", "en": "Horiatiki – Greek salad", "local": "Horiatiki", "desc": "עגבניות, מלפפון, פלפל, פטה, צלפים, בצל וזיתי קלמטה", "pln": 45, "tags": ["veg"] },
+      { "he": "סלט קפריסאי", "en": "Kypros salad", "local": "Kypros", "desc": "חסה רומית, רוקולה, אבוקדו, שרי, חלומי ורימון בוויניגרט דבש", "pln": 45, "tags": ["veg"] },
+      { "he": "סלט פירות ים", "en": "Triena seafood salad", "local": "Triena", "desc": "תמנון, קלמרי ושרימפס כבושים עם עלים ושרי", "pln": 54, "tags": ["seafood"] },
+      { "he": "תוספת לסלט: עוף בגריל 100 ג'", "en": "Add grilled chicken 100 g", "local": "Grillowany kurczak", "pln": 18 },
+      { "he": "תוספת לסלט: 4 שרימפס", "en": "Add 4 fried shrimp", "local": "Krewetki smażone", "pln": 22, "tags": ["seafood"] }
+    ]},
+    { "he": "דגים ופירות ים", "en": "Fish & seafood", "items": [
+      { "he": "אורזו עם שרימפס", "en": "Orzo with shrimp", "local": "Orzotto me garides", "desc": "ברוטב עגבניות שמנת עם פרמזן", "pln": 62, "tags": ["seafood"] },
+      { "he": "סלמון בגריל", "en": "Grilled salmon", "local": "Solomos scharas", "desc": "עם אורז וירקות", "pln": 65, "tags": ["fish"] },
+      { "he": "בקלה ספצ'וטה", "en": "Cod spetsiota", "local": "Bakaliaros spetsiota", "desc": "פילה בקלה ברוטב עגבניות, בצל ושום, עם ירקות ותפו\"א", "pln": 68, "tags": ["fish"] },
+      { "he": "טליאטלה פירות ים", "en": "Seafood tagliatelle", "local": "Tagliatelle me thalassina", "desc": "שרימפס, תמנון וקלמרי ברוטב עגבניות שמנת", "pln": 72, "tags": ["seafood"] },
+      { "he": "שרימפס בגריל", "en": "Grilled shrimp", "local": "Garides scharas", "desc": "עם אורז וירקות", "pln": 78, "tags": ["seafood"] },
+      { "he": "דניס בגריל", "en": "Grilled sea bream", "local": "Tsipoura scharas", "desc": "עם תפו\"א, ירקות ורוטב שמן זית-לימון", "pln": 85, "tags": ["fish"] },
+      { "he": "פילה לברק בגריל", "en": "Grilled sea bass fillet", "local": "Lavraki fileto", "desc": "עם תפו\"א, ירקות ורוטב שמן זית-לימון", "pln": 85, "tags": ["fish"] },
+      { "he": "תמנון בגריל", "en": "Grilled octopus", "local": "Oktapodi scharas", "pln": 95, "tags": ["seafood"] },
+      { "he": "מגש פוסידון לשניים", "en": "Poseidon seafood platter for two", "local": "Posejdon (dla 2 osób)", "desc": "לברק, תמנון, קלמרי, שרימפס ודגיגים", "pln": 250, "tags": ["fish", "seafood"] }
+    ]},
+    { "he": "עיקריות בשר", "en": "Meat mains", "items": [
+      { "he": "סובלקי עוף", "en": "Chicken souvlaki", "local": "Souvlaki kotopoulo", "desc": "שיפוד עוף עם צ'יפס ביתי, ירקות, פיתה וצזיקי", "pln": 48 },
+      { "he": "סובלקי חזיר", "en": "Pork souvlaki", "local": "Souvlaki hirino", "desc": "שיפוד צוואר חזיר עם צ'יפס, פיתה וצזיקי", "pln": 52, "tags": ["pork"] },
+      { "he": "המבורגר קפריסאי", "en": "Cypriot burger", "local": "Burger kypriako", "desc": "בקר עם חלומי, עגבנייה, בצל מקורמל ורוטב פפריקה מתוק-חריף, עם צ'יפס", "pln": 52 },
+      { "he": "מוסקה", "en": "Moussaka", "local": "Moussaka", "desc": "חצילים, תפו\"א ובקר טחון מתחת לבשמל", "pln": 55 },
+      { "he": "גירוס יווני", "en": "Greek gyros (pork or chicken)", "local": "Grecki gyros", "desc": "חזיר או עוף, עם צ'יפס, עגבנייה, מלפפון, בצל, פיתה וצזיקי", "pln": 55, "porkChecked": true, "note": "לאמא ונועם: לבקש מעוף – z kurczaka" },
+      { "he": "סוצוקקיה – קציצות טלה ובקר", "en": "Soutzoukakia – lamb & beef patties", "local": "Soutzoukakia", "desc": "עם תפו\"א אפויים, ירקות, פיתה ורוטב פפריקה", "pln": 55 },
+      { "he": "בקר מבושל ביין אדום", "en": "Beef stewed in red wine with eggplant", "local": "Moscharaki kokkinisto me melitzanes", "desc": "בקר מבושל ביין ועגבניות עם חציל, פרמזן וצ'יפס", "pln": 58 },
+      { "he": "סטייק חזיר עם עצם (500 ג')", "en": "Pork chop steak 500 g", "local": "Brizola hirini", "pln": 68, "tags": ["pork"] },
+      { "he": "שיפודי פילה טלה", "en": "Lamb fillet skewers", "local": "Souvlaki oriental", "desc": "עם פלפל ובצל, תפו\"א, ירקות בגריל, פיתה וצזיקי", "pln": 85 },
+      { "he": "שוק טלה בצלייה איטית", "en": "Slow-roasted lamb shank", "local": "Arnaki kotsi", "desc": "עם תפו\"א וחציל ברוטב עגבניות", "pln": 85 },
+      { "he": "צלעות טלה", "en": "Lamb chops", "local": "Paidakia", "desc": "עם תפו\"א וירקות בגריל", "pln": 135 },
+      { "he": "אנטריקוט פולני 300 ג'", "en": "Rib-eye steak 300 g", "local": "Antrykot – Polska", "desc": "עם חמאת עשבים, צ'יפס וירקות", "pln": 145 },
+      { "he": "מיקס גריל לשניים", "en": "Mixed grill for two", "local": "Mix grill (dla 2 osób)", "desc": "עוף, חזיר, פילה חזיר, טלה, קציצות ונקניקיות קפריסאיות", "pln": 220, "tags": ["pork"] }
+    ]},
+    { "he": "צמחוני", "en": "Vegetarian", "items": [
+      { "he": "חציל אפוי עם גבינות", "en": "Baked eggplant with cheeses", "local": "Melitzana me bougiourdi", "desc": "פטה, גרביירה וחלומי ברוטב עגבניות חריף קלות", "pln": 45, "tags": ["veg", "spicy"] },
+      { "he": "ירקות בגריל עם חומוס", "en": "Grilled vegetables with hummus", "local": "Lahanika scharas me humus", "desc": "פטריות, קישוא, פלפל, חציל ובטטה", "pln": 45, "tags": ["vegan"] },
+      { "he": "פטריות יער בשום", "en": "Garlic oyster mushrooms", "local": "Skordomanites me piperies", "desc": "עם רוקולה ופלפל ברוטב בלסמי", "pln": 45, "tags": ["vegan"] },
+      { "he": "המבורגר צמחוני", "en": "Veggie burger", "local": "Vege burger", "desc": "קציצת קישוא ופטה עם חציל, עגבנייה, רוקולה וצזיקי, עם צ'יפס", "pln": 45, "tags": ["veg"] },
+      { "he": "רביולי קפריסאי", "en": "Cypriot ravioli", "local": "Ravioles kypriakes", "desc": "ממולא חלומי ונענע ברוטב שמנת וטרגון", "pln": 52, "tags": ["veg"] }
+    ]},
+    { "he": "קינוחים", "en": "Desserts", "items": [
+      { "he": "קרם ברולה", "en": "Crème brûlée", "local": "Crème brûlée", "pln": 22, "tags": ["veg"] },
+      { "he": "גלידת יוגורט יווני עם תאנים ופיסטוק", "en": "Greek yogurt ice cream with figs & pistachio", "local": "Pagoto Greek Yogurt", "pln": 24, "tags": ["veg"] },
+      { "he": "עוגת תפוזים יוונית", "en": "Portokalopita – orange cake", "local": "Portokalopita", "desc": "עם כדור גלידה", "pln": 24, "tags": ["veg"] },
+      { "he": "נמסיס – פילו פיסטוקים וקדאיף", "en": "Nemesis – pistachio filo & kataifi", "local": "Nemesis", "desc": "עם כדור גלידה", "pln": 24, "tags": ["veg"] },
+      { "he": "בקלאווה", "en": "Baklava", "local": "Baklava", "desc": "עם כדור גלידה יוונית", "pln": 26, "tags": ["veg"] },
+      { "he": "אקמק קדאיף", "en": "Ekmek kataifi", "local": "Ekmek kataifi", "desc": "קדאיף עם קרם וניל, מוס פיסטוק ושמנת", "pln": 26, "tags": ["veg"] },
+      { "he": "עוגת גבינה קרה", "en": "No-bake mascarpone cheesecake", "local": "Tsis keik", "desc": "על בסיס קינמון עם ריבת דומדמניות", "pln": 26, "tags": ["veg"] },
+      { "he": "סופלה שוקולד", "en": "Chocolate lava cake", "local": "Sokolata lava", "desc": "עם כדור גלידה", "pln": 28, "tags": ["veg"] }
+    ]},
+    { "he": "קפה ושתייה קלה", "en": "Coffee & soft drinks", "items": [
+      { "he": "תה בקנקן / תה הרים יווני", "en": "Pot of tea / Greek mountain tea", "local": "Herbata", "pln": 15, "tags": ["vegan"] },
+      { "he": "אספרסו", "en": "Espresso", "local": "Espresso", "pln": 12, "tags": ["vegan"] },
+      { "he": "קפוצ'ינו", "en": "Cappuccino", "local": "Cappuccino", "pln": 15, "tags": ["veg"] },
+      { "he": "קפה יווני", "en": "Greek coffee", "local": "Ellinikos", "variants": [{ "he": "קטן", "pln": 14 }, { "he": "גדול", "pln": 18 }], "tags": ["vegan"] },
+      { "he": "פרדו אספרסו / קפוצ'ינו קר", "en": "Freddo espresso / cappuccino", "local": "Freddo", "variants": [{ "he": "אספרסו", "pln": 16 }, { "he": "קפוצ'ינו", "pln": 18 }] },
+      { "he": "מים מינרליים 0.75 ל'", "en": "Mineral water 0.75 l", "local": "Woda mineralna", "pln": 19, "tags": ["vegan"] },
+      { "he": "לימונדה", "en": "Lemonade", "local": "Lemoniada", "variants": [{ "he": "0.4 ל'", "pln": 16 }, { "he": "1 ל'", "pln": 26 }], "tags": ["vegan"] }
+    ]}
+  ]
+}

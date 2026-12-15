@@ -1,0 +1,1097 @@
+{
+ "placeId": "wabu",
+ "source": "https://wabu.pl/wp-content/uploads/2026/07/2026-07-27-WABU_new_menu-POL-450x320-2.pdf",
+ "checked": "2026-12-15",
+ "notes": [
+  "תפריט מיולי 2026 מהאתר הרשמי (התפריט בפולנית בלי תיאורים – התיאורים כאן הם הסבר שלנו).",
+  "יפני-פרואני: הרבה דגים (מתאים לאמא ונועם) והרבה שרימפס וסרטנים (לא). אמרנו בהזמנה – לבדוק שוב עם המלצר על שרימפס.",
+  "בחלק מהרטבים היפניים יש רוטב דגים/דאשי – דג, לא פירות ים."
+ ],
+ "sections": [
+  {
+   "he": "מרקים וראשונות",
+   "en": "Soups & starters",
+   "items": [
+    {
+     "he": "מרק מיסו קלאסי",
+     "en": "Classic miso soup",
+     "local": "miso shiru klasyczne",
+     "pln": 22,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "מרק מיסו עם סלמון",
+     "en": "Miso soup with salmon",
+     "local": "miso shiru z łososiem",
+     "pln": 29,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "טום יאם עם שרימפס",
+     "en": "Tom yum with prawns",
+     "local": "tom yum z krewetkami",
+     "pln": 38,
+     "tags": [
+      "seafood",
+      "spicy"
+     ]
+    },
+    {
+     "he": "אדממה",
+     "en": "Edamame",
+     "local": "edamame",
+     "pln": 25,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "אדממה חריף",
+     "en": "Spicy edamame",
+     "local": "pikantne edamame",
+     "pln": 25,
+     "tags": [
+      "vegan",
+      "spicy"
+     ]
+    },
+    {
+     "he": "סלט אצות",
+     "en": "Seaweed salad",
+     "local": "sałatka z alg morskich",
+     "pln": 23,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "סלט הבית",
+     "en": "WABU salad",
+     "local": "WABU salad",
+     "desc": "לשאול מה יש בסלט",
+     "pln": 25
+    }
+   ]
+  },
+  {
+   "he": "גיוזה (6 יח')",
+   "en": "Gyoza dumplings – 6 pcs",
+   "items": [
+    {
+     "he": "גיוזה עוף",
+     "en": "Chicken gyoza",
+     "local": "gyoza kurczak",
+     "pln": 32
+    },
+    {
+     "he": "גיוזה שרימפס",
+     "en": "Prawn gyoza",
+     "local": "gyoza krewetka",
+     "pln": 39,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "גיוזה ברווז",
+     "en": "Duck gyoza",
+     "local": "gyoza kaczka",
+     "pln": 39
+    },
+    {
+     "he": "גיוזה ירקות",
+     "en": "Vegetable gyoza",
+     "local": "gyoza warzywa",
+     "pln": 29,
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "טמפורה",
+   "en": "Tempura",
+   "items": [
+    {
+     "he": "שרימפס קטנים בטמפורה",
+     "en": "Baby shrimp tempura",
+     "local": "baby shrimp tempura",
+     "pln": 49,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "ירקות בטמפורה",
+     "en": "Veggie tempura",
+     "local": "veggie tempura",
+     "pln": 39,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "שרימפס גדולים בטמפורה",
+     "en": "Prawn tempura",
+     "local": "prawn tempura",
+     "pln": 65,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "סרטן רך בטמפורה",
+     "en": "Soft shell crab tempura",
+     "local": "soft shell crab tempura",
+     "variants": [
+      {
+       "he": "סרטן אחד",
+       "pln": 39
+      },
+      {
+       "he": "2 סרטנים",
+       "pln": 78
+      }
+     ],
+     "tags": [
+      "seafood"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "סשימי (5 יח')",
+   "en": "Sashimi – 5 pcs",
+   "note": "פרוסות דג נא. Nikkei = בסגנון יפני-פרואני עם רוטב, 6 יח'.",
+   "items": [
+    {
+     "he": "סשימי סלמון",
+     "en": "Salmon sashimi",
+     "local": "sashimi łosoś",
+     "variants": [
+      {
+       "he": "5 יח'",
+       "pln": 49
+      },
+      {
+       "he": "ניקיי 6 יח'",
+       "pln": 55
+      }
+     ],
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סשימי טונה צהובת סנפיר",
+     "en": "Yellowfin tuna sashimi",
+     "local": "sashimi tuńczyk yellowfin",
+     "variants": [
+      {
+       "he": "5 יח'",
+       "pln": 59
+      },
+      {
+       "he": "ניקיי 6 יח'",
+       "pln": 65
+      }
+     ],
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סשימי טונה כחולת סנפיר",
+     "en": "Bluefin tuna akami sashimi",
+     "local": "sashimi tuńczyk bluefin akami",
+     "variants": [
+      {
+       "he": "5 יח'",
+       "pln": 79
+      },
+      {
+       "he": "ניקיי 6 יח'",
+       "pln": 89
+      }
+     ],
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סשימי טורו (בטן טונה)",
+     "en": "Bluefin toro sashimi",
+     "local": "sashimi toro bluefin",
+     "variants": [
+      {
+       "he": "5 יח'",
+       "pln": 129
+      },
+      {
+       "he": "ניקיי 6 יח'",
+       "pln": 139
+      }
+     ],
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סשימי לברק",
+     "en": "Sea bass sashimi",
+     "local": "sashimi okoń morski",
+     "variants": [
+      {
+       "he": "5 יח'",
+       "pln": 55
+      },
+      {
+       "he": "ניקיי 6 יח'",
+       "pln": 65
+      }
+     ],
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סשימי המאצ'י (יֶלוֹטייל)",
+     "en": "Hamachi (yellowtail) sashimi",
+     "local": "sashimi seriola hamachi",
+     "variants": [
+      {
+       "he": "5 יח'",
+       "pln": 59
+      },
+      {
+       "he": "ניקיי 6 יח'",
+       "pln": 69
+      }
+     ],
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סשימי הליבוט",
+     "en": "Halibut sashimi",
+     "local": "sashimi halibut",
+     "variants": [
+      {
+       "he": "5 יח'",
+       "pln": 55
+      },
+      {
+       "he": "ניקיי 6 יח'",
+       "pln": 65
+      }
+     ],
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סלט סשימי – 3 דגים",
+     "en": "Sashimi salad, 3 fish",
+     "local": "sałatka sashimi",
+     "desc": "עם רוטב יפני",
+     "pln": 69,
+     "tags": [
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "טרטר, סביצ'ה וטירדיטו",
+   "en": "Tartare, ceviche & tiradito",
+   "items": [
+    {
+     "he": "טרטר סלמון",
+     "en": "Salmon tartare",
+     "local": "tatar z łososia",
+     "pln": 59,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "טרטר טונה צהובת סנפיר",
+     "en": "Yellowfin tuna tartare",
+     "local": "tatar z tuńczyka yellowfin",
+     "pln": 69,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "טרטר טונה כחולת סנפיר",
+     "en": "Bluefin tuna tartare",
+     "local": "tatar z tuńczyka bluefin",
+     "pln": 89,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "טרטר טורו",
+     "en": "Toro tartare",
+     "local": "tatar z toro",
+     "pln": 149,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סביצ'ה הליבוט",
+     "en": "Halibut ceviche",
+     "local": "ceviche z halibuta",
+     "desc": "דג נא כבוש בהדרים",
+     "pln": 59,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סביצ'ה המאצ'י",
+     "en": "Hamachi ceviche",
+     "local": "ceviche z serioli hamachi",
+     "pln": 65,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סביצ'ה לברק",
+     "en": "Sea bass ceviche",
+     "local": "ceviche z okonia morskiego",
+     "pln": 59,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "טירדיטו המאצ'י",
+     "en": "Hamachi tiradito",
+     "local": "tiradito seriola hamachi",
+     "desc": "פרוסות דג נא ברוטב פרואני",
+     "pln": 55,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "טירדיטו לברק",
+     "en": "Sea bass tiradito",
+     "local": "tiradito okoń morski",
+     "pln": 55,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "קרפצ'יו וואגיו",
+     "en": "Wagyu carpaccio",
+     "local": "wagyu carpaccio",
+     "pln": 149
+    }
+   ]
+  },
+  {
+   "he": "מנות חמות",
+   "en": "Hot dishes",
+   "items": [
+    {
+     "he": "סלמון אנטיקוצ'ו עם ירקות",
+     "en": "Salmon anticucho with vegetables",
+     "local": "łosoś anticucho",
+     "desc": "סלמון בגריל במרינדה פרואנית",
+     "pln": 79,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "בלאק קוד במיסו",
+     "en": "Black cod miso",
+     "local": "black cod miso",
+     "pln": 119,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סטייק בקר",
+     "en": "Beef steak",
+     "local": "stek wołowy",
+     "pln": 139
+    },
+    {
+     "he": "הליבוט עם פירה כמהין",
+     "en": "Halibut with truffle mash",
+     "local": "halibut z ziemniaczanym purée truflowym",
+     "pln": 99,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "תירס צעיר ברוטב טמרי, כמהין ודבש",
+     "en": "Baby corn in tamari truffle honey",
+     "local": "kolby młodej kukurydzy",
+     "pln": 52,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "טופו אגדאשי",
+     "en": "Agedashi tofu",
+     "local": "agedashi tofu",
+     "desc": "טופו מטוגן בציר דאשי (ציר דגים)",
+     "pln": 45,
+     "tags": [
+      "veg"
+     ],
+     "note": "הציר (דאשי) עשוי בדרך כלל מדג – מתאים לאמא ונועם"
+    },
+    {
+     "he": "בטן חזיר אנטיקוצ'ו",
+     "en": "Pork belly anticucho",
+     "local": "pork belly anticucho",
+     "desc": "עם סלסה ניקיי",
+     "pln": 59,
+     "tags": [
+      "pork"
+     ]
+    },
+    {
+     "he": "חציל במיסו",
+     "en": "Nasu miso – aubergine",
+     "local": "nasu miso",
+     "pln": 49,
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "תוספות",
+   "en": "Sides",
+   "items": [
+    {
+     "he": "קימצ'י",
+     "en": "Kimchi",
+     "local": "kimchi",
+     "pln": 12,
+     "note": "קימצ'י מכיל לפעמים רוטב דגים או שרימפס – לשאול"
+    },
+    {
+     "he": "אורז",
+     "en": "Rice",
+     "local": "ryż",
+     "pln": 11,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "אורז סושי",
+     "en": "Sushi rice",
+     "local": "sushi rice",
+     "pln": 13,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "צ'יפס בטטה",
+     "en": "Sweet potato fries",
+     "local": "frytki z batata",
+     "pln": 20,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "סלט",
+     "en": "Salad",
+     "local": "sałatka",
+     "pln": 25,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "ירקות",
+     "en": "Vegetables",
+     "local": "warzywa",
+     "pln": 21,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "פטריות שיטאקי",
+     "en": "Shiitake mushrooms",
+     "local": "grzyby shiitake",
+     "pln": 25,
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "באו ואורז פריך",
+   "en": "Bao buns & crispy rice",
+   "items": [
+    {
+     "he": "באו ברווז (2 יח')",
+     "en": "Duck bao bun – 2 pcs",
+     "local": "bao bun kaczka",
+     "pln": 59
+    },
+    {
+     "he": "באו וואגיו (2 יח')",
+     "en": "Wagyu bao bun – 2 pcs",
+     "local": "bao bun wagyu",
+     "pln": 79
+    },
+    {
+     "he": "אורז פריך עם סלמון (4 יח')",
+     "en": "Salmon crispy rice – 4 pcs",
+     "local": "crispy rice łosoś",
+     "pln": 39,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "אורז פריך שלושה טעמים (4 יח')",
+     "en": "Triple taste crispy rice – 4 pcs",
+     "local": "crispy rice triple taste",
+     "pln": 49,
+     "tags": [
+      "fish"
+     ],
+     "note": "לשאול מה בשלושת הטעמים – לוודא שאין שרימפס"
+    }
+   ]
+  },
+  {
+   "he": "ניגירי (2 יח')",
+   "en": "Nigiri – 2 pcs",
+   "items": [
+    {
+     "he": "ניגירי סלמון שמן עם כמהין",
+     "en": "Fatty salmon with truffle nigiri",
+     "local": "nigiri fatty salmon z truflą",
+     "pln": 47,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי סלמון",
+     "en": "Salmon nigiri",
+     "local": "nigiri łosoś",
+     "pln": 28,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי טונה צהובת סנפיר",
+     "en": "Yellowfin tuna nigiri",
+     "local": "nigiri tuńczyk yellowfin",
+     "pln": 41,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי טונה כחולת סנפיר",
+     "en": "Bluefin tuna nigiri",
+     "local": "nigiri tuńczyk bluefin",
+     "pln": 53,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי צלופח",
+     "en": "Eel nigiri",
+     "local": "nigiri węgorz",
+     "pln": 43,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי המאצ'י",
+     "en": "Hamachi nigiri",
+     "local": "nigiri seriola hamachi",
+     "pln": 45,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי לברק",
+     "en": "Sea bass nigiri",
+     "local": "nigiri okoń morski",
+     "pln": 41,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי הליבוט",
+     "en": "Halibut nigiri",
+     "local": "nigiri halibut",
+     "pln": 41,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי טורו",
+     "en": "Toro nigiri",
+     "local": "nigiri toro",
+     "pln": 59,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "ניגירי טמאגו (חביתה מתוקה)",
+     "en": "Tamago nigiri",
+     "local": "nigiri tamago",
+     "pln": 22,
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "he": "ניגירי וואגיו בגלייז",
+     "en": "Wagyu nigiri with Nikkei glaze",
+     "local": "nigiri wagyu",
+     "pln": 49
+    },
+    {
+     "he": "ניגירי וואגיו עם כמהין",
+     "en": "Wagyu nigiri with truffle",
+     "local": "nigiri wagyu z truflą",
+     "pln": 55
+    }
+   ]
+  },
+  {
+   "he": "רולים",
+   "en": "Rolls",
+   "note": "Ebi = שרימפס · Unagi / węgorz = צלופח (דג).",
+   "items": [
+    {
+     "he": "אבי טן קורומאי עם סלמון צרוב",
+     "en": "Ebi ten kuromai with seared salmon",
+     "local": "ebi ten kuromai",
+     "pln": 59,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "דרגון – שרימפס בטמפורה וצלופח",
+     "en": "Dragon ebi ten & unagi",
+     "local": "dragon ebi ten & unagi",
+     "pln": 59,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "אבי טן טמאגו טוג'י (10 יח')",
+     "en": "Ebi ten tamago toji – 10 pcs",
+     "local": "ebi ten tamago toji",
+     "pln": 69,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "מאקי שרימפס בטמפורה",
+     "en": "Maki with tempura prawn",
+     "local": "maki z krewetką w tempurze",
+     "pln": 45,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "מאקי סלמון אפוי",
+     "en": "Maki with baked salmon",
+     "local": "maki z pieczonym łososiem",
+     "pln": 39,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "מאקי פילדלפיה סלמון",
+     "en": "Philadelphia maki with salmon",
+     "local": "maki philadelphia z łososiem",
+     "desc": "סלמון וגבינת שמנת",
+     "pln": 39,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "מאקי סרטן רך",
+     "en": "Soft shell crab maki",
+     "local": "maki soft shell crab",
+     "pln": 59,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "מאקי צלופח אפוי",
+     "en": "Maki with baked eel",
+     "local": "maki z pieczonym węgorzem",
+     "pln": 49,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "מאקי טרטר סלמון",
+     "en": "Maki with salmon tartare",
+     "local": "maki z tatarem z łososia",
+     "pln": 59,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "מאקי טרטר טונה",
+     "en": "Maki with yellowfin tuna tartare",
+     "local": "maki z tatarem z tuńczyka",
+     "pln": 69,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "קליפורניה ריינבואו",
+     "en": "California rainbow roll",
+     "local": "california rainbow roll",
+     "pln": 55,
+     "tags": [
+      "fish"
+     ],
+     "note": "לפעמים יש בפנים סורימי/סרטן – לשאול"
+    },
+    {
+     "he": "קליפורניה סלמון עטוף סלמון",
+     "en": "California with salmon wrapped in salmon",
+     "local": "california z łososiem owinięta w łososia",
+     "pln": 45,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "קליפורניה שרימפס מבושל באבוקדו",
+     "en": "California with cooked prawn in avocado",
+     "local": "california z gotowaną krewetką",
+     "pln": 49,
+     "tags": [
+      "seafood"
+     ]
+    },
+    {
+     "he": "אבי טן קליפורניה עם סלמון",
+     "en": "Ebi ten California with salmon",
+     "local": "ebi ten california z łososiem",
+     "pln": 49,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "קליפורניה טונה בטונה",
+     "en": "California tuna in tuna",
+     "local": "california z tuńczykiem w tuńczyku",
+     "pln": 59,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "הוסומאקי סלמון",
+     "en": "Salmon hosomaki",
+     "local": "hosomaki łosoś",
+     "pln": 25,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "הוסומאקי אבוקדו",
+     "en": "Avocado hosomaki",
+     "local": "hosomaki awokado",
+     "pln": 25,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "הוסומאקי מלפפון",
+     "en": "Cucumber hosomaki",
+     "local": "hosomaki ogórek",
+     "pln": 17,
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "טבעוני (6 יח')",
+   "en": "Vegan – 6 pcs",
+   "items": [
+    {
+     "he": "קליפורניה חציל ובטטה",
+     "en": "California with aubergine & sweet potato",
+     "local": "california z bakłażanem i batatem",
+     "pln": 39,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "קליפורניה טרטר אבוקדו",
+     "en": "California with avocado tartare",
+     "local": "california z tatarem z awokado",
+     "pln": 39,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "קליפורניה אבוקדו, אספרגוס וכמהין",
+     "en": "California with avocado, asparagus & truffle",
+     "local": "california z awokado szparagami i truflą",
+     "pln": 49,
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "he": "פוטומאקי ירקות בטמפורה",
+     "en": "Futomaki with tempura vegetables",
+     "local": "futomaki z warzywami w tempurze",
+     "variants": [
+      {
+       "he": "רגיל",
+       "pln": 35
+      },
+      {
+       "he": "אורז שחור",
+       "pln": 39
+      }
+     ],
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "רולים ניקיי (8 יח')",
+   "en": "New style Nikkei rolls – 8 pcs",
+   "items": [
+    {
+     "he": "טונה אסביצ'דו",
+     "en": "Tuna acevichado roll",
+     "local": "Tuna Acevichado Roll",
+     "pln": 73,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "המאצ'י יוזו כמהין",
+     "en": "Hamachi yuzu truffle",
+     "local": "Hamachi Yuzu Truffle",
+     "pln": 79,
+     "tags": [
+      "fish"
+     ]
+    },
+    {
+     "he": "סרטן וגוואקמולה עם חלפיניו",
+     "en": "Crab & guacamole with jalapeño",
+     "local": "Crab & guacamole",
+     "pln": 73,
+     "tags": [
+      "seafood",
+      "spicy"
+     ]
+    },
+    {
+     "he": "רול וואגיו ניקיי ספיישל",
+     "en": "Wagyu roll Nikkei special",
+     "local": "Wagyu Roll Nikkei Special",
+     "pln": 99,
+     "note": "לשאול מה עוד ברול"
+    }
+   ]
+  },
+  {
+   "he": "סטים",
+   "en": "Sets",
+   "note": "בכל הסטים יש שרימפס – לא לאמא ונועם (אפשר לבקש החלפה).",
+   "items": [
+    {
+     "he": "סט Hot & Sexy",
+     "en": "B Hot & Sexy set",
+     "local": "B HOT & SEXY",
+     "desc": "מאקי סלמון אפוי 6 + מאקי שרימפס בטמפורה 6",
+     "pln": 89,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "סט טרטר עם שרימפס",
+     "en": "Tatarski set with prawns",
+     "local": "TATARSKI Z KREWETKAMI",
+     "desc": "מאקי טרטר סלמון 6 + מאקי שרימפס בטמפורה 6",
+     "pln": 105,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "סט ריינבואו",
+     "en": "Rainbow set",
+     "local": "RAINBOW",
+     "desc": "ריינבואו 6 + מאקי שרימפס 6 + ניגירי סלמון 2",
+     "pln": 129,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "סט האהוב",
+     "en": "Ulubiony (favourite) set",
+     "local": "ULUBIONY",
+     "desc": "אורז פריך סלמון 4 + דרגון 6 + ניגירי סלמון 2",
+     "pln": 129,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "סט חגיגת וואבו",
+     "en": "Uczta Wabu set",
+     "local": "UCZTA WABU",
+     "desc": "אבי טן טמאגו טוג'י 10 + אורז פריך סלמון 4",
+     "pln": 119,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "סלקציה לשניים 1",
+     "en": "Selection for two 1",
+     "local": "SELEKCJA WABU DLA DWOJGA 1",
+     "desc": "פילדלפיה 6, מאקי שרימפס 6, סלמון אפוי 6, דרגון 6, ניגירי סלמון 2",
+     "pln": 220,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "סלקציה לשניים 2",
+     "en": "Selection for two 2",
+     "local": "SELEKCJA WABU DLA DWOJGA 2",
+     "desc": "סלמון אפוי 6, מאקי שרימפס 6, אורז פריך 4, טמאגו טוג'י 10, ניגירי 2",
+     "pln": 235,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    },
+    {
+     "he": "סלקציה לשניים 3",
+     "en": "Selection for two 3",
+     "local": "SELEKCJA WABU DLA DWOJGA 3",
+     "desc": "פילדלפיה 6, מאקי שרימפס 6, טרטר סלמון 6, ריינבואו 6, ניגירי סלמון שמן 2",
+     "pln": 260,
+     "tags": [
+      "seafood",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "he": "שתייה",
+   "en": "Drinks",
+   "items": [
+    {
+     "he": "מים (רגילים / מוגזים)",
+     "en": "Water still / sparkling",
+     "local": "Cisowianka",
+     "variants": [
+      {
+       "he": "300 מ\"ל",
+       "pln": 15
+      },
+      {
+       "he": "700 מ\"ל",
+       "pln": 25
+      }
+     ]
+    },
+    {
+     "he": "קולה / זירו / פאנטה / ספרייט / מיץ / תה קר / טוניק",
+     "en": "Soft drinks",
+     "local": "Coca-Cola / Fanta / Sprite / Cappy / Fuzetea / Tonic",
+     "pln": 15
+    },
+    {
+     "he": "משקה אלוורה",
+     "en": "Aloe drink",
+     "local": "napój aloesowy",
+     "pln": 15
+    },
+    {
+     "he": "לימונדה הדרים טרייה",
+     "en": "Fresh citrus lemonade",
+     "local": "świeża lemoniada cytrusowa",
+     "pln": 18
+    }
+   ]
+  }
+ ]
+}

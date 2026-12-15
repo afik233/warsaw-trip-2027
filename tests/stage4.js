@@ -1,7 +1,7 @@
 const { chromium, check, newCtx, newPage, summary } = require('./helpers');
 const BASE = process.env.BASE || 'http://127.0.0.1:8090/';
 const WEAK = 'http://127.0.0.1:8091/';
-const OFFLINE_FILE = 'file:///home/user/app/dist/warsaw-trip-offline.html';
+const OFFLINE_FILE = 'file:///home/user/app/dist-test/warsaw-trip-offline.html';
 (async () => {
   const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
   let ctx = await newCtx(browser); let page = await newPage(ctx);

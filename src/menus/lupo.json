@@ -1,0 +1,64 @@
+{
+  "placeId": "lupo",
+  "source": "https://lupopasta.com/wp-content/uploads/2026/03/pl_11_2026.pdf",
+  "checked": "2026-12-15",
+  "notes": [
+    "תפריט מנובמבר 2026 מהאתר הרשמי. יכול להשתנות עד הביקור.",
+    "פסטה לילדים / מנות קטנות – לבקש מהמלצר.",
+    "רשימת אלרגנים מלאה אצל המלצר."
+  ],
+  "sections": [
+    { "he": "ראשונות", "en": "Starters", "items": [
+      { "he": "צדפות", "en": "Fine de Claire oysters", "local": "ostriche fine de claire", "desc": "צדפות טריות עם רוטב אגסים וברגמוט", "variants": [{ "he": "1 יח'", "pln": 16 }, { "he": "3 יח'", "pln": 46 }, { "he": "6 יח'", "pln": 90 }, { "he": "12 יח'", "pln": 166 }], "tags": ["seafood"] },
+      { "he": "פוקאצ'ה", "en": "Focaccia", "local": "focaccia", "desc": "פוקאצ'ה ביתית עם שמן זית", "pln": 12, "tags": ["vegan"] },
+      { "he": "מגש ראשונות", "en": "Mixed antipasti", "local": "antipasti misti", "desc": "עלי מרווה מטוגנים, שאלוט כבוש, זיתים ירוקים. כל פריט בנפרד 12 zł", "pln": 33, "tags": ["vegan"] },
+      { "he": "סלט ירוק", "en": "Green salad", "local": "insalata verde", "desc": "תערובת עלים ועשבי תיבול עונתיים", "pln": 18, "tags": ["vegan"] },
+      { "he": "סטרצ'טלה עם ענבים וזיתים", "en": "Stracciatella with black grapes & olives", "local": "stracciatella con uva nera e olive", "desc": "גבינת סטרצ'טלה קרמית עם ענבים צלויים, זיתים שחורים ויין מרסלה", "pln": 38, "tags": ["veg"] },
+      { "he": "דלעת אפויה עם קייל", "en": "Roasted pumpkin with kale", "local": "zucca al forno con cavolo riccio", "desc": "דלעת אפויה, קייל, אגוזי לוז ורוטב לימון", "pln": 38, "tags": ["vegan"] },
+      { "he": "פנצנלה עם תפוז דם", "en": "Winter panzanella with blood orange", "local": "panzanella con arancia rossa", "desc": "סלט לחם חורפי עם תפוז אדום, ארטישוק ירושלמי, שאלוט, עולש ונענע", "pln": 36, "tags": ["veg"] },
+      { "he": "שרימפס בחמאת וניל", "en": "Tiger prawns in vanilla butter", "local": "gamberoni al burro di vaniglia", "desc": "שרימפס טייגר בחמאת וניל, פרוסקו, פפאיה כבושה ומוס סלרי", "pln": 52, "tags": ["seafood"] },
+      { "he": "מולים קאצ'ו א פפה", "en": "Mussels cacio e pepe", "local": "cozze cacio e pepe", "desc": "מולים ברוטב גבינת פקורינו ופלפל ירוק", "pln": 46, "tags": ["seafood"] },
+      { "he": "טרטר בקר עם פרמזן", "en": "Beef tartare with parmesan", "local": "tartare al parmigiano", "desc": "טרטר בקר, חלמון ביצת שליו, קצף פרמזן ופטריות כבושות", "pln": 52 },
+      { "he": "מרק היום", "en": "Soup of the day", "local": "zuppa del giorno", "desc": "משתנה מדי יום – לשאול מה המרק ואם יש בו בשר", "pln": 18 }
+    ]},
+    { "he": "פסטה", "en": "Pasta", "note": "כל הפסטות טריות ונעשות במקום.", "items": [
+      { "he": "פסטה ברוטב וודקה", "en": "Occhi di lupo alla vodka", "local": "occhi di lupo alla vodka", "desc": "קלאסיקה של שנות ה-80: רוטב שמנת-עגבניות עם וודקה", "pln": 32, "tags": ["veg"] },
+      { "he": "רוזטה עם ראגו לבן של הודו", "en": "Rosette with white turkey ragù", "local": "rosette con ragù bianco", "desc": "סוג של לזניה ממודנה, ראגו הודו לבן, כמהין שחורה ופרובולונה", "pln": 48 },
+      { "he": "לזניטה ראגו בקר", "en": "Lasagnette with beef ragù", "local": "lasagnette al ragù", "desc": "רצועות פסטה עם לחיי בקר בבישול ארוך", "pln": 42 },
+      { "he": "כיסוני דלעת", "en": "Pumpkin cappellacci", "local": "cappellacci di zucca", "desc": "פסטה ממולאת דלעת הוקאידו וגבינת רוביולה, אמולסיית חמאה וחלב חמוץ", "pln": 48, "tags": ["veg"] },
+      { "he": "פיורי די נטאלה", "en": "Fiori di Natale (stuffed pasta)", "local": "fiori di natale", "desc": "פסטה ממולאת ריקוטה, פרמזן ומסקרפונה, חמאה חומה, בלסמי ואגוזי לוז", "pln": 52, "tags": ["veg"] },
+      { "he": "לזניטה אלפרדו עם שרימפס", "en": "Lasagnette Alfredo with prawns", "local": "lasagnette alfredo", "desc": "רצועות פסטה עם שרימפס, לימון כבוש, חמאה ופרמזן", "pln": 58, "tags": ["seafood"] },
+      { "he": "טליאטלה עם ארטישוק", "en": "Tagliatelle with artichokes", "local": "tagliatelle con carciofi", "desc": "טליאטלה חיטה-כוסמת, פטריות מורל, ארטישוק ופירורי תפוחי אדמה", "pln": 46, "tags": ["vegan"] },
+      { "he": "ספגטי שחור עם קלמרי", "en": "Black squid-ink spaghetti with calamari", "local": "spaghetti alla chitarra al nero di sepia", "desc": "ספגטי בדיו דיונון, קלמרי, וויסקי מעושן ופלפל ירוק", "pln": 56, "tags": ["seafood"] },
+      { "he": "ספגטוני קרבונרה", "en": "Spaghettoni carbonara", "local": "spaghettoni alla carbonara", "desc": "גואנצ'לה (לחי חזיר), גבינת פקורינו וחלמון. אפשר בגרסה דלת גלוטן", "pln": 48, "tags": ["pork"] }
+    ]},
+    { "he": "עיקריות", "en": "Mains", "items": [
+      { "he": "חציל ופרמזן", "en": "Aubergine parmigiana", "local": "melanzane e parmigiano", "desc": "חציל אפוי עם קרם פרמזן ועגבניות שרי", "pln": 52, "tags": ["veg"] },
+      { "he": "לברק בזעפרן", "en": "Sea bass with saffron", "local": "branzino allo zafferano", "desc": "לברק ברוטב זעפרן, ברוקוליני ותפוחי אדמה צעירים", "pln": 98, "tags": ["fish"] },
+      { "he": "קוטלטה מילאנזה", "en": "Cotoletta alla milanese (pork chop)", "local": "cotoletta alla milanese", "desc": "צלע חזיר על העצם בציפוי פריך, קרם פרמזן, סלט ותפוחי אדמה", "pln": 66, "tags": ["pork"] },
+      { "he": "ירך ברווז עם תאנים", "en": "Roast duck leg with figs", "local": "arrosto d'anatra con fichi", "desc": "ירך ברווז צלויה, רוטב תאנים, בצל צלוי ופירה", "pln": 72 }
+    ]},
+    { "he": "קינוחים", "en": "Desserts", "items": [
+      { "he": "גלידת פנטונה", "en": "Panettone ice cream", "local": "gelato al Panettone", "desc": "גלידה רכה עם פירורי עוגת פנטונה ודובדבנים", "pln": 22, "tags": ["veg"] },
+      { "he": "עוגת סטרקינו", "en": "Stracchino cheesecake", "local": "torta di stracchino", "desc": "עוגת גבינה איטלקית קרמית על בסיס אגוזים מלוח, עם פטל", "pln": 24, "tags": ["veg"] },
+      { "he": "זבליונה במרסלה", "en": "Zabaione with Marsala", "local": "zabaione al Marsala", "desc": "קרם ביצים עם יין מרסלה, תאנה אפויה ותפוז אדום", "pln": 24, "tags": ["veg", "alcohol"] },
+      { "he": "מונטה ביאנקו", "en": "Monte bianco", "local": "monte bianco", "desc": "מרנג, קרם ערמונים, דומדמניות שחורות וקצפת", "pln": 26, "tags": ["veg"] },
+      { "he": "פרופיטרול", "en": "Profiteroles", "local": "profiterole", "desc": "פחזניות עם קצפת וניל ושוקולד", "pln": 22, "tags": ["veg"] },
+      { "he": "טירמיסו", "en": "Tiramisù", "local": "tiramisù", "desc": "טירמיסו קלאסי", "pln": 22, "tags": ["veg"] },
+      { "he": "סורבה לימון", "en": "Lemon sorbet", "local": "sorbetto al limone", "desc": "סורבה לימון", "pln": 14, "tags": ["vegan"] }
+    ]},
+    { "he": "שתייה וקפה", "en": "Drinks & coffee", "items": [
+      { "he": "מיץ תפוזים סחוט", "en": "Fresh orange juice", "local": "świeży sok pomarańczowy", "pln": 16 },
+      { "he": "לימונדה ביתית עם ברגמוט", "en": "Homemade bergamot lemonade", "local": "limonata", "pln": 14 },
+      { "he": "תה קר אפרסקים ביתי", "en": "Homemade peach iced tea", "local": "tè freddo", "pln": 14 },
+      { "he": "קולה / קולה זירו", "en": "Coca-Cola / Zero", "local": "cola", "pln": 12 },
+      { "he": "מים San Pellegrino / Aqua Panna", "en": "Water", "local": "acqua", "variants": [{ "he": "250 מ\"ל", "pln": 14 }, { "he": "750 מ\"ל", "pln": 22 }] },
+      { "he": "אספרסו", "en": "Espresso", "local": "caffè", "pln": 9 },
+      { "he": "מקיאטו", "en": "Macchiato", "local": "macchiato", "pln": 10 },
+      { "he": "קפוצ'ינו", "en": "Cappuccino", "local": "cappuccino", "pln": 14 },
+      { "he": "לאטה", "en": "Latte", "local": "latte", "pln": 16 },
+      { "he": "שוקו חם", "en": "Hot chocolate", "local": "cioccolato", "pln": 14 },
+      { "he": "תה (כל הסוגים)", "en": "Tea", "local": "tè", "pln": 14 }
+    ]}
+  ]
+}

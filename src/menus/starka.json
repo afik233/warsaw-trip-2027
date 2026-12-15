@@ -1,0 +1,50 @@
+{
+  "placeId": "starka",
+  "source": "https://starka-restauracja.pl/wp-content/uploads/menu_food_pl.pdf",
+  "checked": "2026-12-15",
+  "notes": [
+    "מטבח פולני בקז'ימייז' – הרבה חזיר ובייקון (boczek). שימו לב לתגיות.",
+    "דמי שירות 10% רק לשולחנות של 6–8 ומעלה – אצלנו אין.",
+    "\"ז'ל שזיפים / ז'ל אשחר\" – תוספת קישוט שמופיעה בהרבה מנות."
+  ],
+  "sections": [
+    { "he": "ראשונות", "en": "Starters", "items": [
+      { "he": "פירוגי רוסקי (תפו\"א וגבינה) – 5 יח'", "en": "Pierogi ruskie (potato & cheese), 5 pcs", "local": "Pierogi ruskie", "desc": "פירוגי בעבודת יד", "pln": 35, "tags": ["veg"] },
+      { "he": "פירוגי תרד, גבינת כבשים ושום דובים – 5 יח'", "en": "Pierogi with spinach, bundz cheese & wild garlic, 5 pcs", "local": "Pierogi ze szpinakiem", "pln": 37, "tags": ["veg"] },
+      { "he": "פירוגי לחי בקר וחזיר – 5 יח'", "en": "Pierogi with beef cheeks & pork, 5 pcs", "local": "Pierogi z policzkami wołowymi", "desc": "עם מיורן", "pln": 39, "tags": ["pork"] },
+      { "he": "מיקס פירוגי – 6 יח'", "en": "Pierogi mix, 6 pcs", "local": "Mix pierogów", "desc": "רוסקי, תרד, ולחי בקר עם חזיר", "pln": 45, "tags": ["pork"], "note": "יש בתוכו 2 פירוגי עם חזיר" },
+      { "he": "הרינג עם צ'יסר וודקה (20 מ\"ל)", "en": "Herring with a shot of vodka", "local": "Śledzik Czesi z wódeczką", "desc": "תפו\"א אפוי, סלק, שמנת עם ציפורן, ג'ל שזיפים ולחמנייה", "pln": 39, "tags": ["fish", "alcohol"] },
+      { "he": "גזר צלוי עם פיסטוקים", "en": "Roasted carrots with pistachios", "local": "Pieczone marchewki z pistacjami", "desc": "מוס סלק ואוכמניות, צנוניות חמות עם נענע, רימון, רוטב אגוזים ושמן צ'ילי", "pln": 43, "tags": ["veg"] },
+      { "he": "דלעת מקורמלת", "en": "Caramelised pumpkin", "local": "Karmelizowana dynia", "desc": "דיפ טופו מעושן, גרמולטה פטרוזיליה וגרעיני דלעת", "pln": 45, "tags": ["vegan"] },
+      { "he": "טרטר פילה בקר מעושן עם חמוצים ביתיים", "en": "Smoked beef tenderloin tartare with pickles", "local": "Podwędzany tatar z polędwicy wołowej", "desc": "פטריות כבושות, מלפפון חמוץ, חלמון שליו, צלפים ולחמנייה בחמאת שום שחור", "pln": 59 },
+      { "he": "קרש נקניקים (ל-3–4 אנשים)", "en": "Cold cuts board (for 3–4)", "local": "Deska zakąsek z wędlinami", "desc": "נקניקיות, נקניק כפרי, פילה חזיר מעושן, בייקון, פטה, סלט ירקות פולני, שומן חזיר ולחם", "pln": 139, "tags": ["pork"] }
+    ]},
+    { "he": "מרק וסלט", "en": "Soup & salad", "items": [
+      { "he": "זלבייקה קרקובאית (מרק חמוץ) בקערת לחם", "en": "Kraków-style zalewajka (sour soup) in a bread bowl", "local": "Zalewajka po krakowsku", "desc": "נקניק, בייקון, פטריות יער, ביצה, פירה עם חזרת, שמנת ושמיר", "pln": 45, "tags": ["pork"] },
+      { "he": "סלט סטרקה", "en": "Starka salad", "local": "Sałatka Starka", "desc": "עלים, תרד, אדממה, גזר, קישוא כבוש, אגס צלוי, אוכמניות, סלק, אגוזי מלך מקורמלים וויניגרט דבש-לימון", "pln": 47, "tags": ["veg"], "variants": [{ "he": "בסיס", "pln": 47 }, { "he": "+ גבינת עיזים על קרוטון", "pln": 59 }, { "he": "+ עוף בגריל", "pln": 59 }] }
+    ]},
+    { "he": "עיקריות", "en": "Main courses", "items": [
+      { "he": "מצ'נקה קרקובאית", "en": "Maczanka (Kraków pork sandwich)", "local": "Maczanka po krakowsku", "desc": "לחמניית אדים עם צוואר חזיר בבישול איטי, בייקון ובצל, ירקות כבושים וחזרת", "pln": 62, "tags": ["pork"] },
+      { "he": "חזה עוף בגריל עם רימון וצ'ילי", "en": "Grilled chicken breast with pomegranate & chili", "local": "Grillowana pierś z kurczaka", "desc": "סו-ויד, גזר צלוי עם פיסטוקים, רוטב שמרלים (פטריות) ופירה עם חזרת", "pln": 63 },
+      { "he": "פילה חזיר ממולא בייקון", "en": "Herbed pork tenderloin stuffed with bacon", "local": "Polędwiczka wieprzowa nadziewana boczkiem", "desc": "פירה דלעת, חמוציות ביין, רוטב פלפל ותפו\"א הסלבק", "pln": 67, "tags": ["pork"] },
+      { "he": "חזה ברווז בתפוז ומיורן", "en": "Duck breast with orange & marjoram", "local": "Pierś z kaczki", "desc": "סו-ויד, מוגש מדיום. פירה דלעת, כרוב אדום עם חמוציות, רוטב פטל שחור ותפו\"א הסלבק", "pln": 75 },
+      { "he": "לחיי בקר", "en": "Beef cheeks", "local": "Policzki wołowe", "desc": "רוטב ציידים עם בייקון ופפריקה, סלק כבוש, גזר צלוי ופירה עם חזרת", "pln": 82, "tags": ["pork"], "variants": [{ "he": "בצלחת", "pln": 82 }, { "he": "בקערת לחם", "pln": 92 }], "note": "הבייקון בתוך הרוטב – לא מתאים לאמא ונועם" },
+      { "he": "סלמון ברוטב קוויאר", "en": "Salmon in creamy caviar sauce", "local": "Delikatny łosoś w kremowym sosie kawiorowym", "desc": "סלק כבוש, ברוקולי, קישוא צרוב ופירה עם חזרת", "pln": 98, "tags": ["fish"] },
+      { "he": "סטייק פילה בקר", "en": "Beef tenderloin steak", "local": "Stek z polędwicy wołowej", "desc": "חמאת שום שחור, לימון ואורגנו, פירה דלעת, ירקות בגריל, תפו\"א הסלבק, רוטב פלפל ורוטב שמרלים", "pln": 129 },
+      { "he": "ירקות עונה צלויים בדבש עם גבינת שמנת", "en": "Honey-roasted seasonal vegetables with cream cheese", "local": "Pieczone warzywa sezonowe", "desc": "מוס סלק, פירה דלעת וגרעינים קלויים", "pln": 65, "tags": ["veg"] },
+      { "he": "שוק חזיר (גולונקה) בקרום פריך", "en": "Crispy pork knuckle (golonka)", "local": "Golonka luzowana", "desc": "כרוב מטוגן עם בייקון, פירה עם חזרת, רוטב בלסמי, BBQ, חרדל וחזרת. המתנה כ-45 דק'", "tags": ["pork"], "variants": [{ "he": "חצי (כ-350 ג')", "pln": 69 }, { "he": "שלם (כ-800 ג', ל-2)", "pln": 139 }] }
+    ]},
+    { "he": "תוספות", "en": "Sides", "items": [
+      { "he": "צ'יפס סטייק", "en": "Steak fries", "local": "Frytki stekowe", "pln": 15, "tags": ["vegan"] },
+      { "he": "סלט סטרקה קטן", "en": "Mini Starka salad", "local": "Mini sałatka Starka", "pln": 25, "tags": ["veg"] }
+    ]},
+    { "he": "קינוחים", "en": "Desserts", "items": [
+      { "he": "עוגת תפוחים חמה (שרלוטקה)", "en": "Warm baked-apple szarlotka", "local": "Szarlotka z pieczonych jabłek", "desc": "פירורי חמאה שרופה, קרמל תפוחים, גלידת שמנת חמוצה, רוטב וניל וקצפת", "pln": 38, "tags": ["veg"] },
+      { "he": "עוגת גבינה ופרג", "en": "Creamy cheese & poppy seed cake", "local": "Kremowy seromak z Lanckorony", "desc": "פירורי עוגת דבש, שזיפים בקינמון ומרציפן, רוטב שוקולד וקצפת", "pln": 38, "tags": ["veg"] },
+      { "he": "עוגת אגוזים של סבתא", "en": "Grandma's walnut cake", "local": "Tort orzechowy", "desc": "קרם קפה, ליקר בייליס, מרנג קוקוס ושקדים", "pln": 39, "tags": ["veg", "alcohol"] }
+    ]},
+    { "he": "ליקרים ביתיים", "en": "House nalewki", "items": [
+      { "he": "נאלבקה – ליקר פירות ביתי (40 מ\"ל)", "en": "Homemade fruit liqueur (40 ml)", "local": "Nalewka", "desc": "טעמים: תפוח-קינמון, אגס, פטל, חמוציות, תות, דומדמניות, מנגו, ג'ינג'ר, נענע ועוד", "pln": 18, "tags": ["alcohol"] }
+    ]}
+  ]
+}

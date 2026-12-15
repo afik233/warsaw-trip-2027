@@ -107,6 +107,19 @@ details{margin:.5rem 0}
 summary{cursor:pointer;font-weight:700;min-height:2.6rem;display:flex;align-items:center}
 .clock-row{display:flex;gap:.6rem}
 .meet{border-inline-start:5px solid var(--accent)}
+.menu-sec{margin-top:1.2rem}
+.menu-sec h2{margin-bottom:.2rem}
+.mi{display:block;width:100%;text-align:inherit;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;margin:.45rem 0;cursor:pointer}
+.mi-top{display:flex;gap:.6rem;align-items:flex-start}
+.mi-name{flex:1;font-weight:700}
+.mi-en{font-size:.85em;color:var(--muted);direction:ltr;unicode-bidi:isolate;display:block;text-align:right;margin-top:.1rem}
+.mi-price{font-weight:800;white-space:nowrap;text-align:left}
+.mi-price .small{font-weight:400}
+.mi-desc{margin:.3rem 0 0;font-size:.95em}
+.mi-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.35rem}
+.mi.nofam{opacity:.78}
+.menu-meta{font-size:.85em;color:var(--muted)}
+.w-dish{font-size:2.1rem;font-weight:800;direction:ltr;line-height:1.2}
 .meet-spot{font-weight:700;font-size:1.1rem;margin:.4rem 0 .2rem}
 .clock-box{flex:1;text-align:center;background:var(--chip);border-radius:12px;padding:.6rem .4rem}
 .clock-box .big-num{display:block;line-height:1.2}
@@ -429,6 +442,7 @@ function placeCard(p, w, extra = "") {
     <div class="row wrap small" style="margin-top:.3rem">
       ${p.familyOk ? `<span class="badge ok">מתאים לאמא ונועם</span>` : (p.familyOk === false ? `<span class="badge bad">לא מתאים לאמא ונועם</span>` : "")}
       ${p.indoor === false ? `<span class="badge">בחוץ</span>` : ""}
+      ${menuOf(p.id) ? `<span class="badge">📖 תפריט בעברית</span>` : ""}
       ${extra}
     </div>
   </a>`;
@@ -481,7 +495,8 @@ function eventBlock(x, w, kind) {
       <p class="small muted">${esc(p.address || "")}</p>
       ${dist != null && kind === "next" ? (dist <= WALK_MAX ? `<p>⏱️ זמן הגעה ברגל ${o.label}: ~${walkMinutes(dist)} דק' (${fmtDist(dist)}, הערכה בקו אווירי)</p>` : (dist <= 30000 ? `<p>🚕 ${fmtDist(dist)} ${o.label} – רחוק להליכה, עדיף מונית או תחבורה ציבורית</p>` : "")) : ""}` : ""}
     ${x.it.note ? `<p class="small">${esc(x.it.note)}</p>` : ""}
-    ${b ? `<p class="small">📋 הזמנה: <b class="ltr">${esc(b.ref || "")}</b>${b.people ? ` · ${b.people} אנשים` : ""}</p>` : ""}
+    ${b ? `<p class="small">📋 ${b.ref ? `הזמנה: <b class="ltr">${esc(b.ref)}</b>` : "יש הזמנה"}${b.people ? ` · ${b.people} אנשים` : ""}</p>` : ""}
+    ${x.it.backupPlaceId && PLACES[x.it.backupPlaceId] ? `<p class="small">🔁 חלופה: <a href="#/place/${encodeURIComponent(x.it.backupPlaceId)}" data-place-link="${esc(x.it.backupPlaceId)}">${esc(PLACES[x.it.backupPlaceId].name)}</a></p>` : ""}
     ${p && kind === "next" ? navButtons(p) : ""}
   </div>`;
 }
@@ -542,7 +557,8 @@ function renderDays(date) {
       <div><span class="tl-time">${esc(it.time)}${it.end ? "–" + esc(it.end) : ""}</span>${cls === "now" ? ` <span class="badge ok">עכשיו</span>` : ""}</div>
       <div><b>${esc(it.title)}</b></div>
       ${p ? `<a href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}">${esc(p.name)}${localName(p) ? ` <span class="name-en">${esc(localName(p))}</span>` : ""}</a>` : ""}
-      ${b ? `<div class="small">📋 הזמנה <span class="ltr">${esc(b.ref || "")}</span></div>` : ""}
+      ${b ? `<div class="small">📋 ${b.ref ? `הזמנה <span class="ltr">${esc(b.ref)}</span>` : "יש הזמנה"}${b.people ? ` · ${b.people} אנשים` : ""}</div>` : ""}
+      ${it.backupPlaceId && PLACES[it.backupPlaceId] ? `<div class="small">🔁 חלופה: <a href="#/place/${encodeURIComponent(it.backupPlaceId)}" data-place-link="${esc(it.backupPlaceId)}">${esc(PLACES[it.backupPlaceId].name)}</a></div>` : ""}
       ${it.note ? `<div class="small muted">${esc(it.note)}</div>` : ""}
     </div>`;
   }).join("") + `</div>`;
@@ -567,7 +583,8 @@ const normalize = s => String(s || "").toLowerCase()
 function haystack(p) {
   if (p._hay) return p._hay;
   const dishes = p.order ? [].concat(p.order.family || [], p.order.afikOnly || []).map(d => d.local + " " + d.he).join(" ") : "";
-  p._hay = normalize([p.name, p.nameEn, p.nameLocal, catOf(p).he, p.area, p.address, (p.tags || []).join(" "), p.summary, dishes,
+  const mm = menuOf(p.id); const menuTxt = mm ? mm.sections.map(sc => sc.items.map(it => it.he + " " + it.en).join(" ")).join(" ") : "";
+  p._hay = normalize([p.name, p.nameEn, p.nameLocal, catOf(p).he, p.area, p.address, (p.tags || []).join(" "), p.summary, dishes, menuTxt,
     p.familyOk ? "מתאים לאמא ונועם" : "", p.sweet ? "מתוק מתוקים קינוח" : "", p.indoor ? "מקורה" : ""].join(" "));
   p._name = normalize([p.name, p.nameEn, p.nameLocal].join(" "));
   return p._hay;
@@ -693,6 +710,8 @@ function renderPlace(id) {
       ${web ? `<a class="btn" href="${esc(web)}" target="_blank" rel="noopener" data-link="web">🌐 אתר</a>` : ""}
       ${menu ? `<a class="btn" href="${esc(menu)}" target="_blank" rel="noopener" data-link="menu">📄 תפריט מלא</a>` : ""}
     </div>`;
+  const mn = menuOf(p.id);
+  if (mn) html += `<a class="btn primary block" href="#/menu/${encodeURIComponent(p.id)}" data-menu-link="${esc(p.id)}" style="margin-top:.6rem">📖 התפריט בעברית (${menuCount(mn)} מנות)</a>`;
   if (b) html += `<div class="card hl"><h3>📋 ההזמנה שלנו</h3>
       <p>${esc(fmtDateHe(b.date))} · <span class="ltr">${esc(b.time)}</span>${b.people ? ` · ${b.people} אנשים` : ""}</p>
       ${b.ref ? `<p>מספר הזמנה: <b class="ltr">${esc(b.ref)}</b></p>` : ""}
@@ -717,6 +736,73 @@ function renderPlace(id) {
   if (usedIn.length) html += `<h2>בתוכנית</h2><div class="card">${usedIn.map(x => `<p>${x}</p>`).join("")}</div>`;
   return html;
 }
+/* ===== Hebrew menu (data.menus[placeId], merged by build.mjs from menus/*.json) ===== */
+const MTAG = { pork: ["🐷 לאפיק בלבד", "bad"], seafood: ["🦐 פירות ים – לא לאמא ונועם", "bad"], fish: ["🐟 דג", ""], veg: ["🌱 צמחוני", "ok"], vegan: ["🌿 טבעוני", "ok"], spicy: ["🌶️ חריף", ""], alcohol: ["🍷 עם אלכוהול", ""] };
+const menuOf = id => (DATA.menus || {})[id] || null;
+const menuCount = m => m.sections.reduce((n, s) => n + s.items.length, 0);
+const famOk = it => !(it.tags || []).some(t => t === "pork" || t === "seafood");
+let MF = { family: !!store.get("menuFilter", {}).family, q: "" }, lastMenuId = null;
+function menuPrice(it) {
+  if (it.priceText) return `<span class="small">${esc(it.priceText)}</span>`;
+  if (it.variants) return it.variants.map(v => `<span style="display:inline-block">${esc(v.he)} <b>${fmtIls(ils(v.pln))}</b> <span class="small muted ltr">(${fmtPln(v.pln)})</span></span>`).join(" · ");
+  return `<b>${fmtIls(ils(it.pln))}</b><div class="small muted ltr">(${fmtPln(it.pln)})</div>`;
+}
+function menuItemHtml(pid, si, ii, it) {
+  const tags = (it.tags || []).map(t => MTAG[t] ? `<span class="badge ${MTAG[t][1]}">${MTAG[t][0]}</span>` : "").join("");
+  return `<button type="button" class="mi${famOk(it) ? "" : " nofam"}" data-dish="${esc(pid)}|${si}|${ii}">
+    <div class="mi-top"><div class="mi-name">${esc(it.he)}<span class="mi-en">${esc(it.en)}</span></div>${it.variants ? "" : `<div class="mi-price">${menuPrice(it)}</div>`}</div>
+    ${it.variants ? `<div class="mi-desc">${menuPrice(it)}</div>` : ""}
+    ${it.desc ? `<p class="mi-desc">${esc(it.desc)}</p>` : ""}
+    ${it.note ? `<p class="mi-desc small"><b>💡 ${esc(it.note)}</b></p>` : ""}
+    ${tags ? `<div class="mi-tags">${tags}</div>` : ""}
+  </button>`;
+}
+function renderMenu(id) {
+  const p = PLACES[id], m = menuOf(id);
+  if (!p || !m) return `<h1>אין תפריט</h1><a class="btn" href="#/places">חזרה למקומות</a>`;
+  const src = safeUrl(m.source);
+  if (lastMenuId !== id) { MF.q = ""; lastMenuId = id; }
+  return `<a class="btn" href="#/place/${encodeURIComponent(p.id)}">→ ${esc(p.name)}</a>
+    <h1 style="margin-bottom:.2rem">📖 תפריט בעברית</h1>
+    <div>${esc(p.name)}${localName(p) ? ` <span class="name-en">${esc(localName(p))}</span>` : ""}</div>
+    <p class="menu-meta">${menuCount(m)} מנות · מחירים ב-₪ לפי 1 zł = ₪${rate()} · נבדק ${esc(m.checked.split("-").reverse().join("."))}${src ? ` · <a href="${esc(src)}" target="_blank" rel="noopener" data-link="menu-src">התפריט המקורי</a>` : ""}</p>
+    ${(m.notes || []).length ? `<div class="card small">${m.notes.map(n => `<p style="margin:.2rem 0">ℹ️ ${esc(n)}</p>`).join("")}</div>` : ""}
+    <label for="mq" class="sr">חיפוש בתפריט</label>
+    <input id="mq" type="search" placeholder="חיפוש בתפריט: עוף, pasta, דג…" value="${esc(MF.q)}" autocomplete="off">
+    <div class="chips wrap" style="margin-top:.5rem">
+      <button class="chip" type="button" data-mf="family" aria-pressed="${MF.family}">✅ רק מה שמתאים לאמא ונועם</button>
+    </div>
+    <div class="chips" style="margin-top:.4rem" id="menuJump">${m.sections.map((s, i) => `<a class="chip" href="#ms-${i}" data-jump="ms-${i}" style="text-decoration:none">${esc(s.he)}</a>`).join("")}</div>
+    <p class="small muted">לחיצה על מנה מציגה אותה בגדול – להראות למלצר.</p>
+    <div id="menuBody"></div>`;
+}
+function renderMenuBody() {
+  const r = route(); const m = menuOf(r.arg); const box = $("#menuBody"); if (!m || !box) return;
+  const q = normalize(MF.q); let shown = 0;
+  const html = m.sections.map((s, si) => {
+    const items = s.items.map((it, ii) => ({ it, ii })).filter(({ it }) => (!MF.family || famOk(it)) && (!q || normalize([it.he, it.en, it.desc, it.local].join(" ")).includes(q)));
+    shown += items.length;
+    if (!items.length) return "";
+    return `<section class="menu-sec" id="ms-${si}"><h2>${esc(s.he)}${s.en ? ` <span class="name-en">${esc(s.en)}</span>` : ""}</h2>${s.note ? `<p class="small muted">${esc(s.note)}</p>` : ""}
+      ${items.map(({ it, ii }) => menuItemHtml(r.arg, si, ii, it)).join("")}</section>`;
+  }).join("");
+  box.innerHTML = `<p class="small muted" aria-live="polite">${shown === menuCount(m) ? "" : `מוצגות ${shown} מתוך ${menuCount(m)} מנות`}</p>` + (html || `<p class="empty">לא נמצאו מנות. נסו לנקות את החיפוש.</p>`);
+}
+function showDish(key) {
+  const [pid, si, ii] = key.split("|"); const m = menuOf(pid); if (!m) return;
+  const it = m.sections[+si].items[+ii];
+  openOverlay(`<div class="overlay light" role="dialog" aria-modal="true" aria-label="להראות למלצר">
+    <button class="close" type="button" data-close>✕ סגור</button>
+    <div class="waiter-list" style="margin-top:1.2rem">
+      <div class="w-item" style="border:0">Poproszę:</div>
+      <div class="w-dish">${esc(it.local || it.en)}</div>
+      ${it.local && it.local !== it.en ? `<div class="small muted ltr" style="text-align:left">${esc(it.en)}</div>` : ""}
+      <div class="w-he" style="margin-top:.6rem">${esc(it.he)} · ${it.priceText ? esc(it.priceText) : (it.variants ? it.variants.map(v => esc(v.he) + " " + fmtIls(ils(v.pln))).join(" / ") : fmtIls(ils(it.pln)))}</div>
+      ${!famOk(it) ? `<div class="w-he"><b>${(it.tags || []).includes("pork") ? "🐷 לאפיק בלבד" : "🦐 פירות ים – לא לאמא ונועם"}</b></div>` : ""}
+    </div></div>`);
+  keepAwake(true);
+}
+
 function showWaiter(id) {
   const p = PLACES[id]; if (!p) return;
   const dishes = p.order ? (p.order.family || []).concat(p.order.afikOnly || []) : [];
@@ -941,7 +1027,7 @@ function render() {
   if (!DATA) return;
   applyTheme();
   const r = route();
-  const tab = r.section === "place" ? "places" : r.section;
+  const tab = (r.section === "place" || r.section === "menu") ? "places" : r.section;
   document.querySelectorAll(".tabbar a").forEach(a => a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   let html;
   switch (r.section) {
@@ -949,12 +1035,14 @@ function render() {
     case "days": html = renderDays(r.arg); break;
     case "places": html = renderPlaces(); break;
     case "place": html = renderPlace(r.arg); break;
+    case "menu": html = renderMenu(r.arg); break;
     case "tools": html = renderTools(r.arg); break;
     default: html = `<h1>הדף לא נמצא</h1><a class="btn" href="#/now">למסך הראשי</a>`;
   }
   const app = $("#app");
   app.innerHTML = html;
   if (r.section === "places") renderResults();
+  if (r.section === "menu") renderMenuBody();
   if (r.section === "days") { const c = app.querySelector('.chip[aria-pressed="true"]'); if (c) c.scrollIntoView({ block: "nearest", inline: "center" }); }
   if (r.section === "tools" && r.arg === "split") updateSplit();
   if (r.section === "tools" && r.arg === "expenses") updateForHint();
@@ -964,7 +1052,7 @@ function renderBanners() {
   let b = "";
   if (!navigator.onLine) b += `<div class="banner" role="status">אין קליטה – מוצג מידע שמור</div>`;
   const info = [];
-  if (DATA && DATA.meta.demo) info.push("נתוני דמה");
+  if (DATA && DATA.meta.demo) info.push(DATA.meta.demoLabel || "נתוני דמה");
   if (simulatedNow()) { const n = simulatedNow(); info.push(`זמן בדיקה: ${fmtDateHe(n.date)} ${fmtMin(n.min)}`); }
   if (info.length) b += `<div class="banner demo">${esc(info.join(" · "))}</div>`;
   $("#banners").innerHTML = b;
@@ -978,6 +1066,9 @@ document.addEventListener("click", e => {
   if (t.matches("[data-back]")) { if (navCount > 0) history.back(); else location.hash = "#/places"; return; }
   if (t.dataset.driver) { showDriver(t.dataset.driver); return; }
   if (t.dataset.waiter) { showWaiter(t.dataset.waiter); return; }
+  if (t.dataset.dish) { showDish(t.dataset.dish); return; }
+  if (t.dataset.mf) { MF[t.dataset.mf] = !MF[t.dataset.mf]; store.set("menuFilter", { family: MF.family }); t.setAttribute("aria-pressed", MF[t.dataset.mf]); renderMenuBody(); return; }
+  if (t.dataset.jump) { const el = document.getElementById(t.dataset.jump); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); e.preventDefault(); return; }
   if (t.dataset.sweet) { showSweet(); return; }
   if (t.closest("#overlay-root") && t.matches("a[href^='#/']")) { closeOverlay(true); history.replaceState(null, "", t.getAttribute("href")); render(); window.scrollTo(0,0); e.preventDefault(); return; }
   if (t.dataset.f) {
@@ -1015,6 +1106,7 @@ document.addEventListener("change", e => {
 document.addEventListener("input", e => {
   const t = e.target;
   if (t.id === "q") { PF.q = t.value; savePF(); renderResults(); }
+  if (t.id === "mq") { MF.q = t.value; renderMenuBody(); }
   if (t.id === "cvPln") { const v = parseFloat(t.value); $("#cvIls").value = isNaN(v) ? "" : (Math.round(v * rate() * 100) / 100); }
   if (t.id === "cvIls") { const v = parseFloat(t.value); $("#cvPln").value = isNaN(v) ? "" : (Math.round(v / rate() * 100) / 100); }
   if (t.id === "spTotal" || t.id === "spPeople") updateSplit();

@@ -1,0 +1,65 @@
+{
+  "placeId": "otto",
+  "source": "https://ottopompieri.pl/images/nasze-menu/otto-menu-pl-09-2026.pdf",
+  "checked": "2026-12-15",
+  "notes": [
+    "איטלקי – פיצות, פסטות וראשונות. נקניקים איטלקיים (סלמי, מורטדלה, פרושוטו, גואנצ'לה, בייקון) = חזיר.",
+    "קינוחים ושתייה בתפריטים נפרדים באתר – לא תורגמו כאן.",
+    "דמי שירות 10% רק לקבוצות של 8 ומעלה. כרטיס אשראי בלבד."
+  ],
+  "sections": [
+    { "he": "ראשונות", "en": "Antipasti", "items": [
+      { "he": "מוצרלה באפלו עם עגבניות", "en": "Buffalo mozzarella with tomatoes", "local": "Mozzarella di bufala – pomidory", "desc": "שמן זית, בזיליקום ובלסמי", "pln": 47, "tags": ["veg"] },
+      { "he": "מוצרלה באפלו עם קישוא בגריל", "en": "Buffalo mozzarella with grilled zucchini", "local": "Mozzarella di bufala – cukinia", "desc": "רוקולה, צ'ילי ושמן זית", "pln": 45, "tags": ["veg", "spicy"] },
+      { "he": "בוראטה באפלו עם עגבניות", "en": "Buffalo burrata with tomatoes", "local": "Burrata di bufala – pomidory", "pln": 63, "tags": ["veg"] },
+      { "he": "בוראטה באפלו עם קישוא בגריל", "en": "Buffalo burrata with grilled zucchini", "local": "Burrata di bufala – cukinia", "pln": 57, "tags": ["veg", "spicy"] },
+      { "he": "פוקאצ'ה עם שמן זית ורוזמרין", "en": "Focaccia with olive oil & rosemary", "local": "Focaccia", "pln": 12, "tags": ["vegan"] },
+      { "he": "פוקאצ'ה קממבר ודבש", "en": "Cambozola focaccia (camembert & honey)", "local": "Focaccia cambozola", "pln": 29, "tags": ["veg"] },
+      { "he": "פוקאצ'ה בוראטה ומורטדלה", "en": "Focaccia with burrata & pistachio mortadella", "local": "Focaccia z burratą", "desc": "מורטדלה פיסטוקים, פסטו פיסטוק ועגבניות צבעוניות", "pln": 64, "tags": ["pork"] },
+      { "he": "מיקס ברוסקטות", "en": "Mixed bruschetta", "local": "Bruschetta misti", "desc": "עגבנייה-בזיליקום, קישוא-גרנה פדנו, ריקוטה-תרד-צ'ילי", "pln": 23, "tags": ["veg"] },
+      { "he": "ארטישוק בסגנון יהודי (ג'ודיאה)", "en": "Jewish-style artichokes (alla giudia)", "local": "Karczochy judea", "desc": "עם איולי בזיליקום, רוקולה ולימון", "pln": 33, "tags": ["veg"] },
+      { "he": "מגש אנטיפסטי", "en": "Antipasti misti", "local": "Antipasti misti", "desc": "נקניקים, גבינות וירקות עם חרדל פירות", "pln": 49, "tags": ["pork"] },
+      { "he": "ויטלו טונאטו", "en": "Vitello tonnato", "local": "Vitello tonnato", "desc": "עגל ברוטב טונה, צלפים ורוקולה", "pln": 59, "tags": ["fish"] },
+      { "he": "קרפצ'יו בקר", "en": "Beef carpaccio", "local": "Carpaccio z wołowiny", "desc": "רוקולה, גרנה פדנו ושמן זית", "pln": 49 },
+      { "he": "פירות ים דיאבלו", "en": "Diablo frutti di mare", "local": "Diablo frutti di mare", "desc": "שרימפס מלכותי וקלמרי ביין לבן, צ'ילי ושום, עם קרוטון", "pln": 59, "tags": ["seafood", "spicy"] }
+    ]},
+    { "he": "סלטים ומרקים", "en": "Salads & soups", "items": [
+      { "he": "סלט ירוק", "en": "Insalata verde", "local": "Insalata verde", "desc": "עלים, גרנה פדנו, בצל סגול, צנונית, ויניגרט עשבים ושקדים", "pln": 29, "tags": ["veg"] },
+      { "he": "סלט סלק וגבינת עיזים", "en": "Beetroot salad with goat cheese", "local": "Sałata z buraków z kozim serem", "desc": "סלק צבעוני, בלסמי, אגוזי לוז, קרם פרש ורוקולה", "pln": 31, "tags": ["veg"] },
+      { "he": "סלט עגבניות חריף", "en": "Spicy tomato salad", "local": "Pikantna sałata z pomidorów", "desc": "עגבניות צבעוניות, זיתי קלמטה, חלמון, בצל וצ'ילי", "pln": 31, "tags": ["veg", "spicy"] },
+      { "he": "סלט קיסר", "en": "Caesar salad", "local": "Sałata cesarska", "desc": "חסה רומית, גרנה פדנו, ביצה וקרוטוני פולנטה", "variants": [{ "he": "בסיס", "pln": 39 }, { "he": "+ 5 שרימפס", "pln": 68 }], "porkChecked": true, "seafoodChecked": true, "note": "לאמא ונועם – בלי התוספת של השרימפס" },
+      { "he": "קרם עגבניות", "en": "Tomato cream soup", "local": "Krem z pomidorów", "desc": "עם פסטו בזיליקום וריקוטה", "pln": 19, "tags": ["veg"] },
+      { "he": "מרק היום", "en": "Soup of the day", "local": "Zupa dnia", "pln": 19, "note": "לשאול אם יש חזיר" }
+    ]},
+    { "he": "פסטה וריזוטו", "en": "Pasta & risotto", "note": "אפשר לבקש ספגטי ללא גלוטן", "items": [
+      { "he": "טליאטלה גורגונזולה", "en": "Tagliatelle al gorgonzola", "local": "Tagliatelle al gorgonzola", "desc": "תרד, גורגונזולה חריפה, שמנת, יין לבן ושום", "pln": 39, "tags": ["veg", "spicy"] },
+      { "he": "ספגטי לימון ושרימפס", "en": "Spaghetti with lemon & prawns", "local": "Spaghetti alla limone e gamberetti", "pln": 43, "tags": ["seafood"] },
+      { "he": "ספגטי קרבונרה רומאית", "en": "Spaghetti carbonara (Roman)", "local": "Spaghetti alla carbonara di Roma", "desc": "גואנצ'לה (לחי חזיר), חלמון, פקורינו וגרנה פדנו", "pln": 49, "tags": ["pork"] },
+      { "he": "ספגטי שום ושמן עם קלמרי", "en": "Spaghetti aglio olio with calamari", "local": "Spaghetti aglio olio con calamari", "pln": 43, "tags": ["seafood", "spicy"] },
+      { "he": "ספגטי פיסטוק ושרימפס", "en": "Pistachio spaghetti with prawns", "local": "Spaghetti al pistacchio e gamberetti", "pln": 59, "tags": ["seafood"] },
+      { "he": "ספגטי כמהין ופקורינו", "en": "Truffle & pecorino spaghetti", "local": "Spaghetti al tartufo e pecorino", "desc": "שמנת כמהין, מרווה, שום ופטריות", "pln": 49, "tags": ["veg"] },
+      { "he": "פפרדלה ראגו בקר", "en": "Pappardelle with beef ragù", "local": "Pappardelle al ragù", "desc": "בקר, ירקות, רוטב עגבניות ויין אדום", "pln": 41 },
+      { "he": "רביולי כמהין וגבינת עיזים", "en": "Truffle & goat cheese ravioli", "local": "Ravioli al tartufo e capra", "desc": "ברוטב יין-חמאה ומרווה", "pln": 47, "tags": ["veg"] },
+      { "he": "ניוקי עגבניות וסטרצ'טלה", "en": "Gnocchi with tomato & stracciatella", "local": "Gnocchi con pomodoro e stracciatella", "pln": 36, "tags": ["veg"] },
+      { "he": "ריזוטו ירקות בגריל", "en": "Risotto with grilled vegetables", "local": "Risotto con verdure grigliate", "pln": 39, "tags": ["veg"] }
+    ]},
+    { "he": "פיצות", "en": "Pizzas", "items": [
+      { "he": "מרגריטה", "en": "Margherita", "local": "Margherita", "pln": 39, "tags": ["veg"] },
+      { "he": "מרינרה (טבעונית)", "en": "Marinara (vegan)", "local": "Marinara", "pln": 26, "tags": ["vegan"] },
+      { "he": "מרינרה עם תרד ועגבניות", "en": "Marinara with spinach & tomatoes", "local": "Marinara con spinaci e pomodori", "pln": 33, "tags": ["vegan"] },
+      { "he": "לבנה: ארטישוק ולימון", "en": "White pizza: artichoke & lemon", "local": "Limone ai carciofi", "desc": "מוצרלה, ארטישוק, רוקולה, צ'ילי ופקורינו", "pln": 39, "tags": ["veg"] },
+      { "he": "גבינת עיזים", "en": "Formaggio di capra", "local": "Formaggio di capra", "desc": "קישוא בגריל, גבינת עיזים, צ'ילי ודבש", "pln": 49, "tags": ["veg", "spicy"] },
+      { "he": "סטרצ'טלה", "en": "Stracciatella", "local": "Stracciatella", "desc": "עגבניות שרי, רוקולה וצ'ילי", "pln": 51, "tags": ["veg"] },
+      { "he": "יוונית", "en": "Greek", "local": "Grecka", "desc": "עגבניות, חציל, גבינה, צ'ילי וזיתים", "pln": 53, "tags": ["veg", "spicy"] },
+      { "he": "סלמי", "en": "Salame (white)", "local": "Salame", "desc": "מוצרלה, סלמי, פטריות, שום ושרי", "pln": 56, "tags": ["pork"] },
+      { "he": "סלמי חריף", "en": "Salame piccante", "local": "Salame piccante", "pln": 53, "tags": ["pork", "spicy"] },
+      { "he": "ספציאטה – בייקון וצ'ילי", "en": "Speziata – bacon & chili", "local": "Speziata", "pln": 41, "tags": ["pork", "spicy"] },
+      { "he": "מורטדלה וכמהין", "en": "Mortadella & truffle", "local": "Mortadella e tartufo", "pln": 57, "tags": ["pork"] },
+      { "he": "פרושוטו סן דניאלה", "en": "Prosciutto di San Daniele", "local": "Prosciutto di San Daniele", "pln": 59, "tags": ["pork"] }
+    ]},
+    { "he": "סנדוויץ' פיצה", "en": "Pizza sandwich", "items": [
+      { "he": "סנדוויץ' צמחוני", "en": "Veggie pizza sandwich", "local": "Wege", "desc": "פסטו, סטרצ'טלה, ירקות בגריל וארטישוק", "pln": 29, "tags": ["veg"] },
+      { "he": "סנדוויץ' פרושוטו", "en": "Prosciutto pizza sandwich", "local": "Prosciutto di San Daniele", "pln": 39, "tags": ["pork"] }
+    ]}
+  ]
+}

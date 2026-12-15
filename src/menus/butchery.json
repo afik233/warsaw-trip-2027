@@ -1,0 +1,60 @@
+{
+  "placeId": "butchery",
+  "source": "https://butcheryandwine.pl/wp-content/uploads/2023/03/BW_Warszawa_menu.pdf",
+  "checked": "2026-12-15",
+  "notes": [
+    "12.5% דמי שירות מתווספים לכל שולחן (כבר כלול בחשבון – לא צריך טיפ נוסף).",
+    "חלק מהסטייקים מתומחרים ל-100 גרם – המחיר הסופי לפי משקל הנתח.",
+    "התפריט מהאתר הרשמי; דף הקינוחים לא מופיע בו – לשאול את המלצר."
+  ],
+  "sections": [
+    { "he": "ראשונות", "en": "Starters", "items": [
+      { "he": "זלבייקה (מרק חמוץ פולני) עם בייקון", "en": "Polish sour soup with bacon", "local": "Zalewajka z boczkiem", "desc": "מרק חמוץ פולני מסורתי עם בייקון", "pln": 29, "tags": ["pork"] },
+      { "he": "חמון סרנו", "en": "Jamón Serrano Gran Reserva", "local": "Jamón Serrano", "desc": "חזיר מיושן 24 חודשים, עם זיתים", "pln": 31, "tags": ["pork"] },
+      { "he": "הרינג בשמן פשתן", "en": "Herring in linseed oil", "local": "Śledź marynowany", "desc": "הרינג כבוש בשמן פשתן עם תפוח אדמה אפוי", "pln": 36, "tags": ["fish"] },
+      { "he": "מח עצם צלוי", "en": "Roasted bone marrow", "local": "Pieczony szpik kostny", "desc": "מח עצם בקר, סלט פטרוזיליה ולחם קלוי. זמן הכנה ~20 דק'", "pln": 36 },
+      { "he": "סלט חסה רומית", "en": "Baby gem salad", "local": "Sałata rzymska", "desc": "חסה עם רוטב אנשובי ופרמזן", "pln": 38, "tags": ["fish"], "note": "יש אנשובי (דג) ברוטב – מתאים לאמא ונועם" },
+      { "he": "קשנקה (נקניק דם) ביתית", "en": "Home-made black pudding", "local": "Kaszanka", "desc": "נקניק דם עם ביצת עין, חזרת ופירה", "pln": 44, "tags": ["pork"] },
+      { "he": "סלט סלק עם גבינת עיזים", "en": "Beetroot salad with goat cheese", "local": "Sałatka z buraka", "desc": "סלק, גבינת עיזים ואגוזי מלך", "pln": 45, "tags": ["veg"] },
+      { "he": "פרפה כבד אווז", "en": "Foie gras parfait", "local": "Parfait z Foie Gras", "desc": "עם ריבת בצל סגול", "pln": 45 },
+      { "he": "פירוגי זנב שור עם כמהין", "en": "Oxtail dumplings with truffle", "local": "Pierogi z ogonów wołowych", "desc": "כיסונים פולניים ממולאים זנב בקר, עם כמהין", "pln": 46 },
+      { "he": "ויטלו טונאטו", "en": "Vitello tonnato", "local": "Vitello tonnato", "desc": "צלי עגל קר ברוטב טונה וצלפים", "pln": 49, "tags": ["fish"] },
+      { "he": "טרטר בקר של הבית", "en": "Butchery beef tartare", "local": "Butchery tatar wołowy", "desc": "טרטר בקר עם מיונז ליבסטיק", "pln": 51 },
+      { "he": "לביבת תפוחי אדמה עם חדקן מעושן", "en": "Potato cake with smoked sturgeon", "local": "Baba ziemniaczana", "desc": "עם קרם פרש", "pln": 54, "tags": ["fish"] },
+      { "he": "שרימפס מוקפץ ביין לבן וצ'ילי", "en": "Pan-fried prawns with white wine & chili", "local": "Smażone krewetki", "pln": 59, "tags": ["seafood", "spicy"] },
+      { "he": "טרטר טונה עם אבוקדו", "en": "Tuna tartare with avocado", "local": "Tatar z tuńczyka", "pln": 65, "tags": ["fish"] },
+      { "he": "תמנון צלוי", "en": "Grilled octopus", "local": "Grillowana ośmiornica", "desc": "עם זיתים שחורים ופלפלים קלויים", "pln": 79, "tags": ["seafood"] },
+      { "he": "סקאלופס עם נקניק דם", "en": "Seared scallops with boudin noir", "local": "Przegrzebki", "desc": "סקאלופס צרובים, נקניק דם ותפוח מקורמל", "pln": 86, "tags": ["seafood", "pork"] },
+      { "he": "קרפצ'יו פילה בקר עם קוויאר וכמהין", "en": "Beef carpaccio with caviar & black truffle", "local": "Carpaccio z polędwicy wołowej", "desc": "קוויאר חדקן סיבירי וכמהין שחורה", "pln": 135, "tags": ["fish"] }
+    ]},
+    { "he": "גריל וסטייקים", "en": "Grill", "note": "\"ל-100 ג'\" = המחיר תלוי במשקל הנתח שמגישים. לשאול כמה שוקל לפני שמזמינים.", "items": [
+      { "he": "פרגית שלמה בגריל", "en": "Grilled whole baby chicken", "local": "Grillowany młody kurczak", "desc": "450 ג', עם צ'יפס וסלט מלפפון ובצל", "pln": 99 },
+      { "he": "פלאנק סטייק עם שרימפס", "en": "Flank steak with prawns (USA Prime)", "local": "Flank steak", "desc": "180 ג', עם שרימפס ורוטב שום ושמן זית", "pln": 139, "tags": ["seafood"], "note": "לבקש בלי שרימפס (bez krewetek) – ואז מתאים לאמא ונועם" },
+      { "he": "ניו יורק סטייק – פולין, 28 יום יישון", "en": "New York steak – Poland, dry aged 28 days", "local": "New York stek 28 dni", "desc": "300 ג'", "pln": 149 },
+      { "he": "ניו יורק סטייק – פולין, 90 יום יישון", "en": "New York steak – Poland, dry aged 90 days", "local": "New York stek 90 dni", "variants": [{ "he": "ל-100 ג'", "pln": 89 }] },
+      { "he": "ניו יורק סטייק – ארגנטינה, אנגוס שחור", "en": "New York steak – Argentina, Black Angus", "local": "New York stek Argentyna", "desc": "300 ג'", "pln": 195 },
+      { "he": "ניו יורק סטייק – ארה\"ב פריים", "en": "New York steak – USA Prime Black Angus", "local": "New York stek USA Prime", "variants": [{ "he": "ל-100 ג'", "pln": 79 }] },
+      { "he": "אנטריקוט – פולין, 28 יום יישון", "en": "Rib eye – Poland, dry aged 28 days", "local": "Rib Eye stek 28 dni", "variants": [{ "he": "300 ג'", "pln": 149 }, { "he": "500 ג'", "pln": 249 }] },
+      { "he": "אנטריקוט – פולין, 90 יום יישון", "en": "Rib eye – Poland, dry aged 90 days", "local": "Rib Eye stek 90 dni", "variants": [{ "he": "ל-100 ג'", "pln": 89 }] },
+      { "he": "אנטריקוט – ארגנטינה, אנגוס שחור", "en": "Rib eye – Argentina, Black Angus", "local": "Rib Eye stek Argentyna", "desc": "300 ג'", "pln": 189 },
+      { "he": "אנטריקוט – אוסטרליה, אנגוס שחור", "en": "Rib eye – Australia, Black Angus", "local": "Rib Eye stek Australia", "variants": [{ "he": "ל-100 ג'", "pln": 99 }] },
+      { "he": "פילה בקר – ספרד, רוביה גאייגה", "en": "Beef fillet – Spain, Rubia Gallega", "local": "Polędwica wołowa", "variants": [{ "he": "ל-100 ג'", "pln": 79 }] },
+      { "he": "שאטובריאן לשניים", "en": "Chateaubriand for 2", "local": "Chateaubriand", "desc": "ספרד, רוביה גאייגה", "variants": [{ "he": "ל-100 ג'", "pln": 79 }] },
+      { "he": "טי-בון לשניים", "en": "T-bone steak for 2", "local": "T-Bone stek", "desc": "פולין, 45 יום יישון", "variants": [{ "he": "ל-100 ג'", "pln": 69 }] },
+      { "he": "טומהוק וואגיו לשניים", "en": "Tomahawk Wagyu steak for 2", "local": "Tomahawk Wagyu", "desc": "אוסטרליה", "variants": [{ "he": "ל-100 ג'", "pln": 139 }] },
+      { "he": "וואגיו הידה A5 יפני", "en": "Wagyu Hida A5, Japan", "local": "Wagyu Hida", "variants": [{ "he": "ל-100 ג'", "pln": 339 }] },
+      { "he": "סטייק הליבוט בגריל", "en": "Grilled halibut steak", "local": "Stek z halibuta", "desc": "עם ברוקולי ורוטב חמאה לבן", "variants": [{ "he": "ל-100 ג'", "pln": 59 }], "tags": ["fish"] },
+      { "he": "רוטב לבחירה", "en": "Sauce", "local": "Sos", "desc": "פלפל ירוק, ברנז, מדירה, צ'ימיצ'ורי, קטשופ ביתי, מיונז, חרדל דיז'ון", "pln": 7 }
+    ]},
+    { "he": "תוספות", "en": "Sides", "items": [
+      { "he": "צ'יפס בעבודת יד", "en": "Hand-cut chips", "local": "Frytki", "pln": 18, "tags": ["vegan"] },
+      { "he": "פירה עם כמהין", "en": "Mashed potatoes with truffle", "local": "Purée ziemniaczane z truflą", "pln": 29, "tags": ["veg"] },
+      { "he": "סלט עלים", "en": "Mixed salad", "local": "Mieszane sałaty", "pln": 15, "tags": ["vegan"] },
+      { "he": "פטריות בגריל", "en": "Grilled mushrooms", "local": "Grillowane grzyby", "pln": 29, "tags": ["veg"] },
+      { "he": "תרד מוקפץ", "en": "Sautéed spinach", "local": "Szpinak saute", "pln": 21, "tags": ["veg"] },
+      { "he": "רטטוי ירקות", "en": "Vegetable ratatouille", "local": "Ratatouille", "pln": 29, "tags": ["vegan"] },
+      { "he": "ברוקולי בגריל עם שקדים", "en": "Grilled broccoli with almonds", "local": "Grillowane brokuły", "pln": 26, "tags": ["veg"] },
+      { "he": "סלק מוקפץ", "en": "Roasted beets", "local": "Buraczki zasmażane", "pln": 24, "tags": ["veg"] }
+    ]}
+  ]
+}

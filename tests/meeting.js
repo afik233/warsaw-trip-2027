@@ -3,7 +3,7 @@ const { chromium, check, newCtx, newPage, summary } = require('./helpers');
 const fs = require('fs'), os = require('os'), path = require('path'), { spawnSync } = require('child_process');
 const BASE = 'http://127.0.0.1:8090/';
 (async () => {
-  const data = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src', 'data.json'), 'utf8'));
+  const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixture', 'data.json'), 'utf8'));
   const P = Object.fromEntries(data.places.map(p => [p.id, p]));
   const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
   const ctx = await newCtx(browser); const page = await newPage(ctx);
@@ -62,7 +62,7 @@ const BASE = 'http://127.0.0.1:8090/';
   await page.locator('main .meet').screenshot({ path: '/tmp/meet.png' });
   // offline single file
   const p2 = await newPage(ctx);
-  await p2.goto('file://' + path.join(__dirname, '..', 'dist', 'warsaw-trip-offline.html') + '?now=2027-01-07T14:00#/now'); await p2.waitForSelector('#clockCard');
+  await p2.goto('file://' + path.join(__dirname, '..', 'dist-test', 'warsaw-trip-offline.html') + '?now=2027-01-07T14:00#/now'); await p2.waitForSelector('#clockCard');
   check('offline file: meeting point shown', (await p2.locator('main .meet').innerText()).includes(m7.spot));
   check('no JS errors', page._errors.length === 0 && p2._errors.length === 0, page._errors.concat(p2._errors).join('|'));
   await browser.close();
@@ -70,7 +70,7 @@ const BASE = 'http://127.0.0.1:8090/';
   const runBuild = (mutate) => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mpb-')); fs.cpSync(path.join(__dirname, '..', 'src'), path.join(dir, 'src'), { recursive: true });
     fs.copyFileSync(path.join(__dirname, '..', 'build.mjs'), path.join(dir, 'build.mjs'));
-    const d = JSON.parse(fs.readFileSync(path.join(dir, 'src', 'data.json'))); mutate(d); fs.writeFileSync(path.join(dir, 'src', 'data.json'), JSON.stringify(d));
+    fs.rmSync(path.join(dir, 'src', 'menus'), { recursive: true, force: true }); const d = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixture', 'data.json'))); mutate(d); fs.writeFileSync(path.join(dir, 'src', 'data.json'), JSON.stringify(d));
     const r = spawnSync('node', [path.join(dir, 'build.mjs')], { encoding: 'utf8' }); fs.rmSync(dir, { recursive: true, force: true }); return r;
   };
   let r = runBuild(d => { d.days[0].meetingPoint.placeId = 'nope'; });

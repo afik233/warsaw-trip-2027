@@ -1,8 +1,19 @@
 // Build: validate data.json, write dist/site (for Netlify/PWA) and dist/warsaw-trip-offline.html (single file, data inlined).
 import fs from "node:fs"; import path from "node:path"; import crypto from "node:crypto";
 const root = path.dirname(new URL(import.meta.url).pathname);
-const src = path.join(root, "src"), out = path.join(root, "dist"), site = path.join(out, "site");
-const data = JSON.parse(fs.readFileSync(path.join(src, "data.json"), "utf8"));
+// usage: node build.mjs [--data path/to/data.json] [--out dir]   (tests build tests/fixture → dist-test)
+const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
+const src = path.join(root, "src");
+const dataPath = path.resolve(arg("--data") || path.join(src, "data.json"));
+const out = path.resolve(arg("--out") || path.join(root, "dist")), site = path.join(out, "site");
+const data = JSON.parse(fs.readFileSync(dataPath, "utf8"));
+// menus live in <data dir>/menus/<placeId>.json and are merged into data.menus
+const menuDir = path.join(path.dirname(dataPath), "menus");
+data.menus = data.menus || {};
+if (fs.existsSync(menuDir)) for (const f of fs.readdirSync(menuDir).filter(f => f.endsWith(".json")).sort()) {
+  const m = JSON.parse(fs.readFileSync(path.join(menuDir, f), "utf8"));
+  data.menus[m.placeId] = m;
+}
 
 // ---- validation ----
 const errors = [], warnings = [];
@@ -35,6 +46,7 @@ for (const d of data.days) {
     if (it.time < prev) errors.push(`day ${d.date}: items not sorted at ${it.time}`); prev = it.time;
     if (it.placeId && !ids.has(it.placeId)) errors.push(`day ${d.date} "${it.title}": unknown place ${it.placeId}`);
     if (it.bookingId && !bids.has(it.bookingId)) errors.push(`day ${d.date} "${it.title}": unknown booking ${it.bookingId}`);
+    if (it.backupPlaceId && !ids.has(it.backupPlaceId)) errors.push(`day ${d.date} "${it.title}": unknown backup place ${it.backupPlaceId}`);
   }
   for (const k of ["rain","tired"]) for (const x of (d.planB?.[k] || [])) if (x.placeId && !ids.has(x.placeId)) errors.push(`day ${d.date} planB ${k}: unknown place ${x.placeId}`);
   const mp = d.meetingPoint;
@@ -47,6 +59,25 @@ for (const d of data.days) {
       if (mpl.city !== d.city) warnings.push(`day ${d.date} meetingPoint ${mp.placeId} is in ${mpl.city}, day city is ${d.city}`);
     }
     if (!mp.spot || !String(mp.spot).trim()) errors.push(`day ${d.date} meetingPoint: "spot" (exact spot, e.g. by the main entrance) is required`);
+  }
+}
+const TAGS = new Set(["pork", "seafood", "fish", "veg", "vegan", "spicy", "alcohol"]);
+for (const [pid, m] of Object.entries(data.menus)) {
+  if (!ids.has(pid)) errors.push(`menu ${pid}: unknown place`);
+  if (!m.source || !/^https?:/.test(m.source) || !dateRe.test(m.checked || "")) errors.push(`menu ${pid}: needs source URL + checked date`);
+  if (!Array.isArray(m.sections) || !m.sections.length) { errors.push(`menu ${pid}: no sections`); continue; }
+  for (const sec of m.sections) {
+    if (!sec.he || !Array.isArray(sec.items) || !sec.items.length) errors.push(`menu ${pid}: bad section ${sec.he || "?"}`);
+    for (const it of sec.items || []) {
+      const nm = `menu ${pid} "${it.he || it.en}"`;
+      if (!it.he || !it.en) errors.push(`${nm}: needs Hebrew + English name`);
+      const prices = it.priceText ? [] : (it.variants ? it.variants.map(v => v.pln) : [it.pln]);
+      if (prices.some(x => typeof x !== "number" || !(x > 0))) errors.push(`${nm}: bad price`);
+      if (it.variants && it.variants.some(v => !v.he)) errors.push(`${nm}: variant needs Hebrew label`);
+      for (const t of it.tags || []) if (!TAGS.has(t)) errors.push(`${nm}: unknown tag ${t}`);
+      if (/חזיר|בייקון|גואנצ'?לה|פרושוטו|נקניק|קותל|שפק/.test((it.he || "") + " " + (it.desc || "")) && !(it.tags || []).includes("pork") && !it.porkChecked) warnings.push(`${nm}: mentions pork-like word but no "pork" tag`);
+      if (/שרימפס|סרטן|צדפ|תמנון|קלמרי|דיונון|לובסטר|מולים|פירות ים/.test((it.he || "") + " " + (it.desc || "")) && !(it.tags || []).includes("seafood") && !it.seafoodChecked) warnings.push(`${nm}: mentions seafood-like word but no "seafood" tag`);
+    }
   }
 }
 if (warnings.length) console.warn("DATA WARNINGS:\n" + warnings.join("\n"));
@@ -75,4 +106,4 @@ let off = html
   .replace('<script type="application/json" id="inline-data"></script>', () => `<script type="application/json" id="inline-data">${safeJson}</script>`);
 if (!off.includes(safeJson.slice(0, 40))) { console.error("inline failed"); process.exit(1); }
 fs.writeFileSync(path.join(out, "warsaw-trip-offline.html"), off);
-console.log(`OK build ${buildId}: ${data.places.length} places, ${data.days.length} days, ${data.bookings.length} bookings; offline file ${(off.length/1024).toFixed(0)} KB`);
+console.log(`OK build ${buildId}: ${data.places.length} places, ${data.days.length} days, ${data.bookings.length} bookings, ${Object.keys(data.menus).length} menus; offline file ${(off.length/1024).toFixed(0)} KB`);

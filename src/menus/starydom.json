@@ -1,0 +1,94 @@
+{
+  "placeId": "starydom",
+  "source": "https://restauracjastarydom.pl/wp-content/uploads/2026/10/zima-2026-tydzien.pdf",
+  "checked": "2026-12-15",
+  "notes": [
+    "תפריט חורף 2026 לימי חול (שישי 8.1 נחשב יום חול). בסופ\"ש יש תפריט אחר.",
+    "10% דמי שירות מתווספים לחשבון.",
+    "מטבח פולני – הרבה חזיר. להזכיר למלצר: לשתיים בלי חזיר ופירות ים (dla dwóch osób bez wieprzowiny i owoców morza)."
+  ],
+  "sections": [
+    { "he": "מנות קרות", "en": "Cold buffet", "items": [
+      { "he": "לחם ביתי עם שומן חזיר וחמוצים", "en": "Homemade bread with lard and pickles", "local": "Domowy chleb ze smalcem", "pln": 29, "tags": ["pork"] },
+      { "he": "הרינג מסורתי", "en": "Traditional herrings", "local": "Śledzie tradycyjne", "desc": "בשמן פשתן עם בצל קצוץ ומלפפון חמוץ", "pln": 49, "tags": ["fish"] },
+      { "he": "הרינג \"מתחת לשמיכה\"", "en": "Herring under the duvet", "local": "Śledź pod pierzyną", "desc": "שכבות תפוח מגורר, סלק וביצה קשה", "pln": 53, "tags": ["fish"] },
+      { "he": "פרוסות סלמון מעושן", "en": "Smoked salmon slices", "local": "Plastry wędzonego łososia", "desc": "עם גבינת קוטג' ביתית, מלפפון וויניגרט דבש-חרדל", "pln": 59, "tags": ["fish"] },
+      { "he": "רגלי חזיר בג'לי", "en": "Jellied pig trotters", "local": "Galareta z wieprzowych nóg", "pln": 53, "tags": ["pork"] },
+      { "he": "טרטר פילה בקר מיושן", "en": "Matured beef tartare", "local": "Tatar z dojrzewającej wołowiny", "pln": 69 },
+      { "he": "קרפצ'יו בקר", "en": "Beef carpaccio", "local": "Carpaccio wołowe", "desc": "עם רוקט ומוס חזרת", "pln": 63 },
+      { "he": "מגש פטה ובשרים צלויים", "en": "Pâtés and roast meats platter", "local": "Deska domowych pasztetów", "desc": "פטה חזיר בר, ברווז, עגל-חזיר, צוואר חזיר ובייקון", "pln": 97, "tags": ["pork"] }
+    ]},
+    { "he": "מרקים", "en": "Soups", "items": [
+      { "he": "מרק עוף כפרי עם אטריות", "en": "Free-range chicken broth with noodles", "local": "Rosół z wiejskiej kury", "pln": 33 },
+      { "he": "מרק היום", "en": "Soup of the day", "local": "Zupa dnia", "desc": "לשאול מה המרק ואם יש בו חזיר", "pln": 37, "porkChecked": true },
+      { "he": "מרק קיבה ורשאי", "en": "Varsovian tripe soup", "local": "Flaki po warszawsku", "desc": "קיבת בקר במרק מתובל", "pln": 39 },
+      { "he": "בורשט אדום עם פירה", "en": "Red beet borscht with potato purée", "local": "Barszcz czerwony", "pln": 37, "tags": ["veg"], "note": "בדרך כלל על ציר ירקות/בשר – לשאול אם חשוב שיהיה צמחוני" },
+      { "he": "ז'ורק על מחמצת", "en": "Traditional żur", "local": "Żur na domowym zakwasie", "desc": "מרק חמוץ עם פטריות פורצ'יני, ביצה ונקניק לבן", "pln": 43, "tags": ["pork"] }
+    ]},
+    { "he": "מנות חמות", "en": "Hot starters", "items": [
+      { "he": "גולומבקי (כרוב ממולא) עגל", "en": "Cabbage rolls stuffed with veal", "local": "Gołąbki z cielęciną", "desc": "ברוטב עגבניות וטימין", "pln": 49 },
+      { "he": "ביגוס ציידים", "en": "Hunter's stew (cabbage & deer)", "local": "Bigos myśliwski", "desc": "כרוב מבושל עם בשר צבי, מנה גדולה", "pln": 53, "note": "ביגוס כולל לפעמים נקניק חזיר – לשאול (czy jest wieprzowina?)" },
+      { "he": "צפלינים שלזיים", "en": "Silesian potato dumplings with veal", "local": "Cepeliny śląskie", "desc": "כופתאות תפוחי אדמה ממולאות עגל", "pln": 55, "note": "לבקש בלי שקווארקי (פירורי שומן חזיר) – bez skwarek" },
+      { "he": "פירוגי לבחירה", "en": "Dumplings of your choice", "local": "Pierogi ruskie / cielęce / z kapustą i grzybami", "desc": "ruskie = תפוחי אדמה וגבינה · cielęce = עגל · z kapustą i grzybami = כרוב ופטריות", "pln": 49, "note": "לבקש bez skwarek (בלי פירורי שומן חזיר מעל)" },
+      { "he": "פירוגי ברווז ותפוח אפוי", "en": "Duck and roasted apple dumplings", "local": "Pierogi z kaczką", "desc": "עם כרוב אדום מקורמל", "pln": 55 },
+      { "he": "שרימפס ברוטב חמאה ושום", "en": "Prawns in garlic butter", "local": "Krewetki w sosie maślanym", "pln": 79, "tags": ["seafood"] }
+    ]},
+    { "he": "סלטים", "en": "Salads", "items": [
+      { "he": "סלט פטה", "en": "Feta salad", "local": "Sałata z serem feta", "desc": "עגבנייה, מלפפון, פלפל ובצל סגול", "pln": 49, "tags": ["veg"] },
+      { "he": "סלט סלק אפוי וגבינה כחולה", "en": "Baked beetroot & blue cheese salad", "local": "Sałata z pieczonym burakiem", "pln": 53, "tags": ["veg"] },
+      { "he": "סלט חזה עוף מושרה", "en": "Marinated chicken breast salad", "local": "Sałata z piersią kurczaka", "pln": 59 },
+      { "he": "סלט גבינת עיזים ואגס כבוש", "en": "Roasted goat cheese & pickled pear salad", "local": "Sałata z kozim serem", "pln": 55, "tags": ["veg"] }
+    ]},
+    { "he": "צמחוני", "en": "Vegetarian", "items": [
+      { "he": "גולומבקי צמחוני", "en": "Vegetarian cabbage rolls", "local": "Gołąbki dla Jaroszy", "desc": "ברוטב פטריות ופטרוזיליה", "pln": 49, "tags": ["veg"] },
+      { "he": "עולש אפוי ביין ודבש", "en": "Baked chicory in wine & linden honey", "local": "Pieczone cykorie", "desc": "עם יוגורט, מלפפון, צנוברים וקייל פריך", "pln": 53, "tags": ["veg"] },
+      { "he": "כופתאות גבינה מתוקות", "en": "Sweet cheese dumplings", "local": "Kluski leniwe", "desc": "עם דובדבנים, חמאה ופירורי לחם", "pln": 49, "tags": ["veg"] },
+      { "he": "פסטה ביתית של היום", "en": "Homemade pasta of the day", "local": "Makaron dnia", "desc": "לשאול מה ברוטב", "pln": 53 },
+      { "he": "פירוגי גבינת עיזים ותרד", "en": "Goat cheese & spinach dumplings", "local": "Pierogi z kozim serem", "pln": 55, "tags": ["veg"] }
+    ]},
+    { "he": "עיקריות", "en": "Mains", "items": [
+      { "he": "דג היום", "en": "Fish of the day", "local": "Ryba dnia", "desc": "דג טרי משתנה מדי יום", "priceText": "מחיר יומי – לשאול", "tags": ["fish"] },
+      { "he": "קציצות בשר עם פירה", "en": "Minced meat cutlets with potato purée", "local": "Kotlety mielone", "desc": "בדרך כלל תערובת חזיר-בקר", "pln": 49, "tags": ["pork"] },
+      { "he": "בקר מבושל עם רוטב חזרת", "en": "Boiled beef shank with horseradish sauce", "local": "Sztuka mięsa", "desc": "שוק בקר בבישול איטי בציר עם ירקות שורש", "pln": 67 },
+      { "he": "לחיי בקר בבישול איטי", "en": "Slow-braised beef cheeks", "local": "Poliki wołowe", "desc": "עם פירה וחמוצים", "pln": 89 },
+      { "he": "שניצל דה-וולאי (עוף קייב)", "en": "Chicken Kyiv", "local": "Kotlet de volaille", "desc": "חזה עוף ממולא חמאה", "pln": 65 },
+      { "he": "צלי צבי ביין אדום", "en": "Deer braised in red wine", "local": "Pieczeń z jelenia", "desc": "עם כופתאות שלזיות וסלק מוקפץ", "pln": 99 },
+      { "he": "חצי עוף כפרי", "en": "Half free-range chicken", "local": "Połówka kurczaka", "desc": "עם סלט ורוטב שמנת", "pln": 59 },
+      { "he": "צלעות חזיר אפויות", "en": "Roasted pork spare ribs", "local": "Pieczone żeberka", "desc": "מנה גדולה עם חזרת טרייה", "pln": 99, "tags": ["pork"] },
+      { "he": "שניצל חזיר (שבובי)", "en": "Pork cutlet fried in lard", "local": "Kotlet schabowy", "pln": 59, "tags": ["pork"] },
+      { "he": "קולביאק אווז", "en": "Goose kulebiak pie", "local": "Kulebiak z gęsiną", "desc": "פשטידה אפויה עם כרוב ופטריות יער", "pln": 93 },
+      { "he": "גולונקה – שוק חזיר", "en": "Pork knuckle", "local": "Golonka", "desc": "עור מזוגג בדבש, עם כרוב מוקפץ", "pln": 79, "tags": ["pork"] },
+      { "he": "חצי ברווז צלוי", "en": "Roast half duck", "local": "Pół kaczki", "desc": "עם פירה וכרוב אדום", "pln": 99 },
+      { "he": "שוק טלה", "en": "Lamb shank", "local": "Gicz jagnięca", "desc": "עם פירה, ירקות צעירים ושום דובים", "pln": 119 },
+      { "he": "שניצלון עוף לילדים", "en": "Kids' chicken cutlet with fries", "local": "Kotlecik drobiowy", "desc": "עם צ'יפס וגזר מגורר", "pln": 39 }
+    ]},
+    { "he": "תוספות", "en": "Extras", "items": [
+      { "he": "תוספת לבחירה", "en": "Side of your choice", "local": "Dodatki", "desc": "תפוחי אדמה אפויים, פירה, צ'יפס, גריסים, כופתאות (קופיטקה / שלזיות), ירקות מאודים, כרוב מוקפץ, סלק, חמוצים, מיזריה (מלפפון בשמנת), סל לחם עם חמאה", "pln": 19 },
+      { "he": "מבחר סלטים ביתיים", "en": "Bouquet of house salads", "local": "Bukiet domowych surówek", "pln": 29, "tags": ["veg"] }
+    ]},
+    { "he": "קינוחים", "en": "Desserts", "items": [
+      { "he": "מזורק קרמל", "en": "Fudge mazurek", "local": "Mazurek kajmakowy", "pln": 31, "tags": ["veg"] },
+      { "he": "עוגת תפוחים", "en": "Apple pie", "local": "Szarlotka", "pln": 33, "tags": ["veg"] },
+      { "he": "עוגת היום", "en": "Cake of the day", "local": "Ciacho dnia", "pln": 35, "tags": ["veg"] },
+      { "he": "עוגת גבינה ביתית", "en": "Homemade cheesecake", "local": "Sernik domowy", "pln": 33, "tags": ["veg"] },
+      { "he": "טארט שוקולד", "en": "Chocolate tarte", "local": "Tarta czekoladowa", "pln": 35, "tags": ["veg"] },
+      { "he": "עוגת שוקולד-פרלינה", "en": "Chocolate praline torte", "local": "Tort czekoladowo-pralinowy", "pln": 37, "tags": ["veg"] },
+      { "he": "עוגת מרנג קפה", "en": "Coffee meringue torte", "local": "Kawowy tort bezowy", "pln": 35, "tags": ["veg"] },
+      { "he": "עוגת מרנג פיסטוק", "en": "Pistachio meringue torte", "local": "Pistacjowy tort bezowy", "pln": 39, "tags": ["veg"] },
+      { "he": "עוגת מרנג וניל", "en": "Vanilla meringue torte", "local": "Waniliowy tort bezowy", "pln": 35, "tags": ["veg"] }
+    ]},
+    { "he": "שתייה וקפה", "en": "Drinks & coffee", "items": [
+      { "he": "אספרסו", "en": "Espresso", "local": "Espresso", "pln": 16 },
+      { "he": "אמריקנו", "en": "Café Americano", "local": "Kawa po amerykańsku", "pln": 18 },
+      { "he": "קפוצ'ינו", "en": "Cappuccino", "local": "Cappuccino", "pln": 21 },
+      { "he": "לאטה", "en": "Latte", "local": "Latte", "pln": 23 },
+      { "he": "תה עלים בקנקן", "en": "Leaf tea (pot)", "local": "Herbata Ronnefeldt", "pln": 22 },
+      { "he": "קומפוט פירות עונתי", "en": "Seasonal fruit compote", "local": "Kompot", "desc": "200 מ\"ל", "pln": 15 },
+      { "he": "קולה / זירו / פאנטה / ספרייט", "en": "Coca-Cola / Zero / Fanta / Sprite", "local": "Coca Cola", "desc": "250 מ\"ל", "pln": 17 },
+      { "he": "מים מינרליים", "en": "Mineral water", "local": "Cisowianka", "variants": [{ "he": "300 מ\"ל", "pln": 17 }, { "he": "700 מ\"ל", "pln": 23 }] },
+      { "he": "מיץ תפוזים סחוט", "en": "Fresh orange juice", "local": "Sok ze świeżych pomarańczy", "desc": "200 מ\"ל", "pln": 25 },
+      { "he": "לימונדה ביתית", "en": "Homemade lemonade", "local": "Domowa lemoniada", "desc": "400 מ\"ל", "pln": 25 },
+      { "he": "בירה מהחבית (קשטלן)", "en": "Draught beer (Kasztelan)", "local": "Kasztelan", "variants": [{ "he": "300 מ\"ל", "pln": 23 }, { "he": "500 מ\"ל", "pln": 25 }], "tags": ["alcohol"] }
+    ]}
+  ]
+}

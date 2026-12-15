@@ -40,7 +40,7 @@ const { chromium, check, newPage, summary, devices } = require('./helpers');
   await page.screenshot({ path: '/tmp/clock.png' });
   // offline single file
   const p2 = await newPage(ctx);
-  await p2.goto('file:///home/user/app/dist/warsaw-trip-offline.html?now=2027-01-08T09:15#/now'); await p2.waitForSelector('#clockCard');
+  await p2.goto('file:///home/user/app/dist-test/warsaw-trip-offline.html?now=2027-01-08T09:15#/now'); await p2.waitForSelector('#clockCard');
   const o = await p2.evaluate(() => [document.querySelector('[data-clock=pl]').textContent, document.querySelector('[data-clock=il]').textContent]);
   check('offline file shows clock (09:15 / 10:15)', o[0] === '09:15' && o[1] === '10:15', o.join());
   const errs = page._errors.concat(p2._errors).filter(e => !e.includes('503')); check('no JS errors (mocked weather 503 ignored)', errs.length === 0, errs.join('|'));
