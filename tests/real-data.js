@@ -25,6 +25,13 @@ const BASE = 'http://127.0.0.1:8092/';
   check('S1 no flight/hotel booking codes on public site', !/ZI7PEQ|45277487/.test(txt));
   check('S1 emergency: 112 + Israeli embassy + hotel, no demo numbers', D.emergency.some(e => e.phone === '+48225970500') && D.emergency.some(e => e.phone === '112') && !D.emergency.some(e => /\+4800000/.test(e.phone) || /דמה/.test(e.label)));
   check('S1 transport places real (no demo text)', ['airport-wwa','station-wwa','station-krk'].every(id => P[id] && !/דמה|לדוגמה/.test(P[id].summary + P[id].name)));
+  // ---- stage 2: sights & museums
+  const SITES = ['nozyk','polin','ghetto-monument','umschlagplatz','ghetto-wall','jewish-cemetery','uprising-museum','pkin-terrace','royal-castle','warsaw-museum','lazienki','suntago','szeroka','remuh','tempel','wawel','wawel-dragon','krk-rynek'];
+  const badSite = SITES.filter(id => !P[id] || !['site','museum'].includes(P[id].category) || !P[id].address || typeof P[id].lat !== 'number' || !P[id].summary || /דמה|לדוגמה/.test(P[id].summary));
+  check('S2 18 real sights/museums with address, coords, summary', !badSite.length, badSite.join(','));
+  const krkWrong = SITES.filter(id => P[id] && (P[id].lat < 50.5) !== (P[id].city === 'krakow'));
+  check('S2 Kraków sights are in Kraków (city matches coords)', !krkWrong.length, krkWrong.join(','));
+  check('S2 POLIN closed on Tuesday and on 6.1 (holiday)', P.polin.hours.tue === 'closed' && P.polin.hoursExceptions['2027-01-06'] === 'closed');
   // 3. every booking sits on its day: main = item with bookingId at same time; backup = backupPlaceId on that day
   const items = D.days.flatMap(d => d.items.map(it => ({ ...it, date: d.date })));
   const bad = [];
@@ -85,6 +92,9 @@ const BASE = 'http://127.0.0.1:8092/';
   await page.goto(BASE + '#/place/hotel'); await page.waitForSelector('main h1');
   t = await page.locator('main').innerText();
   check('S1 UI hotel page: real details + booking card', t.includes('43–44') && t.includes('ההזמנה שלנו'));
+  await page.goto(BASE + '?now=2027-01-07T11:30#/place/polin'); await page.waitForSelector('main h1');
+  t = await page.locator('main').innerText();
+  check('S2 UI POLIN page: Hebrew summary, hours, navigation', t.includes('מדריך קולי בעברית') && t.includes('שעות') && (await page.locator('main [data-link="google"]').count()) >= 1);
   check('no JS errors on real build', page._errors.length === 0, page._errors.slice(0, 2).join(' | '));
   await browser.close();
   process.exit(summary() ? 1 : 0);

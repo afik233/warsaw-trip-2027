@@ -1678,6 +1678,451 @@
         ],
         "afikOnly": []
       }
+    },
+    {
+      "id": "nozyk",
+      "name": "בית הכנסת נוז'יק",
+      "nameEn": "Nożyk Synagogue",
+      "category": "site",
+      "city": "warsaw",
+      "area": "מרכז (ליד המלון)",
+      "address": "Twarda 6, 00-950 Warszawa",
+      "lat": 52.2361165,
+      "lon": 21.00097,
+      "phone": "+48226204324",
+      "website": "https://warszawa.jewish.org.pl/pl/visit/warsaw/nozyk",
+      "indoor": true,
+      "tags": [
+        "מורשת יהודית",
+        "בית כנסת"
+      ],
+      "summary": "בית הכנסת היחיד בוורשה ששרד את המלחמה. 10 דק' הליכה מהמלון. כניסה 10–20 זל' במזומן; סגור בשבת. ⚠️ גוגל מסמן אותו כרגע 'סגור זמנית' – להתקשר לפני."
+    },
+    {
+      "id": "polin",
+      "name": "מוזיאון POLIN",
+      "nameEn": "POLIN Museum of the History of Polish Jews",
+      "category": "museum",
+      "city": "warsaw",
+      "area": "מורנוב",
+      "address": "Mordechaja Anielewicza 6, 00-157 Warszawa",
+      "lat": 52.2494958,
+      "lon": 20.993481,
+      "phone": "+48224710301",
+      "website": "https://www.polin.pl/en",
+      "indoor": true,
+      "tags": [
+        "מורשת יהודית",
+        "מוזיאון",
+        "היסטוריה"
+      ],
+      "summary": "מוזיאון תולדות יהודי פולין. בחמישי הכניסה לתערוכת הקבע חינם; מדריך קולי בעברית. סגור בשלישי ובחג 6.1.",
+      "hours": {
+        "mon": "10:00-18:00",
+        "tue": "closed",
+        "wed": "10:00-18:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "10:00-20:00",
+        "sun": "10:00-18:00"
+      },
+      "hoursExceptions": {
+        "2027-01-06": "closed"
+      }
+    },
+    {
+      "id": "ghetto-monument",
+      "name": "אנדרטת גיבורי הגטו",
+      "nameEn": "Monument to the Ghetto Heroes",
+      "category": "site",
+      "city": "warsaw",
+      "area": "מורנוב (מול POLIN)",
+      "address": "Ludwika Zamenhofa, 00-153 Warszawa",
+      "lat": 52.2497577,
+      "lon": 20.9942259,
+      "indoor": false,
+      "tags": [
+        "מורשת יהודית",
+        "אנדרטה"
+      ],
+      "summary": "האנדרטה למורדי גטו ורשה 1943, בכיכר מול מוזיאון POLIN. בחוץ, פתוח תמיד.",
+      "hours": {
+        "all": "00:00-24:00"
+      }
+    },
+    {
+      "id": "umschlagplatz",
+      "name": "אומשלגפלאץ",
+      "nameEn": "Umschlagplatz Monument",
+      "category": "site",
+      "city": "warsaw",
+      "area": "מורנוב",
+      "address": "Stawki 10, 00-178 Warszawa",
+      "lat": 52.2522722,
+      "lon": 20.9890571,
+      "indoor": false,
+      "tags": [
+        "מורשת יהודית",
+        "אנדרטה"
+      ],
+      "summary": "נקודת הגירוש של יהודי הגטו לטרבלינקה; אנדרטה עם שמות פרטיים. 10 דק' הליכה מ-POLIN. בחוץ, פתוח תמיד.",
+      "hours": {
+        "all": "00:00-24:00"
+      }
+    },
+    {
+      "id": "ghetto-wall",
+      "name": "שריד חומת הגטו",
+      "nameEn": "Warsaw Ghetto Wall (Złota 62)",
+      "category": "site",
+      "city": "warsaw",
+      "area": "ליד המלון",
+      "address": "Złota 62, 00-823 Warszawa",
+      "lat": 52.2307601,
+      "lon": 20.9986541,
+      "indoor": false,
+      "tags": [
+        "מורשת יהודית",
+        "היסטוריה"
+      ],
+      "summary": "קטע מקורי של חומת הגטו בחצר פנימית, 5 דק' הליכה מהמלון. נכנסים דרך השער ברחוב זלוטה 62 (חצר מגורים – בשקט). לפי גוגל: בימי חול 16:00–20:30.",
+      "hours": {
+        "mon": "16:00-20:30",
+        "tue": "16:00-20:30",
+        "wed": "16:00-20:30",
+        "thu": "16:00-20:30",
+        "fri": "16:00-20:30",
+        "sat": "09:00-13:00",
+        "sun": "00:00-24:00"
+      }
+    },
+    {
+      "id": "jewish-cemetery",
+      "name": "בית הקברות היהודי",
+      "nameEn": "Jewish Cemetery (Okopowa)",
+      "category": "site",
+      "city": "warsaw",
+      "area": "וולה",
+      "address": "Okopowa 49/51, 01-063 Warszawa",
+      "lat": 52.244514,
+      "lon": 20.9766719,
+      "phone": "+48228382622",
+      "indoor": false,
+      "tags": [
+        "מורשת יהודית",
+        "היסטוריה"
+      ],
+      "summary": "מבתי הקברות היהודיים הגדולים באירופה – קברי יאנוש קורצ'אק וזמנהוף. 10 דק' מאומשלגפלאץ. סגור בשבת; בשישי עד 15:00. מחשיך ~16:00.",
+      "hours": {
+        "mon": "10:00-16:00",
+        "tue": "10:00-16:00",
+        "wed": "10:00-16:00",
+        "thu": "10:00-16:00",
+        "fri": "10:00-15:00",
+        "sat": "closed",
+        "sun": "10:00-16:00"
+      }
+    },
+    {
+      "id": "uprising-museum",
+      "name": "מוזיאון מרד ורשה",
+      "nameEn": "Warsaw Rising Museum",
+      "category": "museum",
+      "city": "warsaw",
+      "area": "וולה",
+      "address": "Grzybowska 79, 00-844 Warszawa",
+      "lat": 52.2323936,
+      "lon": 20.9810185,
+      "phone": "+48225397905",
+      "website": "https://www.1944.pl/en",
+      "indoor": true,
+      "tags": [
+        "היסטוריה",
+        "מוזיאון"
+      ],
+      "summary": "מרד ורשה 1944 – מוזיאון חווייתי. 2–3 שעות. סגור בשלישי.",
+      "hours": {
+        "mon": "10:00-18:00",
+        "tue": "closed",
+        "wed": "10:00-18:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "10:00-18:00",
+        "sun": "10:00-18:00"
+      }
+    },
+    {
+      "id": "pkin-terrace",
+      "name": "תצפית ארמון התרבות",
+      "nameEn": "Palace of Culture – Viewing Terrace",
+      "category": "site",
+      "city": "warsaw",
+      "area": "מרכז (ליד המלון)",
+      "address": "Pl. Defilad 1, 00-901 Warszawa",
+      "lat": 52.2320344,
+      "lon": 21.0066738,
+      "phone": "+48226567600",
+      "website": "https://pkin.pl/",
+      "indoor": true,
+      "tags": [
+        "תצפית",
+        "נוף"
+      ],
+      "summary": "תצפית בקומה 30 על כל העיר – הכי יפה בשקיעה (~15:45). צמוד למלון.",
+      "hours": {
+        "all": "10:00-20:00"
+      }
+    },
+    {
+      "id": "royal-castle",
+      "name": "הארמון המלכותי",
+      "nameEn": "Royal Castle in Warsaw",
+      "category": "museum",
+      "city": "warsaw",
+      "area": "העיר העתיקה",
+      "address": "Plac Zamkowy 4, 00-277 Warszawa",
+      "lat": 52.2477436,
+      "lon": 21.0141275,
+      "phone": "+48223555170",
+      "website": "https://www.zamek-krolewski.pl/en",
+      "indoor": true,
+      "tags": [
+        "היסטוריה",
+        "ארמון",
+        "מוזיאון"
+      ],
+      "summary": "חדר הכס וחדרי המלך, 1.5–2 שעות. סגור בשני. לקנות כרטיסים מראש באתר.",
+      "hours": {
+        "mon": "closed",
+        "tue": "10:00-17:00",
+        "wed": "10:00-17:00",
+        "thu": "10:00-17:00",
+        "fri": "10:00-17:00",
+        "sat": "10:00-17:00",
+        "sun": "10:00-17:00"
+      }
+    },
+    {
+      "id": "warsaw-museum",
+      "name": "מוזיאון ורשה",
+      "nameEn": "Museum of Warsaw",
+      "category": "museum",
+      "city": "warsaw",
+      "area": "העיר העתיקה (כיכר השוק)",
+      "address": "Rynek Starego Miasta 28, 00-272 Warszawa",
+      "lat": 52.25029,
+      "lon": 21.011999,
+      "phone": "+48222774402",
+      "website": "https://muzeumwarszawy.pl/en/",
+      "indoor": true,
+      "tags": [
+        "היסטוריה",
+        "מוזיאון"
+      ],
+      "summary": "תולדות העיר ב-11 בתים משוחזרים בכיכר העיר העתיקה. 1.5 שעות. חלופה לארמון המלכותי. שעות – לבדוק באתר."
+    },
+    {
+      "id": "lazienki",
+      "name": "הארמון על המים (לאזיינקי)",
+      "nameEn": "Palace on the Isle – Łazienki",
+      "category": "museum",
+      "city": "warsaw",
+      "area": "פארק לאזיינקי",
+      "address": "Agrykola 1, 00-460 Warszawa",
+      "lat": 52.2150475,
+      "lon": 21.035814,
+      "phone": "+48504243783",
+      "website": "https://www.lazienki-krolewskie.pl/en",
+      "indoor": true,
+      "tags": [
+        "ארמון",
+        "פארק"
+      ],
+      "summary": "ארמון קיץ מלכותי בתוך פארק, יפה גם בשלג. ~60 זל'. סגור בשני. שבת לפי גוגל 12:00–20:00.",
+      "hours": {
+        "mon": "closed",
+        "tue": "10:00-17:00",
+        "wed": "10:00-17:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "12:00-20:00",
+        "sun": "12:00-16:00"
+      }
+    },
+    {
+      "id": "suntago",
+      "name": "סונטגו – יום ספא",
+      "nameEn": "Suntago Water World",
+      "category": "site",
+      "city": "warsaw",
+      "area": "ורנצ'ה (~60 ק\"מ, שעה במונית)",
+      "address": "Nowy Świat 1, 96-300 Wręcza",
+      "lat": 51.9878384,
+      "lon": 20.4598354,
+      "phone": "+48221220288",
+      "website": "https://suntago.com/en",
+      "indoor": true,
+      "tags": [
+        "ספא",
+        "סאונה",
+        "בריכה"
+      ],
+      "summary": "פארק מים וספא ענק. לנו: אזור Relax ו-Saunaria (מגיל 16). ⏳ כרטיס עוד לא נקנה – ללא החזר, לקנות רק כשבטוח. שעות לאמת לפני הקנייה.",
+      "hours": {
+        "mon": "10:00-21:00",
+        "tue": "10:00-21:00",
+        "wed": "10:00-21:00",
+        "thu": "10:00-21:00",
+        "fri": "10:00-22:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-21:00"
+      }
+    },
+    {
+      "id": "szeroka",
+      "name": "רחוב שירוקה – קז'ימייז'",
+      "nameEn": "Szeroka Street, Kazimierz",
+      "category": "site",
+      "city": "krakow",
+      "area": "קז'ימייז' (הרובע היהודי)",
+      "address": "Szeroka, 31-052 Kraków",
+      "lat": 50.0526211,
+      "lon": 19.9479381,
+      "indoor": false,
+      "tags": [
+        "מורשת יהודית",
+        "רובע"
+      ],
+      "summary": "הכיכר-רחוב בלב הרובע היהודי של קרקוב, מוקפת בתי כנסת. נקודת ההתחלה של היום בקרקוב.",
+      "hours": {
+        "all": "00:00-24:00"
+      }
+    },
+    {
+      "id": "remuh",
+      "name": "בית הכנסת הרמ\"א",
+      "nameEn": "Remuh Synagogue",
+      "category": "site",
+      "city": "krakow",
+      "area": "קז'ימייז'",
+      "address": "Szeroka 40, 31-053 Kraków",
+      "lat": 50.052678,
+      "lon": 19.94765,
+      "phone": "+48124295735",
+      "website": "https://gwzkrakow.pl/",
+      "indoor": true,
+      "tags": [
+        "מורשת יהודית",
+        "בית כנסת"
+      ],
+      "summary": "בית כנסת מהמאה ה-16 ובית הקברות העתיק שלידו (קבר הרמ\"א). תרומה 10–25 זל'. סגור בשבת.",
+      "hours": {
+        "mon": "10:00-16:00",
+        "tue": "10:00-16:00",
+        "wed": "10:00-16:00",
+        "thu": "10:00-16:00",
+        "fri": "10:00-16:00",
+        "sat": "closed",
+        "sun": "10:00-16:00"
+      }
+    },
+    {
+      "id": "tempel",
+      "name": "בית הכנסת טמפל",
+      "nameEn": "Tempel Synagogue",
+      "category": "site",
+      "city": "krakow",
+      "area": "קז'ימייז'",
+      "address": "Miodowa 24, 30-001 Kraków",
+      "lat": 50.0529035,
+      "lon": 19.9443967,
+      "phone": "+48124295735",
+      "website": "https://gwzkrakow.pl/",
+      "indoor": true,
+      "tags": [
+        "מורשת יהודית",
+        "בית כנסת"
+      ],
+      "summary": "בית כנסת מהמאה ה-19 עם פנים מפואר בסגנון מורי. סגור בשבת.",
+      "hours": {
+        "mon": "10:00-18:00",
+        "tue": "10:00-18:00",
+        "wed": "10:00-18:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "closed",
+        "sun": "10:00-18:00"
+      }
+    },
+    {
+      "id": "wawel",
+      "name": "גבעת וואוול – הטירה והקתדרלה",
+      "nameEn": "Wawel Royal Castle",
+      "category": "museum",
+      "city": "krakow",
+      "area": "קרקוב – העיר העתיקה",
+      "address": "Wawel 5, 31-001 Kraków",
+      "lat": 50.0541115,
+      "lon": 19.935423,
+      "phone": "+48124225155",
+      "website": "https://wawel.krakow.pl/en",
+      "indoor": true,
+      "tags": [
+        "היסטוריה",
+        "ארמון",
+        "מוזיאון"
+      ],
+      "summary": "הטירה והקתדרלה המלכותית. ⏳ כרטיסים עוד לא נקנו – כרטיס במועד קבוע, להזמין שבועות מראש. בראשון (לפי מסמך הטיול) 09:30–16:00.",
+      "hours": {
+        "mon": "10:00-16:00",
+        "tue": "09:00-17:00",
+        "wed": "09:00-17:00",
+        "thu": "09:00-17:00",
+        "fri": "09:00-17:00",
+        "sat": "09:00-17:00",
+        "sun": "09:30-16:00"
+      }
+    },
+    {
+      "id": "wawel-dragon",
+      "name": "דרקון הוואוול",
+      "nameEn": "Wawel Dragon Statue",
+      "category": "site",
+      "city": "krakow",
+      "area": "למרגלות וואוול, ליד הוויסלה",
+      "address": "Bulwar Czerwieński, Kraków",
+      "lat": 50.0530183,
+      "lon": 19.9335845,
+      "indoor": false,
+      "tags": [
+        "פסל",
+        "חינם"
+      ],
+      "summary": "פסל הדרקון שיורק אש כל כמה דקות, למרגלות גבעת וואוול. חינם, 5 דק' מהטירה.",
+      "hours": {
+        "all": "00:00-24:00"
+      }
+    },
+    {
+      "id": "krk-rynek",
+      "name": "כיכר השוק הראשית – קרקוב",
+      "nameEn": "Rynek Główny, Kraków",
+      "category": "site",
+      "city": "krakow",
+      "area": "קרקוב – העיר העתיקה",
+      "address": "Rynek Główny, 31-042 Kraków",
+      "lat": 50.061698,
+      "lon": 19.9373515,
+      "indoor": false,
+      "tags": [
+        "כיכר",
+        "היסטוריה",
+        "קפה"
+      ],
+      "summary": "הכיכר המרכזית של קרקוב – אולם הבדים, כנסיית מריה. קפה ועוגה לפני הרכבת חזרה. 10–15 דק' הליכה לתחנה.",
+      "hours": {
+        "all": "00:00-24:00"
+      }
     }
   ],
   "shopping": [
