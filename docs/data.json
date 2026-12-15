@@ -222,8 +222,9 @@
       "date": "2027-01-06",
       "city": "warsaw",
       "meetingPoint": {
-        "placeId": "site-a",
-        "spot": "דמה: ליד הכניסה הראשית, בצד הכיכר"
+        "placeId": "old-town",
+        "spot": "ליד פסל בת הים (סירנקה) במרכז כיכר השוק של העיר העתיקה",
+        "note": "אחרי 15:30 – נפגשים בלובי המלון."
       },
       "title": "נחיתה ושוק חג המולד",
       "items": [
@@ -301,14 +302,22 @@
       "planB": {
         "rain": [
           {
-            "title": "מוזיאון במקום הסיור",
-            "placeId": "museum-a"
+            "title": "צהריים בפנים: פירוגי ב-Gościniec ליד השוק",
+            "placeId": "gosciniec"
+          },
+          {
+            "title": "תצפית ארמון התרבות במקום סיבוב האורות",
+            "placeId": "pkin-terrace"
           }
         ],
         "tired": [
           {
-            "title": "מנוחה במלון ואוכל קרוב",
-            "placeId": "foodhall-a"
+            "title": "לוותר על התהלוכה – ישר למלון לנוח",
+            "placeId": "hotel"
+          },
+          {
+            "title": "בערב רק השוק שצמוד למלון",
+            "placeId": "jarmark"
           }
         ]
       }
@@ -317,8 +326,9 @@
       "date": "2027-01-07",
       "city": "warsaw",
       "meetingPoint": {
-        "placeId": "museum-a",
-        "spot": "דמה: מול דלתות הכניסה, בחוץ"
+        "placeId": "polin",
+        "spot": "בלובי הכניסה הראשית של המוזיאון (בפנים, חם)",
+        "note": "אחרי 15:00 – נפגשים בלובי המלון."
       },
       "title": "ורשה היהודית",
       "items": [
@@ -409,14 +419,22 @@
       "planB": {
         "rain": [
           {
-            "title": "מתחם אוכל מקורה",
-            "placeId": "foodhall-a"
+            "title": "מוזיאון מרד ורשה במקום בית הקברות",
+            "placeId": "uprising-museum"
+          },
+          {
+            "title": "Food Town – מתחם אוכל מקורה",
+            "placeId": "foodtown"
           }
         ],
         "tired": [
           {
-            "title": "לדלג על הקניות ולנוח במלון",
+            "title": "מונית מ-POLIN ישר למלון לנוח",
             "placeId": "hotel"
+          },
+          {
+            "title": "קפה ונפוליאון בזלוטה טרסי, צמוד למלון",
+            "placeId": "lukullus-zt"
           }
         ]
       }
@@ -425,8 +443,9 @@
       "date": "2027-01-08",
       "city": "warsaw",
       "meetingPoint": {
-        "placeId": "hotel",
-        "spot": "דמה: בלובי, ליד הקבלה"
+        "placeId": "suntago",
+        "spot": "בקבלה הראשית, ליד הקופות בכניסה",
+        "note": "אם הטלפונים בלוקר – לקבוע שעה קבועה להיפגש כאן (למשל 13:00 ו-16:30)."
       },
       "title": "יום ספא ב-Suntago",
       "items": [
@@ -473,15 +492,21 @@
       ],
       "planB": {
         "rain": [],
-        "tired": []
+        "tired": [
+          {
+            "title": "לחזור מוקדם מהספא ולנוח לפני הארוחה",
+            "placeId": "hotel"
+          }
+        ]
       }
     },
     {
       "date": "2027-01-09",
       "city": "warsaw",
       "meetingPoint": {
-        "placeId": "mall-a",
-        "spot": "דמה: ליד הכניסה הראשית, קומת הקרקע"
+        "placeId": "castle-square",
+        "spot": "למרגלות עמוד זיגמונט במרכז כיכר הטירה",
+        "note": "אחרי 14:30 (שופינג) – נפגשים בלובי המלון, 5 דק' מזלוטה טרסי."
       },
       "title": "ארמון ושופינג",
       "items": [
@@ -577,14 +602,22 @@
       "planB": {
         "rain": [
           {
-            "title": "מוזיאון",
-            "placeId": "museum-a"
+            "title": "מוזיאון ורשה במקום הסיבוב בעיר העתיקה",
+            "placeId": "warsaw-museum"
+          },
+          {
+            "title": "Hala Koszyki – מקורה, ליד HOOD",
+            "placeId": "koszyki"
           }
         ],
         "tired": [
           {
-            "title": "קפה ומאפה ליד המלון",
-            "placeId": "bakery-a"
+            "title": "לדלג על העיר העתיקה – מונית ישר ל-HOOD",
+            "placeId": "hood"
+          },
+          {
+            "title": "שופינג רק בזלוטה טרסי, צמוד למלון",
+            "placeId": "zlote-tarasy"
           }
         ]
       }
@@ -594,8 +627,8 @@
       "city": "krakow",
       "meetingPoint": {
         "placeId": "station-krk",
-        "spot": "דמה: מתחת ללוח היציאות הראשי",
-        "note": "אם מישהו פספס את הרכבת חזרה – נפגשים כאן ועולים על הבאה"
+        "spot": "מתחת ללוח היציאות הגדול באולם הראשי של התחנה",
+        "note": "אם מישהו פספס את הרכבת חזרה – נפגשים כאן ועולים על הבאה."
       },
       "title": "יום בקרקוב",
       "items": [
@@ -696,14 +729,22 @@
       "planB": {
         "rain": [
           {
-            "title": "מוזיאון מקורה בקרקוב",
-            "placeId": "site-krk"
+            "title": "שוקו עבה ב-Wedel במקום הסיבוב בכיכר",
+            "placeId": "wedel-krk"
+          },
+          {
+            "title": "Hevre – בית קפה חם בקז'ימייז'",
+            "placeId": "hevre"
           }
         ],
         "tired": [
           {
-            "title": "רכבת מוקדמת יותר חזרה",
+            "title": "רכבת מוקדמת יותר חזרה (16:01)",
             "placeId": "station-krk"
+          },
+          {
+            "title": "לוותר על הדרקון – ישר לכיכר השוק",
+            "placeId": "krk-rynek"
           }
         ]
       }
@@ -713,7 +754,8 @@
       "city": "warsaw",
       "meetingPoint": {
         "placeId": "hotel",
-        "spot": "דמה: בלובי, ליד הקבלה"
+        "spot": "בלובי, ליד הקבלה",
+        "note": "06:15 – לפני המונית לשדה."
       },
       "title": "טיסה הביתה",
       "items": [
