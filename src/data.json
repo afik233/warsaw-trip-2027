@@ -385,7 +385,8 @@
       "soul-kitchen",
       "bibenda",
       "concept13",
-      "maka-i-woda"
+      "maka-i-woda",
+      "arkadia"
      ]
     },
     {
@@ -546,7 +547,11 @@
       "karmello-chm",
       "kukulka",
       "bycmoze",
-      "deseo-mar"
+      "deseo-mar",
+      "chmielna",
+      "wars-sawa-junior",
+      "nowy-swiat",
+      "shop-8a"
      ]
     },
     {
@@ -2538,10 +2543,19 @@
     "Sephora",
     "Tax Free"
    ],
-   "summary": "הקניון הצמוד למלון ולתחנה. MediaMarkt (מכשיר IPL), Sephora (בשמים), מעילים. Tax Free מעל 200 זל' בקבלה אחת – לבקש בקופה עם דרכון. סגור ב-6.1 (חג) ובראשון.",
+   "summary": "הקניון הצמוד למלון ולתחנה. MediaMarkt (מכשיר IPL), Sephora (בשמים), מעילים. Tax Free מעל 200 זל' בקבלה אחת – לבקש בקופה עם דרכון. סגור ב-6.1 (חג) ובראשון. שעות: ב'–ש' 09:00–22:00 (לפי חנות בקניון בגוגל, 15.12).",
    "hoursExceptions": {
     "2027-01-06": "closed",
     "2027-01-10": "closed"
+   },
+   "hours": {
+    "mon": "09:00-22:00",
+    "tue": "09:00-22:00",
+    "wed": "09:00-22:00",
+    "thu": "09:00-22:00",
+    "fri": "09:00-22:00",
+    "sat": "09:00-22:00",
+    "sun": "closed"
    }
   },
   {
@@ -4516,25 +4530,190 @@
     "איטלקי"
    ],
    "summary": "איטלקי ליד כנסיית מריה. התפריט לא נבדק – לשאול על כל מנה."
+  },
+  {
+   "id": "shop-8a",
+   "name": "8a.pl – ציוד שטח (המעיל)",
+   "nameEn": "8a.pl (Forest)",
+   "category": "shopping",
+   "city": "warsaw",
+   "area": "פובונזקי – קניון Forest (ליד ארקדיה)",
+   "address": "Żubra 1, 01-066 Warszawa",
+   "lat": 52.2552,
+   "lon": 20.9808,
+   "website": "https://www.8a.pl",
+   "indoor": true,
+   "tags": [
+    "מעיל",
+    "ציוד חורף"
+   ],
+   "summary": "חנות ציוד חוץ. כאן המעיל המומלץ: TNF Quest Mono Triclimate (3 ב-1), ~552 ₪ (720–795 זל'). לפי מחקר 13.12: שבת 10:00–18:00, ראשון סגור – לאמת לפני.",
+   "hoursExceptions": {
+    "2027-01-06": "closed",
+    "2027-01-10": "closed"
+   }
+  },
+  {
+   "id": "arkadia",
+   "name": "ארקדיה – קניון",
+   "nameEn": "Arkadia",
+   "category": "shopping",
+   "city": "warsaw",
+   "area": "מורנוב/ווֹלה (~15 דק' מונית)",
+   "address": "Aleja Jana Pawła II 82, 00-175 Warszawa",
+   "lat": 52.2566,
+   "lon": 20.9846,
+   "indoor": true,
+   "tags": [
+    "קניון",
+    "מעילים"
+   ],
+   "summary": "קניון גדול: COS, P&C, Helly Hansen. אופציה ל-7.1 אחה\"צ. חנויות בפולין סגורות ברוב ימי ראשון (וגם בחג 6.1). שעות – לבדוק.",
+   "hoursExceptions": {
+    "2027-01-06": "closed",
+    "2027-01-10": "closed"
+   }
+  },
+  {
+   "id": "galeria-mokotow",
+   "name": "גלריה מוקוטוב",
+   "nameEn": "Galeria Mokotów",
+   "category": "shopping",
+   "city": "warsaw",
+   "area": "מוקוטוב (~15 דק' מונית)",
+   "address": "Wołoska 12, 02-675 Warszawa",
+   "lat": 52.1799,
+   "lon": 21.0043,
+   "indoor": true,
+   "tags": [
+    "קניון"
+   ],
+   "summary": "קניון גדול – לא על המסלול. חנויות בפולין סגורות ברוב ימי ראשון (וגם בחג 6.1). שעות – לבדוק.",
+   "hoursExceptions": {
+    "2027-01-06": "closed",
+    "2027-01-10": "closed"
+   }
+  },
+  {
+   "id": "wars-sawa-junior",
+   "name": "וארס סאווה ג'וניור",
+   "nameEn": "Wars Sawa Junior",
+   "category": "shopping",
+   "city": "warsaw",
+   "area": "מרשלקובסקה (ליד המלון)",
+   "address": "Marszałkowska 104/122, 00-017 Warszawa",
+   "lat": 52.2312,
+   "lon": 21.0119,
+   "indoor": true,
+   "tags": [
+    "חנויות"
+   ],
+   "summary": "מרכז קניות ברחוב הקניות הראשי, מותגים פופולריים. חנויות בפולין סגורות ברוב ימי ראשון (וגם בחג 6.1).",
+   "hoursExceptions": {
+    "2027-01-06": "closed",
+    "2027-01-10": "closed"
+   }
+  },
+  {
+   "id": "chmielna",
+   "name": "רחוב חמיילנה",
+   "nameEn": "Chmielna street",
+   "category": "shopping",
+   "city": "warsaw",
+   "area": "ליד המלון",
+   "address": "Chmielna, Warszawa",
+   "lat": 52.2325,
+   "lon": 21.015,
+   "indoor": false,
+   "tags": [
+    "רחוב",
+    "טיול רגלי"
+   ],
+   "summary": "רחוב הולכי רגל ציורי עם בתי קפה וחנויות מעוצבות. כאן Canela, Pawłowicz ו-Karmello."
+  },
+  {
+   "id": "nowy-swiat",
+   "name": "נובי שביאט",
+   "nameEn": "Nowy Świat street",
+   "category": "shopping",
+   "city": "warsaw",
+   "area": "מרכז → העיר העתיקה",
+   "address": "Nowy Świat, Warszawa",
+   "lat": 52.2345,
+   "lon": 21.0185,
+   "indoor": false,
+   "tags": [
+    "רחוב",
+    "טיול רגלי"
+   ],
+   "summary": "רחוב תיירותי מרכזי שממשיך לקרקובסקיה פשדמיישצ'ה ולעיר העתיקה. מסלול הליכה יפה לכיכר הטירה."
+  },
+  {
+   "id": "teatr-wielki",
+   "name": "האופרה הלאומית (טאטר ויילקי)",
+   "nameEn": "Teatr Wielki – Polish National Opera",
+   "category": "event",
+   "city": "warsaw",
+   "area": "פלאץ טאטרלני",
+   "address": "Plac Teatralny 1, 00-950 Warszawa",
+   "lat": 52.2437,
+   "lon": 21.0105,
+   "website": "https://teatrwielki.pl/en/",
+   "indoor": true,
+   "tags": [
+    "אופרה",
+    "הופעה"
+   ],
+   "summary": "⏳ לא הוחלט: \"טוסקה\" 8.1 ב-19:00 (מתנגש עם Stary Dom ב-20:00). כרטיסים באתר."
+  },
+  {
+   "id": "filharmonia",
+   "name": "הפילהרמוניה הלאומית",
+   "nameEn": "Filharmonia Narodowa",
+   "category": "event",
+   "city": "warsaw",
+   "area": "מרכז",
+   "address": "Jasna 5, 00-950 Warszawa",
+   "lat": 52.235,
+   "lon": 21.0117,
+   "website": "https://filharmonia.pl/en",
+   "indoor": true,
+   "tags": [
+    "קונצרט",
+    "הופעה"
+   ],
+   "summary": "⏳ לא הוחלט: קונצרט סימפוני 8.1 או 9.1. 10 דק' הליכה מהמלון. תוכנית וכרטיסים באתר."
   }
  ],
  "shopping": [
   {
-   "id": "s1",
-   "title": "מכשיר IPL – דמה",
-   "where": "חנות אלקטרוניקה",
-   "placeId": "mall-a"
+   "id": "ipl",
+   "title": "מכשיר Braun IPL",
+   "where": "MediaMarkt · Tax Free מעל 200 זל' – לבקש בקופה עם דרכון",
+   "placeId": "zlote-tarasy"
   },
   {
-   "id": "s2",
-   "title": "בושם לגבר – דמה",
-   "where": "חנות בשמים",
-   "placeId": "mall-a"
+   "id": "perfume",
+   "title": "בושם לגבר",
+   "where": "Sephora (בחנות – להריח לפני)",
+   "placeId": "zlote-tarasy"
   },
   {
-   "id": "s3",
-   "title": "מתנה לאבא – דמה",
-   "where": ""
+   "id": "coat",
+   "title": "מעיל TNF Quest Mono Triclimate",
+   "where": "~552 ₪ (720–795 זל') · עד 600 ₪",
+   "placeId": "shop-8a"
+  },
+  {
+   "id": "warmers",
+   "title": "שקיות חימום לידיים",
+   "where": "Decathlon ורשה · ~24 ₪"
+  },
+  {
+   "id": "chocolate",
+   "title": "שוקולדים ומתנות הביתה",
+   "where": "Karmello",
+   "placeId": "karmello-chm"
   }
  ]
 }
