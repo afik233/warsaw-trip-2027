@@ -67,36 +67,27 @@
   }
  ],
  "hotel": {
-  "placeId": "hotel-demo"
+  "placeId": "hotel"
  },
  "emergency": [
   {
    "label": "חירום כללי (משטרה, אמבולנס, כיבוי)",
    "phone": "112",
-   "note": "מספר אירופי, עובד גם בלי כרטיס SIM"
+   "note": "מספר אירופי, עובד גם בלי כרטיס SIM. אפשר לבקש מוקדן דובר אנגלית."
   },
   {
-   "label": "שגרירות ישראל בוורשה – נתון דמה",
-   "phone": "+48000000001",
-   "note": "יוחלף בנתון אמיתי בשלב התוכן"
+   "label": "שגרירות ישראל בוורשה",
+   "phone": "+48225970500",
+   "note": "Ludwika Krzywickiego 24, Warszawa. מסמכים אבודים, דרכון, מצב חירום."
   },
   {
-   "label": "המלון – נתון דמה",
-   "phone": "+48000000002",
-   "placeId": "hotel-demo"
+   "label": "המלון – אינטרקונטיננטל",
+   "phone": "+48223288888",
+   "placeId": "hotel",
+   "note": "קבלה 24 שעות."
   }
  ],
  "bookings": [
-  {
-   "id": "b3",
-   "title": "רכבת לקרקוב – דוגמה",
-   "placeId": "station-wwa",
-   "date": "2027-01-10",
-   "time": "07:44",
-   "people": 3,
-   "ref": "DEMO-1003",
-   "note": "קרון 5, מושבים 11–13 (דמה)"
-  },
   {
    "id": "r-lupo",
    "title": "ארוחת ערב – לופו",
@@ -196,6 +187,34 @@
    "people": 3,
    "phone": "+48228900010",
    "note": "האישור במייל (emenago)."
+  },
+  {
+   "id": "f-out",
+   "title": "טיסה הלוך – LY5401 (אל על)",
+   "placeId": "airport-wwa",
+   "date": "2027-01-06",
+   "time": "09:30",
+   "people": 3,
+   "note": "ממריאה מנתב\"ג 06:25, נוחתת בוורשה 09:30. מזוודה אחת לנוסע. פרטי ההזמנה במייל."
+  },
+  {
+   "id": "b-hotel",
+   "title": "מלון – אינטרקונטיננטל (5 לילות)",
+   "placeId": "hotel",
+   "date": "2027-01-06",
+   "time": "15:00",
+   "people": 3,
+   "phone": "+48223288888",
+   "note": "צ'ק-אין מ-15:00, צ'ק-אאוט 11.1 בבוקר. ביטול חינם עד 6.1 16:00. תשלום במלון – לסגור את החשבון כבר בערב 10.1. מספר האישור במייל."
+  },
+  {
+   "id": "f-back",
+   "title": "טיסה חזור – LY5402 (אל על)",
+   "placeId": "airport-wwa",
+   "date": "2027-01-11",
+   "time": "10:10",
+   "people": 3,
+   "note": "להגיע לשדה ב-07:30 (ביטחון אל על + EES). נוחתת בנתב\"ג 14:55. Tax Free במכס לפני הצ'ק-אין."
   }
  ],
  "days": [
@@ -212,7 +231,7 @@
      "time": "09:30",
      "end": "11:00",
      "title": "נחיתה ונסיעה למלון",
-     "placeId": "hotel-demo",
+     "placeId": "hotel",
      "type": "transport"
     },
     {
@@ -311,7 +330,7 @@
     "tired": [
      {
       "title": "לדלג על הקניות ולנוח במלון",
-      "placeId": "hotel-demo"
+      "placeId": "hotel"
      }
     ]
    }
@@ -320,7 +339,7 @@
    "date": "2027-01-08",
    "city": "warsaw",
    "meetingPoint": {
-    "placeId": "hotel-demo",
+    "placeId": "hotel",
     "spot": "דמה: בלובי, ליד הקבלה"
    },
    "title": "יום ספא",
@@ -418,8 +437,7 @@
      "end": "10:15",
      "title": "רכבת לקרקוב",
      "placeId": "station-wwa",
-     "type": "transport",
-     "bookingId": "b3"
+     "type": "transport"
     },
     {
      "time": "10:30",
@@ -472,7 +490,7 @@
    "date": "2027-01-11",
    "city": "warsaw",
    "meetingPoint": {
-    "placeId": "hotel-demo",
+    "placeId": "hotel",
     "spot": "דמה: בלובי, ליד הקבלה"
    },
    "title": "טיסה הביתה",
@@ -481,7 +499,7 @@
      "time": "07:00",
      "end": "07:30",
      "title": "צ'ק-אאוט ומונית לשדה",
-     "placeId": "hotel-demo",
+     "placeId": "hotel",
      "type": "transport"
     },
     {
@@ -499,25 +517,29 @@
  ],
  "places": [
   {
-   "id": "hotel-demo",
-   "name": "מלון לדוגמה",
-   "nameEn": "Demo Hotel Warsaw",
+   "id": "hotel",
+   "name": "אינטרקונטיננטל – המלון שלנו",
+   "nameEn": "InterContinental Warsaw",
    "category": "hotel",
    "city": "warsaw",
-   "area": "מרכז העיר",
-   "address": "ul. Emilii Plater 49, 00-125 Warszawa",
-   "lat": 52.231,
-   "lon": 21.004,
-   "phone": "+48000000002",
+   "area": "מרכז (ליד ארמון התרבות)",
+   "address": "Emilii Plater 49, 00-125 Warszawa",
+   "lat": 52.2324032,
+   "lon": 21.0028402,
+   "phone": "+48223288888",
    "indoor": true,
    "tags": [
     "מלון",
-    "בסיס"
+    "בסיס",
+    "ספא",
+    "בריכה"
    ],
-   "summary": "נתון דמה – המלון שלנו. כאן יופיעו פרטי ההזמנה האמיתיים.",
+   "summary": "המלון שלנו 6–11.1: סוויטה עם ספה (61 מ\"ר), 3 מבוגרים, בלי ארוחת בוקר, תשלום במלון. צ'ק-אין מ-15:00 (לבקש מוקדם). בריכה, ג'קוזי, סאונה וחדר כושר בקומות 43–44 – כלולים. 3 דק' הליכה מזלוטה טרסי ומתחנת ורשה המרכזית.",
    "hours": {
     "all": "00:00-24:00"
-   }
+   },
+   "website": "https://www.ihg.com/intercontinental/hotels/gb/en/warsaw/wrsha/hoteldetail",
+   "bookingId": "b-hotel"
   },
   {
    "id": "rest-b",
@@ -776,23 +798,25 @@
   },
   {
    "id": "station-wwa",
-   "name": "תחנת הרכבת המרכזית",
+   "name": "תחנת ורשה המרכזית",
    "nameEn": "Warszawa Centralna",
    "category": "transport",
    "city": "warsaw",
-   "area": "מרכז העיר",
+   "area": "מרכז (מול המלון)",
    "address": "Aleje Jerozolimskie 54, 00-024 Warszawa",
-   "lat": 52.2289,
-   "lon": 21.003,
+   "lat": 52.228849,
+   "lon": 21.0030466,
    "indoor": true,
    "tags": [
     "רכבת",
-    "תחנה"
+    "תחנה",
+    "קרקוב"
    ],
-   "summary": "תחנת רכבת (מיקום אמיתי, פרטי נסיעה דמה).",
+   "summary": "הרכבת לקרקוב ביום ראשון 10.1 יוצאת מכאן. כמה דקות הליכה מהמלון. סטארבקס בתחנה פתוח מ-04:45.",
    "hours": {
     "all": "00:00-24:00"
-   }
+   },
+   "website": "https://www.intercity.pl/en/"
   },
   {
    "id": "airport-wwa",
@@ -800,39 +824,42 @@
    "nameEn": "Warsaw Chopin Airport",
    "category": "transport",
    "city": "warsaw",
-   "area": "אוקנצ'ה",
+   "area": "אוקנצ'ה (כ-25 דק' מהמלון)",
    "address": "Żwirki i Wigury 1, 00-906 Warszawa",
    "lat": 52.1672,
    "lon": 20.9679,
    "indoor": true,
    "tags": [
     "טיסה",
-    "שדה תעופה"
+    "שדה תעופה",
+    "Tax Free"
    ],
-   "summary": "שדה התעופה.",
+   "summary": "נחיתה 6.1 09:30 (LY5401). חזרה 11.1: טיסה LY5402 ב-10:10 – להגיע ב-07:30. Tax Free: לגשת למכס עם הקבלות והמוצרים סגורים לפני הצ'ק-אין.",
    "hours": {
     "all": "00:00-24:00"
-   }
+   },
+   "website": "https://www.lotnisko-chopina.pl/en/"
   },
   {
    "id": "station-krk",
-   "name": "תחנת הרכבת קרקוב",
+   "name": "תחנת הרכבת קרקוב גלובני",
    "nameEn": "Kraków Główny",
    "category": "transport",
    "city": "krakow",
-   "area": "קרקוב",
-   "address": "Pawia 5a, 31-154 Kraków",
-   "lat": 50.0677,
-   "lon": 19.9475,
+   "area": "קרקוב – ליד העיר העתיקה",
+   "address": "ul. Pawia 5a, 31-154 Kraków",
+   "lat": 50.0684873,
+   "lon": 19.9479964,
    "indoor": true,
    "tags": [
     "רכבת",
     "תחנה"
    ],
-   "summary": "תחנת הרכבת בקרקוב.",
+   "summary": "תחנת הרכבת הראשית של קרקוב, צמודה לקניון Galeria Krakowska. 10–15 דק' הליכה לכיכר השוק, ~10 דק' במונית לקז'ימייז'.",
    "hours": {
     "all": "00:00-24:00"
-   }
+   },
+   "website": "https://www.intercity.pl/en/"
   },
   {
    "id": "site-krk",

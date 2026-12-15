@@ -19,6 +19,12 @@ const BASE = 'http://127.0.0.1:8092/';
   check('no booking ref or manage link on the public site', booked.every(b => !b.ref && !b.manageUrl));
   const txt = JSON.stringify(D);
   check('no reservation codes in data (1741, 25459, 4510816)', !/\b(1741|25459|4510816)\b/.test(txt));
+  // ---- stage 1: hotel, flights, transport, emergency
+  check('S1 hotel is the real InterContinental (id hotel)', D.hotel.placeId === 'hotel' && P.hotel && /InterContinental/.test(P.hotel.nameEn) && !/דמה|לדוגמה/.test(P.hotel.summary));
+  check('S1 flights LY5401/LY5402 as bookings, hotel booking linked', ['f-out','f-back','b-hotel'].every(id => D.bookings.some(b => b.id === id)) && P.hotel.bookingId === 'b-hotel');
+  check('S1 no flight/hotel booking codes on public site', !/ZI7PEQ|45277487/.test(txt));
+  check('S1 emergency: 112 + Israeli embassy + hotel, no demo numbers', D.emergency.some(e => e.phone === '+48225970500') && D.emergency.some(e => e.phone === '112') && !D.emergency.some(e => /\+4800000/.test(e.phone) || /דמה/.test(e.label)));
+  check('S1 transport places real (no demo text)', ['airport-wwa','station-wwa','station-krk'].every(id => P[id] && !/דמה|לדוגמה/.test(P[id].summary + P[id].name)));
   // 3. every booking sits on its day: main = item with bookingId at same time; backup = backupPlaceId on that day
   const items = D.days.flatMap(d => d.items.map(it => ({ ...it, date: d.date })));
   const bad = [];
@@ -70,6 +76,15 @@ const BASE = 'http://127.0.0.1:8092/';
   await page.goto(BASE + '#/places'); await page.waitForSelector('#results .card');
   await page.fill('#q', 'Syrniki'); await page.waitForTimeout(250);
   check('places search finds HOOD by a menu dish', (await page.locator('#results').innerText()).includes('הוּד'));
+  await page.goto(BASE + '#/tools/emergency'); await page.waitForSelector('main h1');
+  t = await page.locator('main').innerText();
+  check('S1 UI emergency: embassy + hotel address with navigation', t.includes('שגרירות ישראל') && t.includes('Emilii Plater') && (await page.locator('main [data-driver="hotel"]').count()) >= 1);
+  await page.goto(BASE + '#/tools/bookings'); await page.waitForSelector('main h1');
+  t = await page.locator('main').innerText();
+  check('S1 UI bookings: flights + hotel listed', t.includes('LY5401') && t.includes('LY5402') && t.includes('אינטרקונטיננטל'));
+  await page.goto(BASE + '#/place/hotel'); await page.waitForSelector('main h1');
+  t = await page.locator('main').innerText();
+  check('S1 UI hotel page: real details + booking card', t.includes('43–44') && t.includes('ההזמנה שלנו'));
   check('no JS errors on real build', page._errors.length === 0, page._errors.slice(0, 2).join(' | '));
   await browser.close();
   process.exit(summary() ? 1 : 0);
