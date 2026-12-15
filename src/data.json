@@ -257,7 +257,12 @@
      "altPlaceIds": [
       "tolubie",
       "mund",
-      "bristol"
+      "bristol",
+      "gosciniec",
+      "kwiaty",
+      "podwale25",
+      "karmnik",
+      "zapiecek"
      ]
     },
     {
@@ -278,7 +283,9 @@
       "xmas-alley",
       "canela",
       "pawlowicz",
-      "karmello-chm"
+      "karmello-chm",
+      "maka-i-woda",
+      "foodtown"
      ]
     },
     {
@@ -348,7 +355,10 @@
      "altPlaceIds": [
       "nabank",
       "bruno",
-      "deseo-kro"
+      "deseo-kro",
+      "nook",
+      "wyraj",
+      "wandal"
      ]
     },
     {
@@ -369,7 +379,13 @@
       "zlote-tarasy",
       "pkin-terrace",
       "kukulka",
-      "karmello-ns"
+      "karmello-ns",
+      "foodtown",
+      "uki-uki",
+      "soul-kitchen",
+      "bibenda",
+      "concept13",
+      "maka-i-woda"
      ]
     },
     {
@@ -497,7 +513,9 @@
      "altPlaceIds": [
       "tolubie",
       "bristol",
-      "mund"
+      "mund",
+      "gosciniec",
+      "kwiaty"
      ]
     },
     {
@@ -506,7 +524,14 @@
      "title": "בראנץ' – הוּד",
      "placeId": "hood",
      "type": "food",
-     "bookingId": "r-hood"
+     "bookingId": "r-hood",
+     "altPlaceIds": [
+      "koszyki",
+      "mala-gruzja",
+      "genatsvale",
+      "senor-lucas",
+      "przegryz"
+     ]
     },
     {
      "time": "14:30",
@@ -598,7 +623,16 @@
      "title": "צהריים – סטרקה",
      "placeId": "starka",
      "type": "food",
-     "bookingId": "r-starka"
+     "bookingId": "r-starka",
+     "altPlaceIds": [
+      "pod-wawelem",
+      "hamsa",
+      "klezmer",
+      "marchewka",
+      "mr-vincent",
+      "prosta-pasta",
+      "napoli-krk"
+     ]
     },
     {
      "time": "13:30",
@@ -627,7 +661,10 @@
       "wedel-krk",
       "camelot",
       "dobra-paczkarnia",
-      "goralskie"
+      "goralskie",
+      "slonce",
+      "sorrento",
+      "tre-sorelle"
      ]
     },
     {
@@ -3853,6 +3890,632 @@
      }
     ]
    }
+  },
+  {
+   "id": "gosciniec",
+   "name": "גושצ'יניץ – פירוגי",
+   "nameEn": "Gościniec Polskie Pierogi",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Podwale 19, 00-252 Warszawa",
+   "lat": 52.248986,
+   "lon": 21.009066,
+   "phone": "+48224007923",
+   "website": "https://gosciniec.waw.pl",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "פירוגי",
+    "פולני"
+   ],
+   "summary": "⭐ מסלול פירוגי, תחנה 1. ruskie (גבינה-תפו\"א) או כרוב-פטריות, z masłem ו-לבקש bez skwarek (בלי קוביות שומן חזיר). פירוגי דובדבנים לקינוח. בשר/בייקון – לאפיק בלבד. ברביעי 11:00–22:00; יש תור בחורף."
+  },
+  {
+   "id": "kwiaty",
+   "name": "גוספודה קוויאטי פולסקיה",
+   "nameEn": "Gospoda Kwiaty Polskie",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Wąski Dunaj 4/6/8, 00-256 Warszawa",
+   "lat": 52.249719,
+   "lon": 21.010927,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": true,
+   "priceLevel": 2,
+   "tags": [
+    "פירוגי",
+    "פולני"
+   ],
+   "summary": "⭐ מסלול פירוגי, תחנה 2. פירוגי תרד או ukraińskie עם בצל, לבקש bez skwarek (בלי קוביות שומן חזיר). בשר, \"מעורב\", ביגוס וגולונקה – לאפיק בלבד; שרימפס – לא לאמא ונועם. ברביעי 11:00–22:00."
+  },
+  {
+   "id": "podwale25",
+   "name": "פודוואלה 25 – קומפניה פיבנה",
+   "nameEn": "Podwale 25 – Kompania Piwna",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Podwale 25, 00-261 Warszawa",
+   "lat": 52.250044,
+   "lon": 21.009403,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "פולני"
+   ],
+   "summary": "מסעדה פולנית גדולה. לאמא ונועם: מרק עוף, פירוגי גבינה-תפו\"א, חזה עוף / דה-וולאי. גולונקה, צלעות וז'ורק – לאפיק בלבד.",
+   "hours": {
+    "all": "12:00-24:00"
+   }
+  },
+  {
+   "id": "karmnik",
+   "name": "קרמניק – מנופקטורה פירוגוב",
+   "nameEn": "Karmnik (Manufaktura Pierogów)",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Piwna 4A, 00-265 Warszawa",
+   "lat": 52.248168,
+   "lon": 21.013123,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "פירוגי"
+   ],
+   "summary": "פירוגי מהירים. לבקש bez skwarek (בלי קוביות שומן חזיר). ברביעי 13:00–22:00."
+  },
+  {
+   "id": "zapiecek",
+   "name": "זאפייצק",
+   "nameEn": "Zapiecek",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Freta 1, 00-227 Warszawa",
+   "lat": 52.250918,
+   "lon": 21.008697,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "פירוגי"
+   ],
+   "summary": "רשת פירוגי תיירותית – אופציה חלשה, רק אם השאר מלאים. לבקש bez skwarek (בלי קוביות שומן חזיר)."
+  },
+  {
+   "id": "maka-i-woda",
+   "name": "מונקה אי וודה – פיצה ופסטה",
+   "nameEn": "Mąka i Woda",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "חמיילנה (ליד המלון)",
+   "address": "Chmielna 13A, 00-021 Warszawa",
+   "lat": 52.2326663,
+   "lon": 21.0165735,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "פיצה",
+    "פסטה"
+   ],
+   "summary": "פיצה ופסטה: מרגריטה, מרינרה, פסטות בלי בשר. נקניקים – לאפיק בלבד. ברביעי 12:00–22:00; בראשון רק עד 20:00."
+  },
+  {
+   "id": "nook",
+   "name": "נוק – ראמן וסנדו",
+   "nameEn": "Nook",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "קרוכמלנה",
+   "address": "Krochmalna 2, 00-864 Warszawa",
+   "lat": 52.2376299,
+   "lon": 20.9948314,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": true,
+   "priceLevel": 2,
+   "tags": [
+    "ראמן",
+    "יפני"
+   ],
+   "summary": "⭐ מומלץ לצהריים ב-7.1. ראמן Tantamen (עוף ובקר) או הצמחוני – לכולם; סנדו קאטסו עוף. Tonkotsu, Truffle ו-Ebi – לאפיק בלבד. דגים בסדר – לבדוק שרימפס. שעות לא פורסמו."
+  },
+  {
+   "id": "wyraj",
+   "name": "ויראי – ביב גורמן",
+   "nameEn": "Wyraj",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "בְּרוֹוַרִי ורשבסקיה",
+   "address": "Krochmalna 59, 00-864 Warszawa",
+   "lat": 52.2354975,
+   "lon": 20.9869889,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 3,
+   "tags": [
+    "פולני",
+    "מישלן"
+   ],
+   "summary": "פולני מודרני (ביב גורמן מישלן). לשאול על כל מנה (חזיר/פירות ים).",
+   "hours": {
+    "all": "12:00-23:00"
+   }
+  },
+  {
+   "id": "wandal",
+   "name": "וונדל – ביב גורמן",
+   "nameEn": "WANDAL",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "מירוב (Pańska)",
+   "address": "Pańska 97, 00-834 Warszawa",
+   "lat": 52.230229,
+   "lon": 20.989254,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 3,
+   "tags": [
+    "פולני",
+    "מישלן"
+   ],
+   "summary": "פולני מודרני (ביב גורמן). צהריים 12:00–14:45 בלבד. לשאול על כל מנה."
+  },
+  {
+   "id": "soul-kitchen",
+   "name": "סול קיצ'ן",
+   "nameEn": "Soul Kitchen",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "נובוגרודזקה",
+   "address": "Nowogrodzka 18A, 00-511 Warszawa",
+   "lat": 52.22951,
+   "lon": 21.01486,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "עסקית",
+    "קינוחים"
+   ],
+   "summary": "עסקית צהריים ~45 זל' (לא אומת). כנראה מקום הפבלובה מהסרטון (השערה). לשאול על כל מנה."
+  },
+  {
+   "id": "uki-uki",
+   "name": "אוקי אוקי – אודון",
+   "nameEn": "Uki Uki",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "קרוצ'ה",
+   "address": "Krucza 23/31, 00-525 Warszawa",
+   "lat": 52.227309,
+   "lon": 21.017636,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "אודון",
+    "יפני"
+   ],
+   "summary": "אודון יפני. לבקש ציר עוף או טבעוני. בחמישי 12:00–21:00. לשאול על כל מנה (חזיר)."
+  },
+  {
+   "id": "bibenda",
+   "name": "ביבנדה",
+   "nameEn": "Bibenda",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "נובוגרודזקה",
+   "address": "Nowogrodzka 10, 00-511 Warszawa",
+   "lat": 52.2299,
+   "lon": 21.016409,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 3,
+   "tags": [
+    "ביסטרו"
+   ],
+   "summary": "ביסטרו ויין – להזמין מקום מראש. לשאול על כל מנה."
+  },
+  {
+   "id": "concept13",
+   "name": "קונספט 13 (ויטקאץ')",
+   "nameEn": "Concept 13 (Vitkac)",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "ויטקאץ' (ברקה)",
+   "address": "Bracka 9, 00-501 Warszawa",
+   "lat": 52.230667,
+   "lon": 21.01878,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 3,
+   "tags": [
+    "עסקית",
+    "נוף"
+   ],
+   "summary": "מסעדה בגג ויטקאץ' – 5 מנות ~139 זל' בימי חול. לשאול על כל מנה."
+  },
+  {
+   "id": "mala-gruzja",
+   "name": "מאלה גרוזיה – גאורגי",
+   "nameEn": "Mała Gruzja",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "נובוגרודזקה (ליד HOOD)",
+   "address": "Nowogrodzka 40, 00-691 Warszawa",
+   "lat": 52.228629,
+   "lon": 21.010448,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "גאורגי",
+    "חאצ'פורי"
+   ],
+   "summary": "גאורגי: חאצ'פורי – בטוח לכולם. חינקלי – לשאול (לרוב בקר+חזיר = לאפיק בלבד)."
+  },
+  {
+   "id": "genatsvale",
+   "name": "גנאצוואלה – גאורגי",
+   "nameEn": "Genatsvale",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "פוזננסקה (ליד HOOD)",
+   "address": "Poznańska 16, 00-680 Warszawa",
+   "lat": 52.225235,
+   "lon": 21.012237,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "גאורגי"
+   ],
+   "summary": "גאורגי. לשאול מאיזה בשר החינקלי (חזיר = לאפיק בלבד)."
+  },
+  {
+   "id": "senor-lucas",
+   "name": "סניור לוקאס – מקסיקני",
+   "nameEn": "Señor Lucas",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "פוזננסקה (ליד HOOD)",
+   "address": "Poznańska 26, 00-684 Warszawa",
+   "lat": 52.226794,
+   "lon": 21.011234,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "מקסיקני",
+    "טאקו"
+   ],
+   "summary": "מקסיקני. קרניטס ואל פסטור = חזיר – לאפיק בלבד; עוף/בקר/צמחוני לאמא ונועם."
+  },
+  {
+   "id": "koszyki",
+   "name": "הלה קושיקי – מתחם אוכל",
+   "nameEn": "Hala Koszyki",
+   "category": "foodhall",
+   "city": "warsaw",
+   "area": "קושיקי (200 מ' מ-HOOD)",
+   "address": "Koszykowa 63, 00-667 Warszawa",
+   "lat": 52.222198,
+   "lon": 21.011033,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": true,
+   "priceLevel": 2,
+   "tags": [
+    "פוד-הול",
+    "גיבוי"
+   ],
+   "summary": "שוק מקורה משוחזר עם מסעדות ודוכנים – כל אחד בוחר לעצמו. גיבוי ל-HOOD ול-Wabu. הדוכנים לא נבדקו אחד-אחד. בכל דוכן לשאול על כל מנה.",
+   "hours": {
+    "all": "08:00-24:00"
+   }
+  },
+  {
+   "id": "foodtown",
+   "name": "פוד טאון – פבריקה נורבלינה",
+   "nameEn": "Food Town – Fabryka Norblina",
+   "category": "foodhall",
+   "city": "warsaw",
+   "area": "ז'לאזנה (~1 ק\"מ מהמלון)",
+   "address": "Żelazna 51/53, 00-841 Warszawa",
+   "lat": 52.231856,
+   "lon": 20.9910073,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": true,
+   "priceLevel": 2,
+   "tags": [
+    "פוד-הול"
+   ],
+   "summary": "24 דוכנים במפעל משוחזר. לאמא ונועם: צ'יקן טיקה מסאלה (Curry Leaves, 39 זל'), שווארמת עוף (Hamra, 35 זל'), חאצ'פורי. 400 מ' מ-Lupo, 500 מ' משריד חומת הגטו. בחג (6.1) השעות עלולות להשתנות. בשאר הדוכנים לשאול על כל מנה.",
+   "hours": {
+    "mon": "09:00-23:00",
+    "tue": "09:00-23:00",
+    "wed": "09:00-23:00",
+    "thu": "09:00-23:00",
+    "fri": "09:00-24:00",
+    "sat": "10:00-24:00",
+    "sun": "10:00-22:00"
+   }
+  },
+  {
+   "id": "elektrownia",
+   "name": "אלקטרוניה פובישלה – מתחם אוכל",
+   "nameEn": "Elektrownia Powiśle",
+   "category": "foodhall",
+   "city": "warsaw",
+   "area": "פובישלה (~2 ק\"מ, מונית)",
+   "address": "Dobra 42, 00-344 Warszawa",
+   "lat": 52.240772,
+   "lon": 21.02783,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": true,
+   "priceLevel": 2,
+   "tags": [
+    "פוד-הול"
+   ],
+   "summary": "פוד-הול בתחנת כוח ישנה – לא על המסלול של אף יום, רק אם בא לכם. בכל דוכן לשאול על כל מנה.",
+   "hours": {
+    "mon": "12:00-23:00",
+    "tue": "12:00-23:00",
+    "wed": "12:00-23:00",
+    "thu": "12:00-23:00",
+    "fri": "12:00-24:00",
+    "sat": "11:00-24:00",
+    "sun": "11:00-23:00"
+   }
+  },
+  {
+   "id": "pod-wawelem",
+   "name": "פוד וואוולם",
+   "nameEn": "Pod Wawelem",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "למרגלות וואוול",
+   "address": "Świętej Gertrudy 26/29, 31-048 Kraków",
+   "lat": 50.054602,
+   "lon": 19.939342,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "פולני",
+    "גיבוי"
+   ],
+   "summary": "גיבוי ל-Starka, בלי הזמנה, 4 דק' מוואוול. לאמא ונועם: דה-וולאי, פורל. גולונקה וצלעות – לאפיק בלבד."
+  },
+  {
+   "id": "slonce",
+   "name": "סלונצה – פירוגי",
+   "nameEn": "Słońce",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "ליד כיכר השוק",
+   "address": "Świętego Tomasza 4, 31-014 Kraków",
+   "lat": 50.063951,
+   "lon": 19.936487,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "פירוגי",
+    "גיבוי"
+   ],
+   "summary": "פירוגי. בקר-חזיר וגולונקה – לאפיק בלבד."
+  },
+  {
+   "id": "marchewka",
+   "name": "מרכבקה ז גרושקיים",
+   "nameEn": "Marchewka z Groszkiem",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "Mostowa 2, 31-061 Kraków",
+   "lat": 50.048363,
+   "lon": 19.945337,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "פולני",
+    "פירוגי"
+   ],
+   "summary": "פולני ביתי. פירוגי z cebulką (עם בצל). לשאול על כל מנה."
+  },
+  {
+   "id": "hamsa",
+   "name": "חמסה – ישראלי",
+   "nameEn": "Hamsa",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "קז'ימייז' (רחוב שירוקה)",
+   "address": "Szeroka 2, 31-053 Kraków",
+   "lat": 50.053129,
+   "lon": 19.9476,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": true,
+   "priceLevel": 2,
+   "tags": [
+    "ישראלי"
+   ],
+   "summary": "מסעדה ישראלית, אין חזיר. לברק עם שרימפס – לא לאמא ונועם."
+  },
+  {
+   "id": "klezmer",
+   "name": "קלזמר-הויז",
+   "nameEn": "Klezmer-Hois",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "קז'ימייז' (רחוב שירוקה)",
+   "address": "Szeroka 6, 31-053 Kraków",
+   "lat": 50.0531,
+   "lon": 19.9482,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "מורשת יהודית",
+    "יהודי"
+   ],
+   "summary": "מטבח יהודי-גליציאני באווירה של פעם – בלי חזיר ופירות ים (לפי האתר)."
+  },
+  {
+   "id": "mr-vincent",
+   "name": "פירוגי מר וינסנט",
+   "nameEn": "Pierogi MR Vincent",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "Bożego Ciała 12, 31-059 Kraków",
+   "lat": 50.051589,
+   "lon": 19.943543,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "פירוגי"
+   ],
+   "summary": "~30 סוגי פירוגי, מקום קטן. לבקש bez skwarek (בלי קוביות שומן חזיר)."
+  },
+  {
+   "id": "prosta-pasta",
+   "name": "פרוסטה פסטה פרסקה",
+   "nameEn": "Prosta Pasta Fresca",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "קז'ימייז' (פלאץ וולניצה)",
+   "address": "plac Wolnica 4, 31-062 Kraków",
+   "lat": 50.049175,
+   "lon": 19.943847,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "פסטה",
+    "צמחוני"
+   ],
+   "summary": "פסטה טרייה – צמחוני לגמרי, מתאים לכולם."
+  },
+  {
+   "id": "napoli-krk",
+   "name": "נאפולי קרקוב – פיצה",
+   "nameEn": "NAPOLI.krk",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "Beera Meiselsa 14, 31-058 Kraków",
+   "lat": 50.051,
+   "lon": 19.9428,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "פיצה"
+   ],
+   "summary": "פיצה נפוליטנית. נקניקים – לאפיק בלבד. מיקום משוער (ליד Hevre)."
+  },
+  {
+   "id": "tre-sorelle",
+   "name": "טרה סורלה",
+   "nameEn": "Tre Sorelle",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "ליד כיכר השוק",
+   "address": "Wiślna 5, 31-007 Kraków",
+   "lat": 50.060991,
+   "lon": 19.934803,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": true,
+   "priceLevel": 2,
+   "tags": [
+    "איטלקי"
+   ],
+   "summary": "איטלקי – הרבה פירות ים בתפריט (לא לאמא ונועם); לשאול על כל מנה."
+  },
+  {
+   "id": "sorrento",
+   "name": "טרטוריה סורנטו",
+   "nameEn": "Sorrento Trattoria",
+   "category": "restaurant",
+   "city": "krakow",
+   "area": "כיכר מריאצקי",
+   "address": "plac Mariacki 8, 31-042 Kraków",
+   "lat": 50.0612,
+   "lon": 19.9392,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "איטלקי"
+   ],
+   "summary": "איטלקי ליד כנסיית מריה. התפריט לא נבדק – לשאול על כל מנה."
   }
  ],
  "shopping": [
