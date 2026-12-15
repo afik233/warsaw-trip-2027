@@ -253,7 +253,12 @@
      "end": "15:30",
      "title": "צהריים ושוק חג המולד בעיר העתיקה",
      "placeId": "oldtown-market",
-     "note": "היום האחרון של השוק. יין חם וגבינת אוסציפק צלויה."
+     "note": "היום האחרון של השוק. יין חם וגבינת אוסציפק צלויה.",
+     "altPlaceIds": [
+      "tolubie",
+      "mund",
+      "bristol"
+     ]
     },
     {
      "time": "15:30",
@@ -270,7 +275,10 @@
      "note": "הכול ברגל: גן האורות בפארק שבייטוקשיסקי, שדרת חג המולד ב-Al. Jerozolimskie, והשוק מתחת לארמון התרבות (פתוח עד 22:00).",
      "altPlaceIds": [
       "light-garden",
-      "xmas-alley"
+      "xmas-alley",
+      "canela",
+      "pawlowicz",
+      "karmello-chm"
      ]
     },
     {
@@ -308,6 +316,16 @@
    "title": "ורשה היהודית",
    "items": [
     {
+     "time": "09:15",
+     "title": "משהו לדרך (אפיק)",
+     "placeId": "aromat",
+     "altPlaceIds": [
+      "lubaszka",
+      "canela"
+     ],
+     "note": "מאפה וקפה בדרך לנוז'יק. Canela נפתחת רק ב-09:00."
+    },
+    {
      "time": "10:00",
      "end": "10:45",
      "title": "בית הכנסת נוז'יק",
@@ -326,7 +344,12 @@
      "end": "14:30",
      "title": "אנדרטת גיבורי הגטו + צהריים",
      "placeId": "ghetto-monument",
-     "note": "האנדרטה בכיכר מול המוזיאון. צהריים בקפה של POLIN או בסביבה."
+     "note": "האנדרטה בכיכר מול המוזיאון. צהריים בקפה של POLIN או בסביבה.",
+     "altPlaceIds": [
+      "nabank",
+      "bruno",
+      "deseo-kro"
+     ]
     },
     {
      "time": "14:45",
@@ -344,7 +367,9 @@
       "jewish-cemetery",
       "uprising-museum",
       "zlote-tarasy",
-      "pkin-terrace"
+      "pkin-terrace",
+      "kukulka",
+      "karmello-ns"
      ]
     },
     {
@@ -388,6 +413,16 @@
    },
    "title": "יום ספא ב-Suntago",
    "items": [
+    {
+     "time": "08:15",
+     "title": "משהו לדרך + כריך ל-Suntago",
+     "placeId": "aromat",
+     "altPlaceIds": [
+      "lubaszka",
+      "tugo"
+     ],
+     "note": "יוצאים ב-09:00 – לקנות גם כריך לדרך."
+    },
     {
      "time": "09:00",
      "end": "10:00",
@@ -434,6 +469,15 @@
    "title": "ארמון ושופינג",
    "items": [
     {
+     "time": "09:15",
+     "title": "משהו קטן לדרך (אפיק)",
+     "placeId": "lubaszka",
+     "altPlaceIds": [
+      "aromat"
+     ],
+     "note": "רק משהו קטן – הבראנץ' ב-HOOD ב-12:30."
+    },
+    {
      "time": "10:00",
      "end": "12:00",
      "title": "הארמון המלכותי – חדר הכס וחדרי המלך",
@@ -449,7 +493,12 @@
      "end": "12:20",
      "title": "העיר העתיקה באור יום",
      "placeId": "old-town",
-     "note": "סיבוב קצר, ואז מונית ~10 דק' ל-HOOD."
+     "note": "סיבוב קצר, ואז מונית ~10 דק' ל-HOOD.",
+     "altPlaceIds": [
+      "tolubie",
+      "bristol",
+      "mund"
+     ]
     },
     {
      "time": "12:30",
@@ -464,7 +513,16 @@
      "end": "16:15",
      "title": "שופינג: זלוטה טרסי, מרשלקובסקה, חמיילנה",
      "placeId": "zlote-tarasy",
-     "note": "MediaMarkt ל-IPL, Sephora לבשמים. Tax Free מעל 200 זל' – לבקש בקופה (דרכון). היום האחרון שהחנויות פתוחות."
+     "note": "MediaMarkt ל-IPL, Sephora לבשמים. Tax Free מעל 200 זל' – לבקש בקופה (דרכון). היום האחרון שהחנויות פתוחות.",
+     "altPlaceIds": [
+      "lukullus-zt",
+      "canela",
+      "pawlowicz",
+      "karmello-chm",
+      "kukulka",
+      "bycmoze",
+      "deseo-mar"
+     ]
     },
     {
      "time": "16:30",
@@ -526,7 +584,12 @@
      "note": "פתוחים 10:00–16:00, תרומה 10–25 זל'.",
      "altPlaceIds": [
       "remuh",
-      "tempel"
+      "tempel",
+      "hevre",
+      "mleczarnia",
+      "bagelmama",
+      "okraglak",
+      "mojego-taty"
      ]
     },
     {
@@ -542,7 +605,10 @@
      "end": "15:15",
      "title": "גבעת וואוול: הטירה והקתדרלה",
      "placeId": "wawel",
-     "note": "⏳ כרטיסים עוד לא נקנו – כרטיס במועד קבוע. בראשון 09:30–16:00."
+     "note": "⏳ כרטיסים עוד לא נקנו – כרטיס במועד קבוע. בראשון 09:30–16:00.",
+     "altPlaceIds": [
+      "slodki-wawel"
+     ]
     },
     {
      "time": "15:15",
@@ -556,14 +622,24 @@
      "end": "16:30",
      "title": "כיכר השוק – קפה ועוגה",
      "placeId": "krk-rynek",
-     "note": "אחר כך 15 דק' הליכה לתחנה."
+     "note": "אחר כך 15 דק' הליכה לתחנה.",
+     "altPlaceIds": [
+      "wedel-krk",
+      "camelot",
+      "dobra-paczkarnia",
+      "goralskie"
+     ]
     },
     {
      "time": "17:03",
      "end": "19:25",
      "title": "רכבת חזרה לוורשה",
      "placeId": "station-krk",
-     "note": "⏳ הכרטיסים עוד לא נקנו. אפשרויות (10.12): 16:01 EIC (128 זל') · 17:03 פנדולינו (134 זל') · 18:02 EIC (128 זל')."
+     "note": "⏳ הכרטיסים עוד לא נקנו. אפשרויות (10.12): 16:01 EIC (128 זל') · 17:03 פנדולינו (134 זל') · 18:02 EIC (128 זל').",
+     "altPlaceIds": [
+      "starbucks-krk",
+      "obwarzanek"
+     ]
     },
     {
      "time": "20:00",
@@ -604,7 +680,10 @@
      "end": "06:45",
      "title": "ארוחת בוקר מהירה וצ'ק-אאוט",
      "placeId": "hotel",
-     "note": "לסגור את החשבון כבר בערב 10.1 – הצ'ק-אאוט קצר."
+     "note": "לסגור את החשבון כבר בערב 10.1 – הצ'ק-אאוט קצר.",
+     "altPlaceIds": [
+      "lubaszka"
+     ]
     },
     {
      "time": "07:00",
@@ -2426,6 +2505,1353 @@
    "hoursExceptions": {
     "2027-01-06": "closed",
     "2027-01-10": "closed"
+   }
+  },
+  {
+   "id": "aromat",
+   "name": "מאפיית ארומט",
+   "nameEn": "Piekarnia Aromat",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "מאחורי המלון (~300 מ')",
+   "address": "Sienna 39, 00-121 Warszawa",
+   "lat": 52.2320504,
+   "lon": 21.0020736,
+   "phone": "+48453463908",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בוקר לדרך",
+    "כריכים"
+   ],
+   "summary": "המאפייה הכי קרובה למלון – מאפים, לחם וכריכים לדרך. ראשון סגור.",
+   "hours": {
+    "mon": "07:00-19:00",
+    "tue": "07:00-19:00",
+    "wed": "07:00-19:00",
+    "thu": "07:00-19:00",
+    "fri": "07:00-19:00",
+    "sat": "08:00-15:00",
+    "sun": "closed"
+   }
+  },
+  {
+   "id": "lubaszka",
+   "name": "מאפיית לובשקה",
+   "nameEn": "Galeria Wypieków Lubaszka",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "ליד המלון (~700 מ')",
+   "address": "Emilii Plater 12, 00-669 Warszawa",
+   "lat": 52.2241425,
+   "lon": 21.0080397,
+   "phone": "+48789406003",
+   "website": "https://lubaszka.pl",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בוקר לדרך",
+    "קפה"
+   ],
+   "summary": "נפתחת הכי מוקדם (06:30 בימי חול) – מאפים, כריכים וקפה. מתאימה גם לבוקר הטיסה. ראשון סגור.",
+   "hours": {
+    "mon": "06:30-20:00",
+    "tue": "06:30-20:00",
+    "wed": "06:30-20:00",
+    "thu": "06:30-20:00",
+    "fri": "06:30-20:00",
+    "sat": "07:00-15:00",
+    "sun": "closed"
+   }
+  },
+  {
+   "id": "bruno",
+   "name": "ברונו – פוקאצ'ות",
+   "nameEn": "BRUNO",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "קרוכמלנה (~700 מ')",
+   "address": "Krochmalna 2, 00-864 Warszawa",
+   "lat": 52.2376299,
+   "lon": 20.9948314,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "כריכים",
+    "בוקר לדרך"
+   ],
+   "summary": "כריכי פוקאצ'ה לדרך – לבדוק מילוי (יש עם נקניקים = לאפיק בלבד).",
+   "hours": {
+    "all": "09:00-19:00"
+   }
+  },
+  {
+   "id": "tugo",
+   "name": "טוגו – בייגלים",
+   "nameEn": "TUGO",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "פלאץ דומברובסקייגו",
+   "address": "plac Dąbrowskiego 2/4, 00-055 Warszawa",
+   "lat": 52.2369695,
+   "lon": 21.0101982,
+   "phone": "+48795404573",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בייגל",
+    "בוקר לדרך"
+   ],
+   "summary": "בייגלים; מבצע בוקר 07:30–10:00. לבחור מילוי בלי חזיר לאמא ונועם.",
+   "hours": {
+    "mon": "07:30-17:00",
+    "tue": "07:30-17:00",
+    "wed": "07:30-17:00",
+    "thu": "07:30-17:00",
+    "fri": "07:30-17:00",
+    "sat": "08:30-18:00",
+    "sun": "08:30-16:00"
+   }
+  },
+  {
+   "id": "mon-nom",
+   "name": "מון נום – מאפייה צרפתית",
+   "nameEn": "Mon Nom Bakery",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "פוזננסקה (ליד HOOD)",
+   "address": "Poznańska 13, 00-680 Warszawa",
+   "lat": 52.2248196,
+   "lon": 21.0118472,
+   "phone": "+48572844234",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "מאפים",
+    "קרואסון"
+   ],
+   "summary": "מאפים צרפתיים – מאפה האוכמניות מומלץ.",
+   "sweet": true,
+   "hours": {
+    "mon": "08:30-18:00",
+    "tue": "08:30-18:00",
+    "wed": "08:30-18:00",
+    "thu": "08:30-18:00",
+    "fri": "08:30-18:00",
+    "sat": "09:00-18:00",
+    "sun": "09:00-18:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Drożdżówka z jagodami",
+      "he": "מאפה אוכמניות"
+     }
+    ]
+   }
+  },
+  {
+   "id": "thebakery",
+   "name": "דה בייקרי",
+   "nameEn": "theBakery",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "ז'לאזנה (~1 ק\"מ)",
+   "address": "Żelazna 51/53, 00-841 Warszawa",
+   "lat": 52.231856,
+   "lon": 20.9910073,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "קרואסון",
+    "פתוח בראשון"
+   ],
+   "summary": "קרואסונים טובים – פתוחה גם בראשון מ-09:00.",
+   "hours": {
+    "mon": "07:30-20:00",
+    "tue": "07:30-20:00",
+    "wed": "07:30-20:00",
+    "thu": "07:30-20:00",
+    "fri": "07:30-20:00",
+    "sat": "07:30-20:00",
+    "sun": "09:00-19:00"
+   }
+  },
+  {
+   "id": "browary-bakery",
+   "name": "מאפיית בְּרוֹוַרִי",
+   "nameEn": "Bakery Browary Warszawskie",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "בְּרוֹוַרִי ורשבסקיה",
+   "address": "Grzybowska 56, 00-844 Warszawa",
+   "lat": 52.2345391,
+   "lon": 20.9871694,
+   "phone": "+48885110199",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "מחמצת",
+    "מאפים"
+   ],
+   "summary": "לחם מחמצת ומאפים מלוחים.",
+   "hours": {
+    "mon": "07:00-20:00",
+    "tue": "07:00-20:00",
+    "wed": "07:00-20:00",
+    "thu": "07:00-20:00",
+    "fri": "07:00-20:00",
+    "sat": "08:00-18:00",
+    "sun": "09:00-16:00"
+   }
+  },
+  {
+   "id": "czacza",
+   "name": "צ'אצ'ה – חאצ'פורי",
+   "nameEn": "Czacza",
+   "category": "bakery",
+   "city": "warsaw",
+   "area": "נובי שביאט",
+   "address": "Nowy Świat 53, 00-042 Warszawa",
+   "lat": 52.2358792,
+   "lon": 21.0180912,
+   "phone": "+48730001851",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "נשנוש",
+    "גבינה"
+   ],
+   "summary": "חאצ'פורי גבינה גאורגי – נשנוש חם בדרך.",
+   "hours": {
+    "mon": "09:00-21:00",
+    "tue": "09:00-21:00",
+    "wed": "09:00-21:00",
+    "thu": "09:00-21:00",
+    "fri": "09:00-22:00",
+    "sat": "10:00-22:00",
+    "sun": "10:00-21:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Chaczapuri adżarskie",
+      "he": "חאצ'פורי גבינה וביצה"
+     }
+    ]
+   }
+  },
+  {
+   "id": "baken",
+   "name": "בייקן",
+   "nameEn": "BAKEN",
+   "category": "cafe",
+   "city": "warsaw",
+   "area": "ז'וראביה",
+   "address": "Żurawia 6/12, 00-503 Warszawa",
+   "lat": 52.2290207,
+   "lon": 21.0178569,
+   "phone": "+48602157120",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בוקר",
+    "עוגיות"
+   ],
+   "summary": "בוקר בישיבה, בלי הזמנות. עוגיית \"double\" מהטיקטוק (12 זל').",
+   "sweet": true,
+   "hours": {
+    "mon": "08:00-16:30",
+    "tue": "08:00-16:30",
+    "wed": "08:00-16:30",
+    "thu": "08:00-16:30",
+    "fri": "08:00-16:30",
+    "sat": "08:00-16:30",
+    "sun": "08:00-16:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Ciastko double",
+      "he": "עוגיית דאבל",
+      "pln": 12
+     }
+    ],
+    "afikOnly": [
+     {
+      "local": "Tost chamski z szynką",
+      "he": "טוסט \"חמסקי\" עם שינקה (חזיר)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bibulka",
+   "name": "בּוּלְקֶה פְּשֶׁז בִּיבּוּלְקֶה",
+   "nameEn": "Bułkę przez Bibułkę",
+   "category": "cafe",
+   "city": "warsaw",
+   "area": "ז'וראביה",
+   "address": "Żurawia 6/12, 00-503 Warszawa",
+   "lat": 52.2292187,
+   "lon": 21.0188403,
+   "phone": "+48730285283",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בוקר"
+   ],
+   "summary": "בוקר בישיבה, פתוח עד מאוחר. יש מנות עם בייקון (חזיר) – לשאול; בייקון = לאפיק בלבד.",
+   "hours": {
+    "mon": "07:30-22:00",
+    "tue": "07:30-22:00",
+    "wed": "07:30-22:00",
+    "thu": "07:30-22:00",
+    "fri": "07:30-23:00",
+    "sat": "08:00-23:00",
+    "sun": "08:00-20:00"
+   }
+  },
+  {
+   "id": "kubus",
+   "name": "קובוש – מאפייה ובוקר",
+   "nameEn": "Kubuś Piekarenka",
+   "category": "cafe",
+   "city": "warsaw",
+   "area": "מרשלקובסקה (דרום)",
+   "address": "Marszałkowska 19, 00-628 Warszawa",
+   "lat": 52.2168735,
+   "lon": 21.0194548,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בוקר",
+    "מאפים"
+   ],
+   "summary": "בוקר בישיבה – כל מגשי הבוקר בלי חזיר.",
+   "hours": {
+    "all": "08:00-20:00"
+   }
+  },
+  {
+   "id": "canela",
+   "name": "קנלה – סינבונים",
+   "nameEn": "Canela Bakery",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "חמיילנה (ליד המלון)",
+   "address": "Chmielna 27, 00-021 Warszawa",
+   "lat": 52.2318187,
+   "lon": 21.0130574,
+   "phone": "+48537544343",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "סינבון",
+    "טיקטוק"
+   ],
+   "summary": "הסינבון מהטיקטוק – הכי טרי בבוקר. בלי חזיר.",
+   "sweet": true,
+   "hours": {
+    "all": "09:00-22:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Cinnamon roll classic",
+      "he": "סינבון קלאסי"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pawlowicz",
+   "name": "קונדיטוריית פבלוביץ' – פונצ'קי",
+   "nameEn": "Cukiernia Pawłowicz",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "חמיילנה (ליד המלון)",
+   "address": "Chmielna 13, 00-021 Warszawa",
+   "lat": 52.2326663,
+   "lon": 21.0165735,
+   "indoor": false,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "סופגניות",
+    "טיקטוק"
+   ],
+   "summary": "סופגניות חמות מהחלון (8 זל'). ⚠️ פונצ'קי: לשאול \"Smażone na smalcu czy na oleju?\" (מטוגן בשומן חזיר?).",
+   "sweet": true,
+   "hours": {
+    "mon": "09:00-20:00",
+    "tue": "09:00-20:00",
+    "wed": "09:00-20:00",
+    "thu": "09:00-20:00",
+    "fri": "09:00-20:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-20:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Pączek z różą",
+      "he": "פונצ'ק (סופגניה) עם ריבת ורדים",
+      "pln": 8
+     }
+    ]
+   }
+  },
+  {
+   "id": "tolubie",
+   "name": "טו לוביה – עוגת גזר",
+   "nameEn": "To Lubię",
+   "category": "cafe",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Freta 8, 00-227 Warszawa",
+   "lat": 52.2510491,
+   "lon": 21.0090845,
+   "phone": "+48226359023",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "עוגות",
+    "קפה",
+    "טיקטוק"
+   ],
+   "summary": "בית קפה חמים בעיר העתיקה – עוגת גזר וקפה (21.50 זל'). ארוחת הבוקר \"Local\" עם נקניק – לאפיק בלבד.",
+   "sweet": true,
+   "hours": {
+    "mon": "09:00-21:00",
+    "tue": "09:00-21:00",
+    "wed": "09:00-21:00",
+    "thu": "09:00-21:00",
+    "fri": "09:00-22:00",
+    "sat": "09:00-22:00",
+    "sun": "09:00-22:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Ciasto marchewkowe",
+      "he": "עוגת גזר"
+     }
+    ],
+    "afikOnly": [
+     {
+      "local": "Śniadanie Local",
+      "he": "ארוחת בוקר \"לוקאל\" עם נקניק (חזיר)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kukulka",
+   "name": "קוקוּלקה – טארטים",
+   "nameEn": "Kukułka",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "מוקוטובסקה (~900 מ' מ-HOOD)",
+   "address": "Mokotowska 52, 00-543 Warszawa",
+   "lat": 52.2257181,
+   "lon": 21.0221394,
+   "phone": "+48883088099",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "טארטים",
+    "טיקטוק"
+   ],
+   "summary": "⭐ טארט לימון-מרנג, נפוליאון ודרוז'דז'ובקה שזיפים. בלי חזיר.",
+   "sweet": true,
+   "hours": {
+    "all": "09:00-19:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Tarta cytrynowa z bezą",
+      "he": "טארט לימון מרנג"
+     },
+     {
+      "local": "Drożdżówka ze śliwkami",
+      "he": "דרוז'דז'ובקה (מאפה שמרים) שזיפים"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lukullus-mok",
+   "name": "לוקולוס – מוקוטובסקה",
+   "nameEn": "Lukullus (Mokotowska)",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "מוקוטובסקה",
+   "address": "Mokotowska 52A, 00-543 Warszawa",
+   "lat": 52.2258333,
+   "lon": 21.0222222,
+   "phone": "+48726262607",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "נפוליאון",
+    "קונדיטוריה"
+   ],
+   "summary": "קונדיטוריה משפחתית מ-1946 – הנפוליאון \"הכי טוב בעיר\".",
+   "sweet": true,
+   "hours": {
+    "mon": "08:00-19:00",
+    "tue": "08:00-19:00",
+    "wed": "08:00-19:00",
+    "thu": "08:00-19:00",
+    "fri": "08:00-19:00",
+    "sat": "08:00-19:00",
+    "sun": "09:00-19:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Napoleonka",
+      "he": "נפוליאון (קרמבוקה)"
+     },
+     {
+      "local": "Tarta cytrynowa",
+      "he": "טארט לימון"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lukullus-zt",
+   "name": "לוקולוס – זלוטה טרסי",
+   "nameEn": "Lukullus (Złote Tarasy)",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "זלוטה טרסי (ליד המלון)",
+   "address": "Złota 59, 00-120 Warszawa",
+   "lat": 52.2301084,
+   "lon": 21.0026871,
+   "phone": "+48726262603",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "נפוליאון",
+    "קניון"
+   ],
+   "summary": "סניף בקניון הצמוד למלון – נפוליאון וטארט לימון לדרך. ⚠️ סגור בראשון.",
+   "sweet": true,
+   "hours": {
+    "mon": "09:00-22:00",
+    "tue": "09:00-22:00",
+    "wed": "09:00-22:00",
+    "thu": "09:00-22:00",
+    "fri": "09:00-22:00",
+    "sat": "09:00-22:00",
+    "sun": "closed"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Napoleonka",
+      "he": "נפוליאון (קרמבוקה)"
+     },
+     {
+      "local": "Tarta cytrynowa",
+      "he": "טארט לימון"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bycmoze",
+   "name": "בּיץ' מוֹזֶה – דרוז'דז'ובקה",
+   "nameEn": "Być Może",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "לבובסקה (ליד HOOD)",
+   "address": "Lwowska 17, 00-660 Warszawa",
+   "lat": 52.2224567,
+   "lon": 21.0125009,
+   "phone": "+48519000014",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "מאפה שמרים",
+    "טיקטוק"
+   ],
+   "summary": "דרוז'דז'ובקה פטל (15 זל') או שזיפים (18 זל'). קרוק מדאם כנראה עם נקניק חזיר – לאפיק בלבד.",
+   "sweet": true,
+   "hours": {
+    "all": "08:00-22:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Drożdżówka z malinami",
+      "he": "דרוז'דז'ובקה פטל",
+      "pln": 15
+     },
+     {
+      "local": "Drożdżówka ze śliwkami",
+      "he": "דרוז'דז'ובקה שזיפים",
+      "pln": 18
+     }
+    ],
+    "afikOnly": [
+     {
+      "local": "Croque madame",
+      "he": "קרוק מדאם (כנראה עם נקניק חזיר)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "karmello-chm",
+   "name": "קרמלו – חמיילנה",
+   "nameEn": "Karmello (Chmielna)",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "חמיילנה (ליד המלון)",
+   "address": "Chmielna 11, 00-021 Warszawa",
+   "lat": 52.2327949,
+   "lon": 21.0172296,
+   "phone": "+48533330480",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "שוקולד",
+    "מתנות"
+   ],
+   "summary": "שוקולד, שוקו חם ומתנות.",
+   "sweet": true,
+   "hours": {
+    "mon": "07:00-22:00",
+    "tue": "07:00-22:00",
+    "wed": "07:00-22:00",
+    "thu": "07:00-22:00",
+    "fri": "07:00-22:00",
+    "sat": "07:00-22:00",
+    "sun": "08:00-21:00"
+   }
+  },
+  {
+   "id": "karmello-ns",
+   "name": "קרמלו – נובי שביאט",
+   "nameEn": "Karmello (Nowy Świat)",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "נובי שביאט",
+   "address": "Nowy Świat 64, 00-357 Warszawa",
+   "lat": 52.2365017,
+   "lon": 21.0182874,
+   "phone": "+48577490300",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "שוקולד",
+    "מתנות"
+   ],
+   "summary": "שוקולד, שוקו חם ומתנות – מקום לשבת ולעכל.",
+   "sweet": true,
+   "hours": {
+    "mon": "07:00-22:00",
+    "tue": "07:00-22:00",
+    "wed": "07:00-22:00",
+    "thu": "07:00-22:00",
+    "fri": "07:00-22:00",
+    "sat": "07:00-22:00",
+    "sun": "08:00-21:00"
+   }
+  },
+  {
+   "id": "mund",
+   "name": "מונד – קונדיטוריה",
+   "nameEn": "MUND",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "העיר העתיקה (מלון PURO)",
+   "address": "Canaletta 4, 00-099 Warszawa",
+   "lat": 52.2432019,
+   "lon": 21.0078707,
+   "phone": "+48221776041",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "קונדיטוריה",
+    "מישלן"
+   ],
+   "summary": "קונדיטוריה מומלצת מישלן, מגוון גדול. המאפייה 08:00–16:00 (המקום עצמו פתוח עד מאוחר).",
+   "sweet": true,
+   "hours": {
+    "all": "08:00-16:00"
+   }
+  },
+  {
+   "id": "deseo-kro",
+   "name": "דסאו – קרוכמלנה",
+   "nameEn": "Deseo (Krochmalna)",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "בְּרוֹוַרִי ורשבסקיה",
+   "address": "Krochmalna 59, 00-864 Warszawa",
+   "lat": 52.2354975,
+   "lon": 20.9869889,
+   "phone": "+48889304274",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "פטיסרי"
+   ],
+   "summary": "קינוחי פטיסרי – קינוח פיסטוק-פטל.",
+   "sweet": true,
+   "hours": {
+    "mon": "10:00-21:00",
+    "tue": "10:00-21:00",
+    "wed": "10:00-21:00",
+    "thu": "10:00-21:00",
+    "fri": "10:00-21:00",
+    "sat": "11:00-21:00",
+    "sun": "11:00-21:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Pistacja-malina",
+      "he": "קינוח פיסטוק-פטל"
+     }
+    ]
+   }
+  },
+  {
+   "id": "deseo-mar",
+   "name": "דסאו – מרשלקובסקה",
+   "nameEn": "Deseo (Marszałkowska)",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "מרשלקובסקה (בדרך ל-HOOD)",
+   "address": "Marszałkowska 89, 00-693 Warszawa",
+   "lat": 52.2279825,
+   "lon": 21.0119708,
+   "phone": "+48539817647",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "פטיסרי"
+   ],
+   "summary": "קינוחי פטיסרי – בדרך ל-HOOD.",
+   "sweet": true,
+   "hours": {
+    "mon": "10:00-20:00",
+    "tue": "10:00-20:00",
+    "wed": "10:00-20:00",
+    "thu": "10:00-20:00",
+    "fri": "10:00-20:00",
+    "sat": "11:00-20:00",
+    "sun": "11:00-20:00"
+   }
+  },
+  {
+   "id": "bristol",
+   "name": "קפה בריסטול",
+   "nameEn": "Café Bristol",
+   "category": "cafe",
+   "city": "warsaw",
+   "area": "קרקובסקיה פשדמיישצ'ה",
+   "address": "Krakowskie Przedmieście 42/44, 00-325 Warszawa",
+   "lat": 52.2420434,
+   "lon": 21.0158323,
+   "phone": "+48225511828",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 3,
+   "tags": [
+    "עוגות",
+    "היסטורי",
+    "בוקר"
+   ],
+   "summary": "בית קפה היסטורי מ-1901 – עוגות מפורסמות. 10 דק' הליכה לארמון. ביצים עם פורצ'יני כוללות נקניק חזיר – לאפיק בלבד.",
+   "sweet": true,
+   "hours": {
+    "all": "08:00-19:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Szarlotka",
+      "he": "שרלוטקה (עוגת תפוחים)"
+     }
+    ],
+    "afikOnly": [
+     {
+      "local": "Jajka z borowikami",
+      "he": "ביצים עם פורצ'יני (כולל נקניק חזיר)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nabank",
+   "name": "נה בנק – קפה",
+   "nameEn": "Na Bank",
+   "category": "cafe",
+   "city": "warsaw",
+   "area": "פלאץ בנקובי",
+   "address": "Plac Bankowy 4, 00-095 Warszawa",
+   "lat": 52.2433573,
+   "lon": 21.0032217,
+   "phone": "+48500700660",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "קפה"
+   ],
+   "summary": "קפה ספשלטי בין נוז'יק ל-POLIN.",
+   "hours": {
+    "mon": "08:00-22:00",
+    "tue": "08:00-22:00",
+    "wed": "08:00-22:00",
+    "thu": "08:00-22:00",
+    "fri": "08:00-22:00",
+    "sat": "09:00-22:00",
+    "sun": "09:00-22:00"
+   }
+  },
+  {
+   "id": "doza",
+   "name": "דוזה – סופגניות",
+   "nameEn": "Doza",
+   "category": "sweets",
+   "city": "warsaw",
+   "area": "ז'וליבוז' (רחוק, ~15 דק' מונית)",
+   "address": "Rydygiera 11, 01-793 Warszawa",
+   "lat": 52.2602529,
+   "lon": 20.9771963,
+   "phone": "+48608174151",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "סופגניות",
+    "רחוק"
+   ],
+   "summary": "סופגניות 10/10 – רק אם יוצאים במיוחד. סגור בשני. ⚠️ פונצ'קי: לשאול \"Smażone na smalcu czy na oleju?\" (מטוגן בשומן חזיר?).",
+   "sweet": true,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-19:00",
+    "wed": "09:00-19:00",
+    "thu": "09:00-19:00",
+    "fri": "09:00-19:00",
+    "sat": "10:00-19:00",
+    "sun": "10:00-19:00"
+   }
+  },
+  {
+   "id": "przegryz",
+   "name": "פשגריז – בלינצ'ס",
+   "nameEn": "Przegryź",
+   "category": "restaurant",
+   "city": "warsaw",
+   "area": "מוקוטובסקה",
+   "address": "Mokotowska 52, 00-543 Warszawa",
+   "lat": 52.225716,
+   "lon": 21.022125,
+   "phone": "+48884881699",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 2,
+   "tags": [
+    "בלינצ'ס",
+    "טיקטוק"
+   ],
+   "summary": "מקום הבלינצ'ס מהסרטון. לשאול על כל מנה (חזיר/פירות ים).",
+   "sweet": true,
+   "hours": {
+    "all": "09:00-23:00"
+   }
+  },
+  {
+   "id": "hevre",
+   "name": "חברה – בית קפה בבית תפילה",
+   "nameEn": "Hevre",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "Beera Meiselsa 18, 31-058 Kraków",
+   "lat": 50.0511833,
+   "lon": 19.9434319,
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "מורשת יהודית",
+    "קרמבוקה"
+   ],
+   "summary": "⭐ בית תפילה יהודי מהמאה ה-19 שהפך לבית קפה – הקרמבוקה (מילפיי וניל) מומלצת.",
+   "sweet": true,
+   "hours": {
+    "mon": "10:00-24:00",
+    "tue": "10:00-24:00",
+    "wed": "10:00-24:00",
+    "thu": "10:00-24:00",
+    "fri": "10:00-24:00",
+    "sat": "10:00-24:00",
+    "sun": "10:00-23:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Kremówka",
+      "he": "קרמבוקה (מילפיי וניל)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mleczarnia",
+   "name": "מלצ'רניה",
+   "nameEn": "Mleczarnia",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "Beera Meiselsa 20, 31-058 Kraków",
+   "lat": 50.0513662,
+   "lon": 19.9438716,
+   "phone": "+48124218532",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "קפה",
+    "עוגות"
+   ],
+   "summary": "בית קפה אווירתי – קפה ועוגה.",
+   "sweet": true,
+   "hours": {
+    "all": "10:00-24:00"
+   }
+  },
+  {
+   "id": "slodki-wawel",
+   "name": "סלודקי וואוול – קפה בטירה",
+   "nameEn": "Słodki Wawel",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "גבעת וואוול",
+   "address": "Zamek Wawel 9, 31-001 Kraków",
+   "lat": 50.053272,
+   "lon": 19.934434,
+   "phone": "+48661569867",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "שוקו",
+    "קפה"
+   ],
+   "summary": "שוקו חם אחרי הטירה, בתוך מתחם וואוול.",
+   "sweet": true,
+   "hours": {
+    "all": "08:30-17:30"
+   }
+  },
+  {
+   "id": "dobra-paczkarnia",
+   "name": "דוברה פונצ'קרניה",
+   "nameEn": "Dobra Pączkarnia",
+   "category": "sweets",
+   "city": "krakow",
+   "area": "גרודזקה (בדרך לכיכר)",
+   "address": "Grodzka 3, 31-006 Kraków",
+   "lat": 50.0600241,
+   "lon": 19.9375987,
+   "indoor": false,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "סופגניות"
+   ],
+   "summary": "סופגניות טריות, יש תור. ⚠️ פונצ'קי: לשאול \"Smażone na smalcu czy na oleju?\" (מטוגן בשומן חזיר?).",
+   "sweet": true,
+   "hours": {
+    "all": "08:00-22:00"
+   }
+  },
+  {
+   "id": "goralskie",
+   "name": "גורלסקיה פרלינים",
+   "nameEn": "Góralskie Praliny",
+   "category": "sweets",
+   "city": "krakow",
+   "area": "גרודזקה",
+   "address": "Grodzka 6, 31-006 Kraków",
+   "lat": 50.0598683,
+   "lon": 19.9378321,
+   "phone": "+48512351730",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "מאפים",
+    "טיקטוק"
+   ],
+   "summary": "מאריטוצו דלעת (35 זל') ומאפה עלים עם אוכמניות (27 זל').",
+   "sweet": true,
+   "hours": {
+    "mon": "08:00-23:00",
+    "tue": "08:00-22:00",
+    "wed": "08:00-22:00",
+    "thu": "08:00-22:00",
+    "fri": "08:00-23:00",
+    "sat": "08:00-23:00",
+    "sun": "08:00-22:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Maritozzo dyniowe",
+      "he": "מאריטוצו דלעת",
+      "pln": 35
+     },
+     {
+      "local": "Ciastko z jagodami",
+      "he": "מאפה עלים עם אוכמניות",
+      "pln": 27
+     }
+    ]
+   }
+  },
+  {
+   "id": "massolit",
+   "name": "מסוליט – ספרים וקפה",
+   "nameEn": "Massolit Books & Café",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "ליד וואוול",
+   "address": "Felicjanek 4, 31-104 Kraków",
+   "lat": 50.0584429,
+   "lon": 19.9296016,
+   "phone": "+48124324150",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "ספרים",
+    "קפה"
+   ],
+   "summary": "חנות ספרים באנגלית ובית קפה – עצירה שקטה.",
+   "hours": {
+    "all": "10:00-20:00"
+   }
+  },
+  {
+   "id": "wedel-krk",
+   "name": "פיאלניה וודל – שוקו",
+   "nameEn": "Pijalnia Czekolady E.Wedel (Kraków)",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "כיכר השוק",
+   "address": "Rynek Główny 46, 31-017 Kraków",
+   "lat": 50.062256,
+   "lon": 19.9388943,
+   "phone": "+48668498328",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "שוקו",
+    "שוקולד"
+   ],
+   "summary": "שוקו עבה בכיכר השוק – העצירה של 15:30 לפני הרכבת.",
+   "sweet": true,
+   "hours": {
+    "mon": "09:00-22:00",
+    "tue": "09:00-22:00",
+    "wed": "09:00-22:00",
+    "thu": "09:00-22:00",
+    "fri": "09:00-23:00",
+    "sat": "09:00-23:00",
+    "sun": "09:00-22:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Czekolada pitna",
+      "he": "שוקו עבה (שוקולד לשתייה)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "camelot",
+   "name": "קפה קמלוט",
+   "nameEn": "Cafe Camelot",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "ליד כיכר השוק",
+   "address": "Świętego Tomasza 17, 31-022 Kraków",
+   "lat": 50.0630347,
+   "lon": 19.9390993,
+   "phone": "+48124210123",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "עוגות",
+    "קפה"
+   ],
+   "summary": "⭐ עוגת התפוחים – \"כמעט כולה תפוחים\".",
+   "sweet": true,
+   "hours": {
+    "all": "09:00-23:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Szarlotka",
+      "he": "עוגת תפוחים"
+     }
+    ]
+   }
+  },
+  {
+   "id": "starbucks-krk",
+   "name": "סטארבקס לוביץ' (ליד התחנה)",
+   "nameEn": "Starbucks Lubicz",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "ליד תחנת הרכבת",
+   "address": "Lubicz 4, 31-034 Kraków",
+   "lat": 50.0651391,
+   "lon": 19.945786,
+   "phone": "+48572508777",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "קפה",
+    "שירותים"
+   ],
+   "summary": "שירותים וקפה ליד התחנה לפני הרכבת חזרה.",
+   "hours": {
+    "all": "05:45-21:30"
+   }
+  },
+  {
+   "id": "obwarzanek",
+   "name": "אוֹבְוָזָ'נֶק – בייגל קרקובי",
+   "nameEn": "Obwarzanek Krakowski (Tunel)",
+   "category": "bakery",
+   "city": "krakow",
+   "area": "מעבר תת-קרקעי ליד התחנה",
+   "address": "Basztowa, przejście podziemne Lubicz, Kraków",
+   "lat": 50.0647,
+   "lon": 19.9459,
+   "indoor": false,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בייגל",
+    "נשנוש"
+   ],
+   "summary": "הבייגל הקרקובי המקורי, בדוכן במעבר התת-קרקעי בדרך לתחנה. מיקום משוער – לחפש את הדוכן. שעות לא ידועות."
+  },
+  {
+   "id": "bagelmama",
+   "name": "בייגלמאמא",
+   "nameEn": "Bagelmama",
+   "category": "cafe",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "Dajwór 10, 31-052 Kraków",
+   "lat": 50.0516104,
+   "lon": 19.9494566,
+   "phone": "+48123461646",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "בייגל",
+    "נשנוש"
+   ],
+   "summary": "בייגלים ממולאים – לבחור מילוי בלי חזיר.",
+   "hours": {
+    "mon": "09:00-16:00",
+    "tue": "09:00-16:00",
+    "wed": "09:00-16:00",
+    "thu": "09:00-16:00",
+    "fri": "09:00-16:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   }
+  },
+  {
+   "id": "okraglak",
+   "name": "אוקרונגלק – פלאץ נובי",
+   "nameEn": "Okrąglak – Plac Nowy",
+   "category": "foodhall",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "plac Nowy 4B, 31-056 Kraków",
+   "lat": 50.0516727,
+   "lon": 19.9448229,
+   "phone": "+48124222559",
+   "indoor": false,
+   "familyOk": true,
+   "hasPork": true,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "זאפייקנקה",
+    "נשנוש"
+   ],
+   "summary": "דוכני זאפייקנקה (באגט צלוי) – לבקש בלי szynka (חזיר); פירוגי bez skwarek. דוכן Endzior רק מ-15:00. פתוח עד מאוחר בלילה.",
+   "hours": {
+    "all": "07:00-24:00"
+   }
+  },
+  {
+   "id": "mojego-taty",
+   "name": "מאפיית מוֹיֶגוֹ טאטי",
+   "nameEn": "Piekarnia Mojego Taty",
+   "category": "bakery",
+   "city": "krakow",
+   "area": "קז'ימייז'",
+   "address": "Beera Meiselsa 6, 31-058 Kraków",
+   "lat": 50.0505952,
+   "lon": 19.9416613,
+   "phone": "+48124229534",
+   "indoor": true,
+   "familyOk": true,
+   "hasPork": false,
+   "hasSeafood": false,
+   "priceLevel": 1,
+   "tags": [
+    "חלה",
+    "מאפים"
+   ],
+   "summary": "חלה ומאפה גבינה. ⚠️ בראשון נפתחת רק ב-12:00.",
+   "sweet": true,
+   "hours": {
+    "mon": "06:00-24:00",
+    "tue": "06:00-24:00",
+    "wed": "06:00-24:00",
+    "thu": "06:00-24:00",
+    "fri": "06:00-24:00",
+    "sat": "06:00-24:00",
+    "sun": "12:00-24:00"
+   },
+   "order": {
+    "family": [
+     {
+      "local": "Chałka",
+      "he": "חלה"
+     },
+     {
+      "local": "Drożdżówka z serem",
+      "he": "מאפה גבינה"
+     }
+    ]
    }
   }
  ],
