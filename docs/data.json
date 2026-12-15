@@ -2401,7 +2401,7 @@
       "source": "https://derelefant.com/images/menu-der-elefant/derelefant-menu-en-11-2026.pdf",
       "checked": "2026-12-15",
       "notes": [
-        "התפריט הראשי מנובמבר 2026 מהאתר. הקינוחים בתפריט נפרד – לבקש מהמלצר (Desserts).",
+        "התפריט הראשי מנובמבר 2026 מהאתר; הקינוחים מתפריט הקינוחים (03.2026) ששלח אפיק.",
         "השף הישראלי – חומוס, חציל בטחינה ותה נענע בתפריט.",
         "כמעט אין חזיר (רק בייקון כתוספת לבורגר). הרבה פירות ים – מסומנים.",
         "10% שירות רק לשולחן של 6 ומעלה – אצלנו לא, טיפ כרגיל."
@@ -2874,6 +2874,104 @@
               "pln": 13,
               "tags": [
                 "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "קינוחים",
+          "en": "Desserts",
+          "note": "אספרסו איטלקי (Caffè Martella) מוגש חינם עם כל קינוח.",
+          "items": [
+            {
+              "he": "פבלובה",
+              "en": "Pavlova",
+              "local": "Pavlova",
+              "desc": "מרנג עדין עם פירות העונה ושמנת מוקצפת (100 ג')",
+              "pln": 37,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "גלידת הווניל של הבית",
+              "en": "Our signature vanilla ice cream",
+              "local": "Our Signature Vanilla Ice Cream",
+              "desc": "3 כדורים עם קומפוט פטל חם",
+              "pln": 37,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "עוגת גבינה וניל",
+              "en": "Vanilla cheesecake",
+              "local": "Vanilla Cheesecake",
+              "desc": "עם שוקולד לבן וסורבה פטל. חדש בתפריט",
+              "pln": 37,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "כדור גלידה או סורבה",
+              "en": "A scoop of ice cream or sorbet",
+              "local": "A Scoop of Our Signature Ice Cream or Sorbet",
+              "desc": "וניל מדגסקר, תה ירוק, לימון או אשכולית",
+              "pln": 10,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "שמנת מוקצפת טרייה",
+              "en": "Fresh whipped cream",
+              "local": "Fresh Whipped Cream",
+              "desc": "120 מ\"ל – תוספת",
+              "pln": 5,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "פונדנט שוקולד",
+              "en": "Chocolate fondant",
+              "local": "Chocolate Fondant",
+              "desc": "עם גלידת פולי טונקה, קרמל מוסקובדו ואגוזי לוז קלויים. חדש בתפריט",
+              "pln": 39,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "סורבה לימון \"מנפרד\"",
+              "en": "\"Manfred\" lemon sorbet",
+              "local": "\"Manfred\" Lemon Sorbet",
+              "desc": "סורבה לימון ביתי עם צ'ייסר וודקה (40 מ\"ל)",
+              "pln": 29,
+              "tags": [
+                "veg",
+                "alcohol"
+              ]
+            },
+            {
+              "he": "טארט תפוחים",
+              "en": "Apple tart",
+              "local": "Apple Tart",
+              "desc": "מוגש חם עם גלידת וניל, פטל טרי ורוטב וניל (קרם אנגלז). חדש בתפריט",
+              "pln": 39,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "מבחר מיני-קינוחים",
+              "en": "Mini dessert selection",
+              "local": "Mini Dessert Selection",
+              "desc": "מוס שוקולד עם אגוזי לוז, טארטלט קריספי עם קרם וניל ותפוחים, ומרנג עם שמנת, פסיפלורה וליים",
+              "pln": 37,
+              "tags": [
+                "veg"
               ]
             }
           ]
