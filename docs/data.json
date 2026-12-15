@@ -1226,11 +1226,42 @@
         "דים סאם",
         "גיבוי"
       ],
-      "summary": "גיבוי ל-8.1, קרוב לסטארי דום. השולחן נשמר 15 דק'. יש מנות חזיר ושרימפס – לאפיק בלבד. התפריט של הסניף הזה עוד לא תורגם.",
+      "summary": "גיבוי ל-8.1, קרוב לסטארי דום. השולחן נשמר 15 דק'. דים סאם, ווק וקארי; כיסוני חזיר ושרימפס – לאפיק בלבד.",
       "hours": {
         "all": "12:00-22:00"
       },
-      "bookingId": "r-pelnapara"
+      "bookingId": "r-pelnapara",
+      "order": {
+        "family": [
+          {
+            "local": "Kaczka hoisin & pomarańcza",
+            "he": "כיסוני ברווז ותפוז",
+            "pln": 45
+          },
+          {
+            "local": "Kurczak & kimchi",
+            "he": "כיסוני עוף וקימצ'י",
+            "pln": 42
+          },
+          {
+            "local": "Thai Green Curry",
+            "he": "קארי ירוק (עוף 48 zł)",
+            "pln": 46
+          },
+          {
+            "local": "Crispy Duck Wrap",
+            "he": "ברווז פריך בלפה – לחלוק",
+            "pln": 136
+          }
+        ],
+        "afikOnly": [
+          {
+            "local": "Szarpana wieprzowina & miso BBQ",
+            "he": "כיסוני חזיר",
+            "pln": 42
+          }
+        ]
+      }
     },
     {
       "id": "hood",
@@ -1378,7 +1409,7 @@
         "גיבוי",
         "ערב"
       ],
-      "summary": "גיבוי ל-9.1. הזנדר מגיע ברוטב סרטנים – לבקש בלי (bez sosu z raków). יש חזיר – לאפיק בלבד. התפריט העדכני עוד לא תורגם.",
+      "summary": "גיבוי ל-9.1. מטבח פולני קלאסי; יש חזיר (לאפיק בלבד) ושרימפס (לא לאמא ונועם). יש קרפיון בסגנון יהודי.",
       "hours": {
         "mon": "12:00-23:00",
         "tue": "12:00-23:00",
@@ -1388,7 +1419,48 @@
         "sat": "12:00-23:00",
         "sun": "12:00-21:00"
       },
-      "bookingId": "r-wieniawy"
+      "bookingId": "r-wieniawy",
+      "order": {
+        "family": [
+          {
+            "local": "Rosół z kapłona",
+            "he": "מרק תרנגול",
+            "pln": 55
+          },
+          {
+            "local": "Karp po żydowsku",
+            "he": "קרפיון בסגנון יהודי",
+            "pln": 69
+          },
+          {
+            "local": "De volaille",
+            "he": "דה-וולאי (עוף)",
+            "pln": 83
+          },
+          {
+            "local": "Udo z kaczki confit",
+            "he": "ירך ברווז קונפי",
+            "pln": 119
+          },
+          {
+            "local": "Barszcz czerwony z uszkami",
+            "he": "בורשט עם כיסוני פטריות",
+            "pln": 59
+          }
+        ],
+        "afikOnly": [
+          {
+            "local": "Pierogi z mięsem i okrasą z boczku",
+            "he": "פירוגי בשר עם בייקון",
+            "pln": 69
+          },
+          {
+            "local": "Zimne nóżki w galarecie",
+            "he": "רגלי חזיר בג'לי",
+            "pln": 59
+          }
+        ]
+      }
     },
     {
       "id": "starka",
@@ -4724,6 +4796,667 @@
         }
       ]
     },
+    "pelnapara": {
+      "placeId": "pelnapara",
+      "source": "https://pelnapara.pl/index.php/menu-sienna-3/",
+      "checked": "2026-12-15",
+      "notes": [
+        "דים סאם (כיסונים מאודים), ווק וקארי. תפריט משותף לסניפי פוביסלה, נובובייסקה ומוקוטוב.",
+        "כיסונים: 12 יח' במנה, אפשר מיקס של 3 סוגים. כולם מוגשים עם רוטב סויה.",
+        "יש מנות עם בחירה (טופו / עוף / שרימפס) – לאמא ונועם לבחור טופו או עוף.",
+        "דמי שירות 10% רק מ-8 אנשים – אצלנו אין. כרגע שישי 8.1 – \"Zanin Spritz\" 2 ב-1."
+      ],
+      "sections": [
+        {
+          "he": "מרקים",
+          "en": "Soups",
+          "items": [
+            {
+              "he": "מרק היום",
+              "en": "Soup of the day (vegetarian)",
+              "local": "Zupa dnia",
+              "pln": 21,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "טום קה – מרק קוקוס תאילנדי",
+              "en": "Tom Kha – Thai coconut soup",
+              "local": "Tom Kha",
+              "desc": "אטריות סויה, פטריות, למון גראס, עלי ליים, גלנגל וכוסברה",
+              "variants": [
+                {
+                  "he": "עוף",
+                  "pln": 31
+                },
+                {
+                  "he": "שרימפס",
+                  "pln": 36
+                }
+              ],
+              "seafoodChecked": true,
+              "note": "לאמא ונועם – עם עוף (z kurczakiem)"
+            },
+            {
+              "he": "מרק וונטון",
+              "en": "Wonton soup",
+              "local": "Wonton",
+              "desc": "ציר אסייתי עם כיסוני וונטון, אטריות סויה ופטריות",
+              "pln": 28,
+              "note": "לשאול מה במילוי הוונטון (czy jest wieprzowina?)"
+            }
+          ]
+        },
+        {
+          "he": "נשנושים",
+          "en": "Snacks",
+          "items": [
+            {
+              "he": "עוף מטוגן קוריאני (4 ירכיים)",
+              "en": "Korean fried chicken (x4)",
+              "local": "Korean Fried Chicken",
+              "desc": "בציפוי גוצ'וג'אנג מתוק-חריף, שומשום ורוטב גבינה כחולה",
+              "pln": 34,
+              "tags": [
+                "spicy"
+              ]
+            },
+            {
+              "he": "ארנצ'יני קימצ'י (4 יח')",
+              "en": "Kimchi arancini (x4)",
+              "local": "Kimchi Arancini",
+              "desc": "כדורי אורז במילוי קימצ'י, מיסו ופרמזן",
+              "pln": 34,
+              "tags": [
+                "veg"
+              ],
+              "note": "קימצ'י מכיל לפעמים רוטב דגים או שרימפס – לשאול"
+            },
+            {
+              "he": "פופקורן שרימפס",
+              "en": "Popcorn shrimps",
+              "local": "Popcorn Shrimps",
+              "desc": "שרימפס בטמפורה עם מיונז חריף",
+              "pln": 41,
+              "tags": [
+                "seafood",
+                "spicy"
+              ]
+            },
+            {
+              "he": "ספרינג רולס ברווז (6 יח')",
+              "en": "Duck spring rolls (x6)",
+              "local": "Spring Rolls",
+              "desc": "עם רוטב שזיפים",
+              "pln": 29
+            },
+            {
+              "he": "צ'יפס עמוס ברווז",
+              "en": "Loaded fries with duck",
+              "local": "Loaded Fries",
+              "desc": "שיטאקי כבוש, בצל סגול, בוטנים ומיונז קימצ'י",
+              "variants": [
+                {
+                  "he": "עם ברווז",
+                  "pln": 39
+                },
+                {
+                  "he": "צמחוני",
+                  "pln": 31
+                }
+              ]
+            },
+            {
+              "he": "שרימפס טייגר (4 יח')",
+              "en": "Tiger prawns (x4)",
+              "local": "Tiger Prawns",
+              "pln": 45,
+              "tags": [
+                "seafood"
+              ]
+            },
+            {
+              "he": "אדממה",
+              "en": "Edamame",
+              "local": "Edamame",
+              "variants": [
+                {
+                  "he": "מאודה עם מלח ים",
+                  "pln": 24
+                },
+                {
+                  "he": "מהווק בזיגוג סויה",
+                  "pln": 25
+                }
+              ],
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "סלט מלפפונים מרוסקים",
+              "en": "Smashed cucumber salad",
+              "local": "Smashed Cucumber Salad",
+              "desc": "אדממה, בוטנים, שומשום, רוטב אגוזים וצ'ילי פריך",
+              "pln": 26,
+              "tags": [
+                "vegan",
+                "spicy"
+              ]
+            },
+            {
+              "he": "פילה בקר צ'ימיצ'ורי",
+              "en": "Chimichurri beef",
+              "local": "Chimichurri Beef",
+              "desc": "פרוסות פילה עם צ'ימיצ'ורי כוסברה-נענע וסלסת מנגו-פסיפלורה",
+              "pln": 46
+            }
+          ]
+        },
+        {
+          "he": "כיסונים מאודים (12 יח')",
+          "en": "Steamed dumplings (12 pcs)",
+          "items": [
+            {
+              "he": "הכל באחד – מיקס 10 כיסונים",
+              "en": "All in One – mix of 10",
+              "local": "All in One",
+              "desc": "אחד מכל סוג, בשרי וצמחוני",
+              "pln": 47,
+              "tags": [
+                "pork",
+                "seafood"
+              ],
+              "note": "כולל כיסון חזיר ושרימפס – עדיף להרכיב מיקס בעצמכם"
+            },
+            {
+              "he": "דלעת וחומוס (גרגרים)",
+              "en": "Pumpkin & chickpea",
+              "local": "Dynia & ciecierzyca",
+              "desc": "עם אגוזים",
+              "pln": 36,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "בטטה ופלפל צלוי",
+              "en": "Sweet potato & grilled pepper",
+              "local": "Batat & grillowana papryka",
+              "desc": "עם ערמוני מים ובוטנים",
+              "pln": 39,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "תרד וגבינה",
+              "en": "Spinach & cheese",
+              "local": "Szpinak & ser",
+              "pln": 39,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "הודו ועשבים",
+              "en": "Turkey & herbs",
+              "local": "Indyk & zioła",
+              "desc": "עם בזיליקום וג'ינג'ר",
+              "pln": 39
+            },
+            {
+              "he": "חזיר מפורק ומיסו BBQ",
+              "en": "Pulled pork & miso BBQ",
+              "local": "Szarpana wieprzowina & miso BBQ",
+              "desc": "עם צ'ילי תאילנדי",
+              "pln": 42,
+              "tags": [
+                "pork",
+                "spicy"
+              ]
+            },
+            {
+              "he": "עוף וקימצ'י",
+              "en": "Chicken & kimchi",
+              "local": "Kurczak & kimchi",
+              "pln": 42
+            },
+            {
+              "he": "ברווז הויסין ותפוז",
+              "en": "Hoisin duck & orange",
+              "local": "Kaczka hoisin & pomarańcza",
+              "pln": 45
+            },
+            {
+              "he": "בקר ובזיליקום תאילנדי",
+              "en": "Beef & Thai basil (gluten-free)",
+              "local": "Wołowina & tajska bazylia",
+              "pln": 45
+            },
+            {
+              "he": "שרימפס ושום",
+              "en": "Shrimp & garlic",
+              "local": "Krewetka & czosnek",
+              "desc": "עם אדממה ועירית",
+              "pln": 48,
+              "tags": [
+                "seafood"
+              ]
+            },
+            {
+              "he": "סלמון ועגבניות מיובשות",
+              "en": "Salmon & sun-dried tomato",
+              "local": "Łosoś & suszone pomidory",
+              "desc": "עם נענע",
+              "pln": 48,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "רוטב נוסף",
+              "en": "Extra sauce",
+              "local": "Sos",
+              "desc": "צ'ילי מתוק / מנגו הבנרו / שזיפים / אגוזים",
+              "pln": 5,
+              "tags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "לחמניות באו",
+          "en": "Bao buns",
+          "note": "עם צ'יפס (רגיל עם מיונז קימצ'י או בטטה עם מיונז וואסאבי): + 16 zł",
+          "items": [
+            {
+              "he": "באו טופו",
+              "en": "Tofu bao",
+              "local": "Tofu Bao",
+              "desc": "טופו מטוגן, אצות, שומשום, בצל קריספי ומיונז ליים",
+              "pln": 33,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "באו עוף",
+              "en": "Chicken bao",
+              "local": "Chicken Bao",
+              "desc": "עוף בציפוי, כרוב סגול כבוש, צנונית צהובה ומיונז לימון חריף",
+              "pln": 34
+            },
+            {
+              "he": "באו צ'יזסטייק",
+              "en": "Cheesesteak bao",
+              "local": "Cheesesteak Bao",
+              "desc": "בקר דק בגוצ'וג'אנג, צ'דר, פלפל ובצל",
+              "pln": 35
+            },
+            {
+              "he": "באו פופקורן שרימפס",
+              "en": "Popcorn shrimps bao",
+              "local": "Popcorn Shrimps Bao",
+              "pln": 35,
+              "tags": [
+                "seafood"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "לחלוק",
+          "en": "#sharingiscaring",
+          "items": [
+            {
+              "he": "ברווז פריך בלפה (12 פנקייקים)",
+              "en": "Crispy duck wrap (12 pancakes)",
+              "local": "Crispy Duck Wrap",
+              "desc": "חזה ברווז פריך, ירקות מהווק, חמוצים, מלפפון, רוטב שזיפים וצ'אטני תפוחים",
+              "pln": 136
+            },
+            {
+              "he": "מיקס פלנו פארו",
+              "en": "Pełną Parą Mix",
+              "local": "Pełną Parą Mix",
+              "desc": "כיסוני בקר, עוף, תרד, דלעת וסלמון, ארנצ'יני, ספרינג רולס ברווז, עוף קוריאני, פופקורן שרימפס, ברווז הויסין, סלט מלפפונים ואדממה",
+              "pln": 155,
+              "tags": [
+                "seafood"
+              ],
+              "note": "בלי חזיר, אבל יש פופקורן שרימפס – לבקש בלי (bez krewetek)"
+            }
+          ]
+        },
+        {
+          "he": "מנות מיוחדות",
+          "en": "Specials",
+          "items": [
+            {
+              "he": "סלט בקר חריף",
+              "en": "Spicy beef salad",
+              "local": "Spicy Beef Salad",
+              "pln": 51,
+              "tags": [
+                "spicy"
+              ]
+            },
+            {
+              "he": "קארי ירוק תאילנדי",
+              "en": "Thai green curry",
+              "local": "Thai Green Curry",
+              "desc": "קרמי וחריף על חלב קוקוס, ירקות ואורז בסמטי",
+              "variants": [
+                {
+                  "he": "טופו",
+                  "pln": 46
+                },
+                {
+                  "he": "עוף",
+                  "pln": 48
+                },
+                {
+                  "he": "שרימפס",
+                  "pln": 59
+                }
+              ],
+              "tags": [
+                "spicy"
+              ],
+              "seafoodChecked": true,
+              "note": "לאמא ונועם – טופו או עוף"
+            },
+            {
+              "he": "פאד תאי",
+              "en": "Pad Thai",
+              "local": "Pad Thai",
+              "desc": "אטריות אורז ברוטב תמרינדי, ביצה, נבטים ובוטנים",
+              "variants": [
+                {
+                  "he": "טופו",
+                  "pln": 46
+                },
+                {
+                  "he": "עוף",
+                  "pln": 48
+                },
+                {
+                  "he": "שרימפס",
+                  "pln": 59
+                }
+              ],
+              "seafoodChecked": true,
+              "note": "לאמא ונועם – טופו או עוף. לפעמים יש רוטב דגים (דג – בסדר)"
+            },
+            {
+              "he": "קערה אסייתית",
+              "en": "Asian bowl",
+              "local": "Asian Bowl",
+              "desc": "אורז בסמטי, אבוקדו, אדממה, וואקמה, חמוצים וג'ינג'ר",
+              "variants": [
+                {
+                  "he": "טופו טריאקי",
+                  "pln": 49
+                },
+                {
+                  "he": "עוף טריאקי",
+                  "pln": 51
+                },
+                {
+                  "he": "סלמון מאודה",
+                  "pln": 63
+                }
+              ]
+            },
+            {
+              "he": "ביאנג ביאנג – אטריות רחבות עם בקר",
+              "en": "Biang biang noodles with beef",
+              "local": "Bian Biang",
+              "desc": "בשמן צ'ילי פריך, פאק צ'וי, גזר ועירית",
+              "pln": 59,
+              "tags": [
+                "spicy"
+              ]
+            },
+            {
+              "he": "לברק מאודה בעלה בננה",
+              "en": "Steamed sea bass in banana leaf",
+              "local": "Sea Bass",
+              "desc": "בתיבול קפיר ולמון גראס, עם ירקות ואורז בסמטי",
+              "pln": 63,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "אורז מטוגן (מנת ילדים)",
+              "en": "Fried rice (kids)",
+              "local": "Fried Rice",
+              "variants": [
+                {
+                  "he": "עוף פנקו",
+                  "pln": 34
+                },
+                {
+                  "he": "סלמון",
+                  "pln": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "he": "קינוחים",
+          "en": "Desserts",
+          "items": [
+            {
+              "he": "מוס שוקולד דובאי",
+              "en": "Dubai chocolate mousse",
+              "local": "Dubai Chocolate Mousse",
+              "desc": "קרם שוקולד, בצק פילו פריך ופיסטוקים, בקרמל מיסו",
+              "pln": 27,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "מוס לימון",
+              "en": "Lemon mousse",
+              "local": "Lemon Mousse",
+              "desc": "על בסיס פיסטוק, מוס למון גראס וג'לי לימון",
+              "pln": 27,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "עוגת גבינה מנגו-פסיפלורה",
+              "en": "Mango-passion fruit cheesecake",
+              "local": "Mango-marakuja",
+              "pln": 29,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "מאצ'מיסו",
+              "en": "Matchamisu",
+              "local": "Matchamisu",
+              "desc": "טירמיסו מאצ'ה עם אמרטו",
+              "pln": 27,
+              "tags": [
+                "veg",
+                "alcohol"
+              ]
+            },
+            {
+              "he": "מנגו לאסי",
+              "en": "Mango lassi",
+              "local": "Mango Lassi",
+              "variants": [
+                {
+                  "he": "150 מ\"ל",
+                  "pln": 16
+                },
+                {
+                  "he": "300 מ\"ל",
+                  "pln": 23
+                }
+              ],
+              "tags": [
+                "veg"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "שתייה",
+          "en": "Drinks",
+          "items": [
+            {
+              "he": "קפה וייטנאמי",
+              "en": "Vietnamese coffee (hot / iced)",
+              "local": "Vietnamese Coffee",
+              "pln": 21,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "קפוצ'ינו",
+              "en": "Cappuccino",
+              "local": "Cappuccino",
+              "pln": 17,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "מאצ'ה לאטה",
+              "en": "Matcha latte (soy milk)",
+              "local": "Matcha Latte",
+              "pln": 23,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "תה ירוק / יסמין",
+              "en": "Green / jasmine tea",
+              "local": "Sencha / Jasmine Tea",
+              "pln": 19,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "תה חורף",
+              "en": "Winter tea",
+              "local": "Herbata zimowa",
+              "desc": "תה שחור עם הדרים, ורדים, וניל והל, ג'ינג'ר וריבת דבש-פטל",
+              "pln": 24,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "חליטת ג'ינג'ר",
+              "en": "Ginger infusion",
+              "local": "Napar imbirowy",
+              "desc": "ג'ינג'ר, הדרים ודבש",
+              "pln": 23,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "לימונדה לימון-ליים",
+              "en": "Lemon & lime lemonade",
+              "local": "Lemoniada",
+              "pln": 22,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "באבל טי",
+              "en": "Bubble tea",
+              "local": "Bubble tea",
+              "variants": [
+                {
+                  "he": "פסיפלורה",
+                  "pln": 25
+                },
+                {
+                  "he": "מאצ'ה",
+                  "pln": 24
+                }
+              ],
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "מיץ סחוט",
+              "en": "Fresh juice",
+              "local": "Sok",
+              "variants": [
+                {
+                  "he": "200 מ\"ל",
+                  "pln": 17
+                },
+                {
+                  "he": "300 מ\"ל",
+                  "pln": 22
+                }
+              ],
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "קולה / זירו",
+              "en": "Coca-Cola / Zero",
+              "local": "Coca-Cola",
+              "pln": 12,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "יין חם",
+              "en": "Mulled wine",
+              "local": "Grzane wino",
+              "pln": 25,
+              "tags": [
+                "alcohol"
+              ]
+            },
+            {
+              "he": "בירה מהחבית",
+              "en": "Draught Stella Artois",
+              "local": "Stella Artois",
+              "variants": [
+                {
+                  "he": "300 מ\"ל",
+                  "pln": 21
+                },
+                {
+                  "he": "500 מ\"ל",
+                  "pln": 23
+                }
+              ],
+              "tags": [
+                "alcohol"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "starka": {
       "placeId": "starka",
       "source": "https://starka-restauracja.pl/wp-content/uploads/menu_food_pl.pdf",
@@ -6751,6 +7484,458 @@
               "en": "Fresh citrus lemonade",
               "local": "świeża lemoniada cytrusowa",
               "pln": 18
+            }
+          ]
+        }
+      ]
+    },
+    "wieniawy": {
+      "placeId": "wieniawy",
+      "source": "https://uwieniawy.pl/menu/",
+      "checked": "2026-12-15",
+      "notes": [
+        "תפריט חורף 2026 (מצילום התפריט ששלח אפיק). מטבח פולני קלאסי – יש חזיר, שימו לב לתגיות.",
+        "יש כאן \"קרפיון בסגנון יהודי\" בג'לי עם צימוקים – מנה מסורתית.",
+        "דמי שירות 12.5% רק משולחן של 5 ומעלה – אצלנו אין.",
+        "תפריט היין נפרד וארוך – לא תורגם."
+      ],
+      "sections": [
+        {
+          "he": "המיוחדות של הגנרל ויניאבה",
+          "en": "General Wieniawa's favourites",
+          "items": [
+            {
+              "he": "פילה בקר אמריקאי",
+              "en": "American beef tenderloin 180 g",
+              "local": "Polędwica Amerykańska",
+              "desc": "עם תפו\"א אפויים, ירקות בגריל ורוטב שמנת חמוצה",
+              "pln": 295
+            },
+            {
+              "he": "פילה בקר וולינגטון",
+              "en": "Beef Wellington 200 g",
+              "local": "Polędwica Wellington",
+              "desc": "פילה עם פטריות כמהין ונקניק מיושן בבצק עלים. להזמין יומיים מראש",
+              "pln": 369,
+              "tags": [
+                "pork"
+              ]
+            },
+            {
+              "he": "קוויאר סיבירי 50 ג'",
+              "en": "Siberian caviar Antonius 5*, 50 g",
+              "local": "Caviar Antonius 5* Syberian",
+              "desc": "עם בליני ותוספות",
+              "pln": 550,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "קוויאר אוסייטרה 50 ג'",
+              "en": "Oscietra caviar Antonius 5*, 50 g",
+              "local": "Caviar Antonius 5* Osciotra",
+              "desc": "עם בליני ותוספות",
+              "pln": 595,
+              "tags": [
+                "fish"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "ראשונות קרות",
+          "en": "Cold starters",
+          "items": [
+            {
+              "he": "סלט ירקות פולני מסורתי",
+              "en": "Traditional Polish vegetable salad",
+              "local": "Tradycyjna sałatka jarzynowa",
+              "pln": 39,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "רגלי חזיר בג'לי",
+              "en": "Pork trotters in aspic",
+              "local": "Zimne nóżki w galarecie",
+              "pln": 59,
+              "tags": [
+                "pork"
+              ]
+            },
+            {
+              "he": "סלט עולש עם אגס",
+              "en": "Chicory salad with pear",
+              "local": "Sałata z cykorii z gruszką",
+              "desc": "אגוזי פקאן, גבינה כחולה ורוטב חבושים",
+              "pln": 65,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "הרינג בשלושה סגנונות",
+              "en": "Herring three ways",
+              "local": "Śledzie podane na trzy sposoby",
+              "desc": "בשמן פשתן / עם תפוח בשמנת / עם בצל ועגבניות מיובשות",
+              "pln": 65,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "דגי מזוריה כבושים בחומץ",
+              "en": "Masurian fish pickled in vinegar",
+              "local": "Ryby mazurskie marynowane w occie",
+              "pln": 65,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "טרטר עגבניות",
+              "en": "Tomato tartare",
+              "local": "Tatar z pomidorów",
+              "desc": "עם צלפים ושאלוט",
+              "pln": 65,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "קרפיון בסגנון יהודי",
+              "en": "Jewish-style carp in aspic with raisins",
+              "local": "Karp po żydowsku w galarecie z rodzynkami",
+              "pln": 69,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "טרטר בקר נקצץ ליד השולחן",
+              "en": "Beef tartare chopped at the table",
+              "local": "Tatar a'la Wieniawa",
+              "pln": 79
+            },
+            {
+              "he": "פרוסות פילה בקר כבוש",
+              "en": "Marinated beef tenderloin slices",
+              "local": "Płatki marynowanej polędwicy wołowej",
+              "desc": "עם מוס כמהין, צלפים וגבינה מיושנת",
+              "pln": 89
+            }
+          ]
+        },
+        {
+          "he": "ראשונות חמות",
+          "en": "Hot starters",
+          "items": [
+            {
+              "he": "כליות עגל ברוטב שמנת",
+              "en": "Veal kidneys in cream sauce",
+              "local": "Cynaderki cielęce w sosie śmietanowym",
+              "desc": "עם שום צלוי",
+              "pln": 55
+            },
+            {
+              "he": "קשנקה מטוגנת עם נקניק חריף",
+              "en": "Fried kaszanka with spicy sausage",
+              "local": "Smażona kaszanka",
+              "desc": "נקניק דם ונקניק פודלאסי, עם לחם מחמצת",
+              "pln": 56,
+              "tags": [
+                "pork"
+              ]
+            },
+            {
+              "he": "כרוב ניצנים בחמאה",
+              "en": "Brussels sprouts in butter emulsion",
+              "local": "Brukselka w emulsji maślanej",
+              "desc": "עם נגיעת צ'ילי ודבש",
+              "pln": 59,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "כרוב של ערב חג המולד עם פטריות פורצ'יני",
+              "en": "Christmas Eve cabbage with porcini",
+              "local": "Kapusta wigilijna z borowikami",
+              "pln": 59,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "שרימפס מלכותי ברוטב ביסק",
+              "en": "King prawns in butter bisque sauce",
+              "local": "Krewetki królewskie w sosie maślanym bisque",
+              "desc": "עם שום, צ'ילי ובגט",
+              "pln": 85,
+              "tags": [
+                "seafood",
+                "spicy"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "מרקים",
+          "en": "Soups",
+          "items": [
+            {
+              "he": "מרק תרנגול עם אטריות ביתיות",
+              "en": "Capon broth with homemade noodles",
+              "local": "Rosół z kapłona",
+              "pln": 55
+            },
+            {
+              "he": "מרק פטריות פורצ'יני",
+              "en": "Porcini mushroom soup",
+              "local": "Zupa borowikowa",
+              "desc": "עם פסטה (לזאנקי) ושמנת",
+              "pln": 55,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "מרק קיבה ורשאי עם קציצות עגל",
+              "en": "Warsaw tripe soup with veal meatballs",
+              "local": "Flaki po warszawsku",
+              "desc": "עם גבינת בורשטין",
+              "pln": 55
+            },
+            {
+              "he": "בורשט אדום עם כיסונים",
+              "en": "Red borscht with mushroom dumplings",
+              "local": "Barszcz czerwony z uszkami",
+              "desc": "\"אושקי\" = כיסונים קטנים ממולאים פטריות",
+              "pln": 59,
+              "tags": [
+                "veg"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "עיקריות",
+          "en": "Main courses",
+          "items": [
+            {
+              "he": "פירוגי כרוב ופטריות",
+              "en": "Pierogi with sauerkraut & mushrooms",
+              "local": "Tradycyjne pierogi z kapustą i grzybami",
+              "pln": 69,
+              "tags": [
+                "veg"
+              ],
+              "note": "לוודא בלי פירורי בייקון מעל (bez skwarek)"
+            },
+            {
+              "he": "פירוגי בשר עם פירורי בייקון",
+              "en": "Meat pierogi with bacon crackling",
+              "local": "Pierogi z mięsem i okrasą z boczku",
+              "pln": 69,
+              "tags": [
+                "pork"
+              ]
+            },
+            {
+              "he": "קציצת בשר עם תפו\"א וסלק",
+              "en": "Minced meat cutlet with potatoes & beetroot",
+              "local": "Kotlet mielony",
+              "pln": 79,
+              "tags": [
+                "pork"
+              ],
+              "note": "קוטלט מיילוני עשוי בדרך כלל מחזיר"
+            },
+            {
+              "he": "דה-וולאי (שניצל עוף ממולא חמאה)",
+              "en": "Chicken de volaille",
+              "local": "De volaille",
+              "desc": "עם פירה וגזר עם אפונה",
+              "pln": 83
+            },
+            {
+              "he": "גולומבקי ביווגוראי (כרוב ממולא כוסמת)",
+              "en": "Biłgoraj-style cabbage rolls with buckwheat",
+              "local": "Gołąbki po biłgorajsku",
+              "desc": "עלי כרוב כבוש ממולאים כוסמת, ברוטב פטריות",
+              "pln": 85,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "סטייק כרובית על חומוס",
+              "en": "Cauliflower steak on hummus",
+              "local": "Stek z kalafiora",
+              "desc": "עם צ'ימיצ'ורי ורימון",
+              "pln": 85,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "סטייק בקר (רומשטיק) עם בצל",
+              "en": "Beef rump steak with onion",
+              "local": "Rumsztyk wołowy z cebulą",
+              "desc": "עם תפו\"א וסלט מלפפון חמוץ",
+              "pln": 89
+            },
+            {
+              "he": "ירך ברווז קונפי",
+              "en": "Duck leg confit",
+              "local": "Udo z kaczki confit",
+              "desc": "עם כופתאות קופיטקה, תפוחים מקורמלים ורוטב חמוציות",
+              "pln": 119
+            },
+            {
+              "he": "בקר מבושל עם רוטב חזרת",
+              "en": "Boiled beef with horseradish sauce",
+              "local": "Sztuka mięsa",
+              "desc": "עם ירקות מהציר, פירה וסלק עם חזרת",
+              "pln": 139
+            },
+            {
+              "he": "קרפיון אפוי עם גבינת כבשים",
+              "en": "Baked carp with bryndza cheese",
+              "local": "Karp zapiekany z bryndzą",
+              "desc": "עם כרוב ניצנים ופירה",
+              "pln": 159,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "מותן טלה",
+              "en": "Lamb loin",
+              "local": "Biodrówka jagnięca",
+              "desc": "גראטן ברוקולי, תרד ורוטב כמהין",
+              "pln": 199
+            },
+            {
+              "he": "צלע בקר סימנטל",
+              "en": "Simmental beef rib",
+              "local": "Żebro wołowe",
+              "desc": "ירקות בגריל, תפו\"א אפויים ורוטב שום צלוי",
+              "pln": 199
+            },
+            {
+              "he": "חדקן",
+              "en": "Sturgeon",
+              "local": "Jesiotr",
+              "desc": "עם ברוקוליני, עדשי בלוגה ורוטב פרוסקו",
+              "pln": 210,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "פילה בקר מפניב",
+              "en": "Beef tenderloin from Pniewy",
+              "local": "Polędwica z Pniew",
+              "desc": "גראטן כמהין, ירקות בגריל ורוטב פלפל",
+              "pln": 210
+            }
+          ]
+        },
+        {
+          "he": "קינוחים",
+          "en": "Desserts",
+          "items": [
+            {
+              "he": "קוטיה מסורתית",
+              "en": "Traditional kutia",
+              "local": "Tradycyjna kutia wigilijna",
+              "desc": "קינוח חג: חיטה, פרג, דבש ואגוזים",
+              "pln": 55,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "עוגת דבש עם ריבת שזיפים",
+              "en": "Gingerbread with plum jam & dark chocolate",
+              "local": "Piernik z konfiturą śliwkową",
+              "pln": 56,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "קרפ סוזט בלהבה ליד השולחן",
+              "en": "Crêpes Suzette flambéed at the table",
+              "local": "Crêpes Suzette",
+              "pln": 75,
+              "tags": [
+                "veg",
+                "alcohol"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "קפה ושתייה קלה",
+          "en": "Coffee & soft drinks",
+          "items": [
+            {
+              "he": "אספרסו",
+              "en": "Espresso",
+              "local": "Espresso",
+              "pln": 17,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "אמריקנו",
+              "en": "Americano",
+              "local": "Americano",
+              "pln": 19,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "קפוצ'ינו / לאטה",
+              "en": "Cappuccino / Caffè latte",
+              "local": "Cappuccino",
+              "pln": 22,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "קולה / ספרייט",
+              "en": "Coca-Cola / Sprite",
+              "local": "Coca-Cola",
+              "pln": 15,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "לימונדה ביתית",
+              "en": "Homemade lemonade",
+              "local": "Lemoniada domowa",
+              "pln": 25,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "בירה מהחבית",
+              "en": "Draught beer Książęce",
+              "local": "Książęce Premium Lager",
+              "pln": 29,
+              "tags": [
+                "alcohol"
+              ]
             }
           ]
         }

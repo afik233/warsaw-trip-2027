@@ -1,0 +1,72 @@
+{
+  "placeId": "wieniawy",
+  "source": "https://uwieniawy.pl/menu/",
+  "checked": "2026-12-15",
+  "notes": [
+    "תפריט חורף 2026 (מצילום התפריט ששלח אפיק). מטבח פולני קלאסי – יש חזיר, שימו לב לתגיות.",
+    "יש כאן \"קרפיון בסגנון יהודי\" בג'לי עם צימוקים – מנה מסורתית.",
+    "דמי שירות 12.5% רק משולחן של 5 ומעלה – אצלנו אין.",
+    "תפריט היין נפרד וארוך – לא תורגם."
+  ],
+  "sections": [
+    { "he": "המיוחדות של הגנרל ויניאבה", "en": "General Wieniawa's favourites", "items": [
+      { "he": "פילה בקר אמריקאי", "en": "American beef tenderloin 180 g", "local": "Polędwica Amerykańska", "desc": "עם תפו\"א אפויים, ירקות בגריל ורוטב שמנת חמוצה", "pln": 295 },
+      { "he": "פילה בקר וולינגטון", "en": "Beef Wellington 200 g", "local": "Polędwica Wellington", "desc": "פילה עם פטריות כמהין ונקניק מיושן בבצק עלים. להזמין יומיים מראש", "pln": 369, "tags": ["pork"] },
+      { "he": "קוויאר סיבירי 50 ג'", "en": "Siberian caviar Antonius 5*, 50 g", "local": "Caviar Antonius 5* Syberian", "desc": "עם בליני ותוספות", "pln": 550, "tags": ["fish"] },
+      { "he": "קוויאר אוסייטרה 50 ג'", "en": "Oscietra caviar Antonius 5*, 50 g", "local": "Caviar Antonius 5* Osciotra", "desc": "עם בליני ותוספות", "pln": 595, "tags": ["fish"] }
+    ]},
+    { "he": "ראשונות קרות", "en": "Cold starters", "items": [
+      { "he": "סלט ירקות פולני מסורתי", "en": "Traditional Polish vegetable salad", "local": "Tradycyjna sałatka jarzynowa", "pln": 39, "tags": ["veg"] },
+      { "he": "רגלי חזיר בג'לי", "en": "Pork trotters in aspic", "local": "Zimne nóżki w galarecie", "pln": 59, "tags": ["pork"] },
+      { "he": "סלט עולש עם אגס", "en": "Chicory salad with pear", "local": "Sałata z cykorii z gruszką", "desc": "אגוזי פקאן, גבינה כחולה ורוטב חבושים", "pln": 65, "tags": ["veg"] },
+      { "he": "הרינג בשלושה סגנונות", "en": "Herring three ways", "local": "Śledzie podane na trzy sposoby", "desc": "בשמן פשתן / עם תפוח בשמנת / עם בצל ועגבניות מיובשות", "pln": 65, "tags": ["fish"] },
+      { "he": "דגי מזוריה כבושים בחומץ", "en": "Masurian fish pickled in vinegar", "local": "Ryby mazurskie marynowane w occie", "pln": 65, "tags": ["fish"] },
+      { "he": "טרטר עגבניות", "en": "Tomato tartare", "local": "Tatar z pomidorów", "desc": "עם צלפים ושאלוט", "pln": 65, "tags": ["vegan"] },
+      { "he": "קרפיון בסגנון יהודי", "en": "Jewish-style carp in aspic with raisins", "local": "Karp po żydowsku w galarecie z rodzynkami", "pln": 69, "tags": ["fish"] },
+      { "he": "טרטר בקר נקצץ ליד השולחן", "en": "Beef tartare chopped at the table", "local": "Tatar a'la Wieniawa", "pln": 79 },
+      { "he": "פרוסות פילה בקר כבוש", "en": "Marinated beef tenderloin slices", "local": "Płatki marynowanej polędwicy wołowej", "desc": "עם מוס כמהין, צלפים וגבינה מיושנת", "pln": 89 }
+    ]},
+    { "he": "ראשונות חמות", "en": "Hot starters", "items": [
+      { "he": "כליות עגל ברוטב שמנת", "en": "Veal kidneys in cream sauce", "local": "Cynaderki cielęce w sosie śmietanowym", "desc": "עם שום צלוי", "pln": 55 },
+      { "he": "קשנקה מטוגנת עם נקניק חריף", "en": "Fried kaszanka with spicy sausage", "local": "Smażona kaszanka", "desc": "נקניק דם ונקניק פודלאסי, עם לחם מחמצת", "pln": 56, "tags": ["pork"] },
+      { "he": "כרוב ניצנים בחמאה", "en": "Brussels sprouts in butter emulsion", "local": "Brukselka w emulsji maślanej", "desc": "עם נגיעת צ'ילי ודבש", "pln": 59, "tags": ["veg"] },
+      { "he": "כרוב של ערב חג המולד עם פטריות פורצ'יני", "en": "Christmas Eve cabbage with porcini", "local": "Kapusta wigilijna z borowikami", "pln": 59, "tags": ["veg"] },
+      { "he": "שרימפס מלכותי ברוטב ביסק", "en": "King prawns in butter bisque sauce", "local": "Krewetki królewskie w sosie maślanym bisque", "desc": "עם שום, צ'ילי ובגט", "pln": 85, "tags": ["seafood", "spicy"] }
+    ]},
+    { "he": "מרקים", "en": "Soups", "items": [
+      { "he": "מרק תרנגול עם אטריות ביתיות", "en": "Capon broth with homemade noodles", "local": "Rosół z kapłona", "pln": 55 },
+      { "he": "מרק פטריות פורצ'יני", "en": "Porcini mushroom soup", "local": "Zupa borowikowa", "desc": "עם פסטה (לזאנקי) ושמנת", "pln": 55, "tags": ["veg"] },
+      { "he": "מרק קיבה ורשאי עם קציצות עגל", "en": "Warsaw tripe soup with veal meatballs", "local": "Flaki po warszawsku", "desc": "עם גבינת בורשטין", "pln": 55 },
+      { "he": "בורשט אדום עם כיסונים", "en": "Red borscht with mushroom dumplings", "local": "Barszcz czerwony z uszkami", "desc": "\"אושקי\" = כיסונים קטנים ממולאים פטריות", "pln": 59, "tags": ["veg"] }
+    ]},
+    { "he": "עיקריות", "en": "Main courses", "items": [
+      { "he": "פירוגי כרוב ופטריות", "en": "Pierogi with sauerkraut & mushrooms", "local": "Tradycyjne pierogi z kapustą i grzybami", "pln": 69, "tags": ["veg"], "note": "לוודא בלי פירורי בייקון מעל (bez skwarek)" },
+      { "he": "פירוגי בשר עם פירורי בייקון", "en": "Meat pierogi with bacon crackling", "local": "Pierogi z mięsem i okrasą z boczku", "pln": 69, "tags": ["pork"] },
+      { "he": "קציצת בשר עם תפו\"א וסלק", "en": "Minced meat cutlet with potatoes & beetroot", "local": "Kotlet mielony", "pln": 79, "tags": ["pork"], "note": "קוטלט מיילוני עשוי בדרך כלל מחזיר" },
+      { "he": "דה-וולאי (שניצל עוף ממולא חמאה)", "en": "Chicken de volaille", "local": "De volaille", "desc": "עם פירה וגזר עם אפונה", "pln": 83 },
+      { "he": "גולומבקי ביווגוראי (כרוב ממולא כוסמת)", "en": "Biłgoraj-style cabbage rolls with buckwheat", "local": "Gołąbki po biłgorajsku", "desc": "עלי כרוב כבוש ממולאים כוסמת, ברוטב פטריות", "pln": 85, "tags": ["veg"] },
+      { "he": "סטייק כרובית על חומוס", "en": "Cauliflower steak on hummus", "local": "Stek z kalafiora", "desc": "עם צ'ימיצ'ורי ורימון", "pln": 85, "tags": ["vegan"] },
+      { "he": "סטייק בקר (רומשטיק) עם בצל", "en": "Beef rump steak with onion", "local": "Rumsztyk wołowy z cebulą", "desc": "עם תפו\"א וסלט מלפפון חמוץ", "pln": 89 },
+      { "he": "ירך ברווז קונפי", "en": "Duck leg confit", "local": "Udo z kaczki confit", "desc": "עם כופתאות קופיטקה, תפוחים מקורמלים ורוטב חמוציות", "pln": 119 },
+      { "he": "בקר מבושל עם רוטב חזרת", "en": "Boiled beef with horseradish sauce", "local": "Sztuka mięsa", "desc": "עם ירקות מהציר, פירה וסלק עם חזרת", "pln": 139 },
+      { "he": "קרפיון אפוי עם גבינת כבשים", "en": "Baked carp with bryndza cheese", "local": "Karp zapiekany z bryndzą", "desc": "עם כרוב ניצנים ופירה", "pln": 159, "tags": ["fish"] },
+      { "he": "מותן טלה", "en": "Lamb loin", "local": "Biodrówka jagnięca", "desc": "גראטן ברוקולי, תרד ורוטב כמהין", "pln": 199 },
+      { "he": "צלע בקר סימנטל", "en": "Simmental beef rib", "local": "Żebro wołowe", "desc": "ירקות בגריל, תפו\"א אפויים ורוטב שום צלוי", "pln": 199 },
+      { "he": "חדקן", "en": "Sturgeon", "local": "Jesiotr", "desc": "עם ברוקוליני, עדשי בלוגה ורוטב פרוסקו", "pln": 210, "tags": ["fish"] },
+      { "he": "פילה בקר מפניב", "en": "Beef tenderloin from Pniewy", "local": "Polędwica z Pniew", "desc": "גראטן כמהין, ירקות בגריל ורוטב פלפל", "pln": 210 }
+    ]},
+    { "he": "קינוחים", "en": "Desserts", "items": [
+      { "he": "קוטיה מסורתית", "en": "Traditional kutia", "local": "Tradycyjna kutia wigilijna", "desc": "קינוח חג: חיטה, פרג, דבש ואגוזים", "pln": 55, "tags": ["veg"] },
+      { "he": "עוגת דבש עם ריבת שזיפים", "en": "Gingerbread with plum jam & dark chocolate", "local": "Piernik z konfiturą śliwkową", "pln": 56, "tags": ["veg"] },
+      { "he": "קרפ סוזט בלהבה ליד השולחן", "en": "Crêpes Suzette flambéed at the table", "local": "Crêpes Suzette", "pln": 75, "tags": ["veg", "alcohol"] }
+    ]},
+    { "he": "קפה ושתייה קלה", "en": "Coffee & soft drinks", "items": [
+      { "he": "אספרסו", "en": "Espresso", "local": "Espresso", "pln": 17, "tags": ["vegan"] },
+      { "he": "אמריקנו", "en": "Americano", "local": "Americano", "pln": 19, "tags": ["vegan"] },
+      { "he": "קפוצ'ינו / לאטה", "en": "Cappuccino / Caffè latte", "local": "Cappuccino", "pln": 22, "tags": ["veg"] },
+      { "he": "קולה / ספרייט", "en": "Coca-Cola / Sprite", "local": "Coca-Cola", "pln": 15, "tags": ["vegan"] },
+      { "he": "לימונדה ביתית", "en": "Homemade lemonade", "local": "Lemoniada domowa", "pln": 25, "tags": ["vegan"] },
+      { "he": "בירה מהחבית", "en": "Draught beer Książęce", "local": "Książęce Premium Lager", "pln": 29, "tags": ["alcohol"] }
+    ]}
+  ]
+}

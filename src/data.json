@@ -1226,11 +1226,42 @@
     "דים סאם",
     "גיבוי"
    ],
-   "summary": "גיבוי ל-8.1, קרוב לסטארי דום. השולחן נשמר 15 דק'. יש מנות חזיר ושרימפס – לאפיק בלבד. התפריט של הסניף הזה עוד לא תורגם.",
+   "summary": "גיבוי ל-8.1, קרוב לסטארי דום. השולחן נשמר 15 דק'. דים סאם, ווק וקארי; כיסוני חזיר ושרימפס – לאפיק בלבד.",
    "hours": {
     "all": "12:00-22:00"
    },
-   "bookingId": "r-pelnapara"
+   "bookingId": "r-pelnapara",
+   "order": {
+    "family": [
+     {
+      "local": "Kaczka hoisin & pomarańcza",
+      "he": "כיסוני ברווז ותפוז",
+      "pln": 45
+     },
+     {
+      "local": "Kurczak & kimchi",
+      "he": "כיסוני עוף וקימצ'י",
+      "pln": 42
+     },
+     {
+      "local": "Thai Green Curry",
+      "he": "קארי ירוק (עוף 48 zł)",
+      "pln": 46
+     },
+     {
+      "local": "Crispy Duck Wrap",
+      "he": "ברווז פריך בלפה – לחלוק",
+      "pln": 136
+     }
+    ],
+    "afikOnly": [
+     {
+      "local": "Szarpana wieprzowina & miso BBQ",
+      "he": "כיסוני חזיר",
+      "pln": 42
+     }
+    ]
+   }
   },
   {
    "id": "hood",
@@ -1378,7 +1409,7 @@
     "גיבוי",
     "ערב"
    ],
-   "summary": "גיבוי ל-9.1. הזנדר מגיע ברוטב סרטנים – לבקש בלי (bez sosu z raków). יש חזיר – לאפיק בלבד. התפריט העדכני עוד לא תורגם.",
+   "summary": "גיבוי ל-9.1. מטבח פולני קלאסי; יש חזיר (לאפיק בלבד) ושרימפס (לא לאמא ונועם). יש קרפיון בסגנון יהודי.",
    "hours": {
     "mon": "12:00-23:00",
     "tue": "12:00-23:00",
@@ -1388,7 +1419,48 @@
     "sat": "12:00-23:00",
     "sun": "12:00-21:00"
    },
-   "bookingId": "r-wieniawy"
+   "bookingId": "r-wieniawy",
+   "order": {
+    "family": [
+     {
+      "local": "Rosół z kapłona",
+      "he": "מרק תרנגול",
+      "pln": 55
+     },
+     {
+      "local": "Karp po żydowsku",
+      "he": "קרפיון בסגנון יהודי",
+      "pln": 69
+     },
+     {
+      "local": "De volaille",
+      "he": "דה-וולאי (עוף)",
+      "pln": 83
+     },
+     {
+      "local": "Udo z kaczki confit",
+      "he": "ירך ברווז קונפי",
+      "pln": 119
+     },
+     {
+      "local": "Barszcz czerwony z uszkami",
+      "he": "בורשט עם כיסוני פטריות",
+      "pln": 59
+     }
+    ],
+    "afikOnly": [
+     {
+      "local": "Pierogi z mięsem i okrasą z boczku",
+      "he": "פירוגי בשר עם בייקון",
+      "pln": 69
+     },
+     {
+      "local": "Zimne nóżki w galarecie",
+      "he": "רגלי חזיר בג'לי",
+      "pln": 59
+     }
+    ]
+   }
   },
   {
    "id": "starka",
