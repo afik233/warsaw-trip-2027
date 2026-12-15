@@ -225,28 +225,53 @@
     "placeId": "site-a",
     "spot": "דמה: ליד הכניסה הראשית, בצד הכיכר"
    },
-   "title": "נחיתה ועיר עתיקה",
+   "title": "נחיתה ושוק חג המולד",
    "items": [
     {
      "time": "09:30",
-     "end": "11:00",
-     "title": "נחיתה ונסיעה למלון",
-     "placeId": "hotel",
-     "type": "transport"
+     "end": "10:30",
+     "title": "נחיתה (LY5401) ומונית למלון",
+     "placeId": "airport-wwa",
+     "note": "~25 דק' במונית/Bolt. ביקורת הגבולות החדשה (EES) עלולה להאריך.",
+     "bookingId": "f-out"
     },
     {
-     "time": "13:00",
-     "end": "15:00",
-     "title": "סיור בעיר העתיקה",
-     "placeId": "site-a",
-     "type": "site"
+     "time": "11:00",
+     "title": "משאירים מזוודות בקבלה",
+     "placeId": "hotel",
+     "note": "צ'ק-אין רשמי מ-15:00 – לבקש מראש צ'ק-אין מוקדם."
+    },
+    {
+     "time": "11:45",
+     "end": "13:00",
+     "title": "אופציונלי: תהלוכת שלושת המלכים",
+     "placeId": "kings-parade",
+     "note": "חג צבעוני והמוני. אם עייפים – מוותרים על התהלוכה, לא על השוק."
+    },
+    {
+     "time": "13:30",
+     "end": "15:30",
+     "title": "צהריים ושוק חג המולד בעיר העתיקה",
+     "placeId": "oldtown-market",
+     "note": "היום האחרון של השוק. יין חם וגבינת אוסציפק צלויה."
     },
     {
      "time": "15:30",
-     "end": "16:15",
-     "title": "עצירה מתוקה",
-     "placeId": "sweet-a",
-     "type": "food"
+     "end": "16:30",
+     "title": "חזרה למלון, צ'ק-אין ומנוחה",
+     "placeId": "hotel",
+     "note": "קמתם ב-03:00 – זה לא מותרות."
+    },
+    {
+     "time": "16:30",
+     "end": "19:30",
+     "title": "המלצה: סיבוב אורות ושוק חג המולד ליד המלון",
+     "placeId": "jarmark",
+     "note": "הכול ברגל: גן האורות בפארק שבייטוקשיסקי, שדרת חג המולד ב-Al. Jerozolimskie, והשוק מתחת לארמון התרבות (פתוח עד 22:00).",
+     "altPlaceIds": [
+      "light-garden",
+      "xmas-alley"
+     ]
     },
     {
      "time": "20:00",
@@ -280,35 +305,54 @@
     "placeId": "museum-a",
     "spot": "דמה: מול דלתות הכניסה, בחוץ"
    },
-   "title": "מורשת יהודית",
+   "title": "ורשה היהודית",
    "items": [
     {
-     "time": "08:30",
-     "end": "09:00",
-     "title": "משהו לדרך",
-     "placeId": "bakery-a",
-     "type": "food"
+     "time": "10:00",
+     "end": "10:45",
+     "title": "בית הכנסת נוז'יק",
+     "placeId": "nozyk",
+     "note": "10 דק' הליכה מהמלון. 10–20 זל' במזומן. ⚠️ גוגל מסמן 'סגור זמנית' – להתקשר יום לפני."
     },
     {
-     "time": "10:00",
-     "end": "13:00",
-     "title": "מוזיאון",
-     "placeId": "museum-a",
-     "type": "site"
+     "time": "11:00",
+     "end": "13:30",
+     "title": "מוזיאון POLIN",
+     "placeId": "polin",
+     "note": "מונית ~10 דק'. בחמישי הכניסה חינם; מדריך קולי בעברית."
     },
     {
      "time": "13:30",
      "end": "14:30",
-     "title": "צהריים",
-     "placeId": "rest-b",
-     "type": "food"
+     "title": "אנדרטת גיבורי הגטו + צהריים",
+     "placeId": "ghetto-monument",
+     "note": "האנדרטה בכיכר מול המוזיאון. צהריים בקפה של POLIN או בסביבה."
+    },
+    {
+     "time": "14:45",
+     "end": "15:00",
+     "title": "אומשלגפלאץ",
+     "placeId": "umschlagplatz",
+     "note": "נקודת הגירוש לטרבלינקה. 10 דק' הליכה."
     },
     {
      "time": "15:00",
      "end": "17:00",
-     "title": "קניות",
-     "placeId": "mall-a",
-     "type": "shopping"
+     "title": "חלון פתוח – מחליטים במקום",
+     "note": "אפשרויות: בית הקברות היהודי (עד 16:00, מחשיך ~16:00) · מוזיאון המרד · קניות בזלוטה טרסי · קפה וקינוח · תצפית ארמון התרבות · מנוחה בבריכה במלון.",
+     "altPlaceIds": [
+      "jewish-cemetery",
+      "uprising-museum",
+      "zlote-tarasy",
+      "pkin-terrace"
+     ]
+    },
+    {
+     "time": "19:15",
+     "end": "19:45",
+     "title": "שריד חומת הגטו",
+     "placeId": "ghetto-wall",
+     "note": "בחצר ברחוב זלוטה 62, 5 דק' מהמלון. אפשר לחבר לשדרת חג המולד בדרך לארוחה."
     },
     {
      "time": "20:00",
@@ -342,14 +386,28 @@
     "placeId": "hotel",
     "spot": "דמה: בלובי, ליד הקבלה"
    },
-   "title": "יום ספא",
+   "title": "יום ספא ב-Suntago",
    "items": [
     {
+     "time": "09:00",
+     "end": "10:00",
+     "title": "מונית/Bolt ל-Suntago",
+     "placeId": "suntago",
+     "note": "~60 ק\"מ, כשעה לכל כיוון."
+    },
+    {
      "time": "10:00",
-     "end": "16:00",
-     "title": "ספא (דמה)",
-     "type": "rest",
-     "note": "פריט בלי מקום – לבדיקת תצוגה"
+     "end": "17:00",
+     "title": "ספא: Relax ו-Saunaria",
+     "placeId": "suntago",
+     "note": "⏳ הכרטיס עוד לא נקנה (ללא החזר). מגיל 16. שעות לאמת לפני הקנייה."
+    },
+    {
+     "time": "17:00",
+     "end": "18:00",
+     "title": "חזרה למלון",
+     "placeId": "hotel",
+     "note": "מנוחה לפני ארוחת הערב."
     },
     {
      "time": "20:00",
@@ -373,8 +431,26 @@
     "placeId": "mall-a",
     "spot": "דמה: ליד הכניסה הראשית, קומת הקרקע"
    },
-   "title": "שבת בעיר",
+   "title": "ארמון ושופינג",
    "items": [
+    {
+     "time": "10:00",
+     "end": "12:00",
+     "title": "הארמון המלכותי – חדר הכס וחדרי המלך",
+     "placeId": "royal-castle",
+     "note": "1.5–2 שעות. חלופות: מוזיאון ורשה או הארמון על המים.",
+     "altPlaceIds": [
+      "warsaw-museum",
+      "lazienki"
+     ]
+    },
+    {
+     "time": "12:00",
+     "end": "12:20",
+     "title": "העיר העתיקה באור יום",
+     "placeId": "old-town",
+     "note": "סיבוב קצר, ואז מונית ~10 דק' ל-HOOD."
+    },
     {
      "time": "12:30",
      "end": "14:00",
@@ -385,17 +461,20 @@
     },
     {
      "time": "14:30",
-     "end": "17:30",
-     "title": "קניות",
-     "placeId": "mall-a",
-     "type": "shopping"
+     "end": "16:15",
+     "title": "שופינג: זלוטה טרסי, מרשלקובסקה, חמיילנה",
+     "placeId": "zlote-tarasy",
+     "note": "MediaMarkt ל-IPL, Sephora לבשמים. Tax Free מעל 200 זל' – לבקש בקופה (דרכון). היום האחרון שהחנויות פתוחות."
     },
     {
-     "time": "18:00",
-     "end": "18:30",
-     "title": "עוגה בדרך",
-     "placeId": "sweet-b",
-     "type": "food"
+     "time": "16:30",
+     "end": "17:45",
+     "title": "המלצה: אורות בכיכר הטירה + מופע המזרקות ב-17:00",
+     "placeId": "castle-square",
+     "note": "מונית ~10 דק'. אופציה: קונצרט שופן ב-18:00 (כיכר הטירה, 95 זל') – אז חייבים את המופע של 17:00.",
+     "altPlaceIds": [
+      "fountains"
+     ]
     },
     {
      "time": "19:30",
@@ -430,21 +509,25 @@
     "spot": "דמה: מתחת ללוח היציאות הראשי",
     "note": "אם מישהו פספס את הרכבת חזרה – נפגשים כאן ועולים על הבאה"
    },
-   "title": "טיול יום לקרקוב",
+   "title": "יום בקרקוב",
    "items": [
     {
-     "time": "07:44",
-     "end": "10:15",
+     "time": "08:00",
+     "end": "10:20",
      "title": "רכבת לקרקוב",
      "placeId": "station-wwa",
-     "type": "transport"
+     "note": "⏳ הכרטיסים עוד לא נקנו (PKP Intercity, מחלקה 2). אפשרויות שנבדקו 10.12: 07:44 EIC (47 זל') · 08:44 פנדולינו (74 זל') לאדם."
     },
     {
-     "time": "10:30",
-     "end": "11:45",
-     "title": "סיור בעיר העתיקה של קרקוב",
-     "placeId": "site-krk",
-     "type": "site"
+     "time": "10:45",
+     "end": "11:50",
+     "title": "קז'ימייז': רחוב שירוקה, בית הכנסת הרמ\"א וטמפל",
+     "placeId": "szeroka",
+     "note": "פתוחים 10:00–16:00, תרומה 10–25 זל'.",
+     "altPlaceIds": [
+      "remuh",
+      "tempel"
+     ]
     },
     {
      "time": "12:00",
@@ -455,11 +538,32 @@
      "bookingId": "r-starka"
     },
     {
-     "time": "16:01",
-     "end": "18:30",
+     "time": "13:30",
+     "end": "15:15",
+     "title": "גבעת וואוול: הטירה והקתדרלה",
+     "placeId": "wawel",
+     "note": "⏳ כרטיסים עוד לא נקנו – כרטיס במועד קבוע. בראשון 09:30–16:00."
+    },
+    {
+     "time": "15:15",
+     "end": "15:30",
+     "title": "דרקון הוואוול",
+     "placeId": "wawel-dragon",
+     "note": "הפסל יורק אש, בדרך למטה מהגבעה."
+    },
+    {
+     "time": "15:30",
+     "end": "16:30",
+     "title": "כיכר השוק – קפה ועוגה",
+     "placeId": "krk-rynek",
+     "note": "אחר כך 15 דק' הליכה לתחנה."
+    },
+    {
+     "time": "17:03",
+     "end": "19:25",
      "title": "רכבת חזרה לוורשה",
      "placeId": "station-krk",
-     "type": "transport"
+     "note": "⏳ הכרטיסים עוד לא נקנו. אפשרויות (10.12): 16:01 EIC (128 זל') · 17:03 פנדולינו (134 זל') · 18:02 EIC (128 זל')."
     },
     {
      "time": "20:00",
@@ -496,17 +600,25 @@
    "title": "טיסה הביתה",
    "items": [
     {
+     "time": "06:15",
+     "end": "06:45",
+     "title": "ארוחת בוקר מהירה וצ'ק-אאוט",
+     "placeId": "hotel",
+     "note": "לסגור את החשבון כבר בערב 10.1 – הצ'ק-אאוט קצר."
+    },
+    {
      "time": "07:00",
      "end": "07:30",
-     "title": "צ'ק-אאוט ומונית לשדה",
-     "placeId": "hotel",
-     "type": "transport"
+     "title": "מונית לשדה התעופה",
+     "placeId": "airport-wwa",
+     "note": "~25 דק'. Tax Free במכס לפני הצ'ק-אין, עם המוצרים סגורים."
     },
     {
      "time": "10:10",
-     "title": "טיסה",
+     "title": "טיסה הביתה LY5402",
      "placeId": "airport-wwa",
-     "type": "transport"
+     "note": "נוחתת בנתב\"ג 14:55.",
+     "bookingId": "f-back"
     }
    ],
    "planB": {
@@ -2122,6 +2234,198 @@
    "summary": "הכיכר המרכזית של קרקוב – אולם הבדים, כנסיית מריה. קפה ועוגה לפני הרכבת חזרה. 10–15 דק' הליכה לתחנה.",
    "hours": {
     "all": "00:00-24:00"
+   }
+  },
+  {
+   "id": "old-town",
+   "name": "העיר העתיקה וכיכר השוק",
+   "nameEn": "Old Town Market Square",
+   "category": "site",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Rynek Starego Miasta, 00-272 Warszawa",
+   "lat": 52.2497,
+   "lon": 21.0122,
+   "indoor": false,
+   "tags": [
+    "היסטוריה",
+    "סיור",
+    "כיכר"
+   ],
+   "summary": "העיר העתיקה ששוחזרה אחרי המלחמה (אתר מורשת עולמית). כיכר השוק, בת הים, החומות והברביקן. 10 דק' במונית מהמלון.",
+   "hours": {
+    "all": "00:00-24:00"
+   }
+  },
+  {
+   "id": "oldtown-market",
+   "name": "שוק חג המולד – העיר העתיקה",
+   "nameEn": "Old Town Christmas Market",
+   "category": "event",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Rynek Starego Miasta, 00-272 Warszawa",
+   "lat": 52.2499,
+   "lon": 21.0127,
+   "indoor": false,
+   "tags": [
+    "שוק חג המולד",
+    "יין חם",
+    "אוסציפק"
+   ],
+   "summary": "שוק חג המולד בכיכר העיר העתיקה – 6.1 הוא היום האחרון שלו. יין חם, גבינת אוסציפק צלויה, מתוקים.",
+   "hoursExceptions": {
+    "2027-01-06": "11:00-21:00"
+   }
+  },
+  {
+   "id": "jarmark",
+   "name": "שוק חג המולד מתחת לארמון התרבות",
+   "nameEn": "Jarmark Warszawski (Plac Defilad)",
+   "category": "event",
+   "city": "warsaw",
+   "area": "מרכז (צמוד למלון)",
+   "address": "Plac Defilad 1, 00-901 Warszawa",
+   "lat": 52.231,
+   "lon": 21.009,
+   "indoor": false,
+   "tags": [
+    "שוק חג המולד",
+    "אורות"
+   ],
+   "summary": "השוק הגדול מתחת לארמון התרבות, 3 דק' מהמלון. פתוח עד 6.1 כולל, 11:00–22:00. כניסה ממרשלקובסקה, זלוטה ו-Emilii Plater.",
+   "hoursExceptions": {
+    "2027-01-06": "11:00-22:00"
+   }
+  },
+  {
+   "id": "kings-parade",
+   "name": "תהלוכת שלושת המלכים",
+   "nameEn": "Three Kings Parade (Kopernik statue)",
+   "category": "event",
+   "city": "warsaw",
+   "area": "קרקובסקיה פשדמיישצ'ה",
+   "address": "Krakowskie Przedmieście (pomnik Mikołaja Kopernika), Warszawa",
+   "lat": 52.241,
+   "lon": 21.0182,
+   "indoor": false,
+   "tags": [
+    "חג",
+    "תהלוכה",
+    "חינם"
+   ],
+   "summary": "אופציונלי, 6.1: תהלוכה צבעונית מפסל קופרניקוס לכיכר הטירה. ב-2026: יציאה 11:45, תהלוכה מ-12:05. מסלול 2027 – לבדוק ב-30.12. אם עייפים – מוותרים.",
+   "hoursExceptions": {
+    "2027-01-06": "11:45-13:00"
+   }
+  },
+  {
+   "id": "light-garden",
+   "name": "גן האורות – פארק שבייטוקשיסקי",
+   "nameEn": "Garden of Lights, Park Świętokrzyski",
+   "category": "event",
+   "city": "warsaw",
+   "area": "מרכז (ליד המלון)",
+   "address": "Park Świętokrzyski, Warszawa",
+   "lat": 52.2349,
+   "lon": 21.0063,
+   "indoor": false,
+   "tags": [
+    "אורות",
+    "חינם",
+    "ערב"
+   ],
+   "summary": "פרחים, עלים ופרפרים מוארים ושביל שמגיב לתנועה. חינם, פועל כל השנה. 5 דק' מהמלון – מתאים לסיבוב ערב ב-6.1."
+  },
+  {
+   "id": "xmas-alley",
+   "name": "שדרת חג המולד (Aleja Bożego Narodzenia)",
+   "nameEn": "Aleja Bożego Narodzenia",
+   "category": "event",
+   "city": "warsaw",
+   "area": "מרכז (ליד המלון)",
+   "address": "Aleje Jerozolimskie 65/79, Warszawa",
+   "lat": 52.228,
+   "lon": 21.004,
+   "indoor": false,
+   "tags": [
+    "אורות",
+    "חג המולד"
+   ],
+   "summary": "שדרת חג מולד מאחורי מלון Warsaw Presidential. פתוחה 4.12.2026–10.1.2027; שעות עוד לא פורסמו – לבדוק ב-30.12. מתאים ל-6.1 או לפני הארוחה ב-7.1."
+  },
+  {
+   "id": "fountains",
+   "name": "פארק המזרקות – מופע אור ומוזיקה",
+   "nameEn": "Multimedia Fountain Park",
+   "category": "event",
+   "city": "warsaw",
+   "area": "מתחת לעיר העתיקה, ליד הוויסלה",
+   "address": "Multimedialny Park Fontann, Bolesława Sanguszki, Warszawa",
+   "lat": 52.255,
+   "lon": 21.0115,
+   "indoor": false,
+   "tags": [
+    "אורות",
+    "מופע",
+    "חינם"
+   ],
+   "summary": "מופע אור ומוזיקה של ~15 דק', חינם. שישי–ראשון + 6.1, ב-16:00, 17:00, 18:00, 19:00, 20:00. המופע של 17:00 הכי נוח.",
+   "hours": {
+    "mon": "closed",
+    "tue": "closed",
+    "wed": "closed",
+    "thu": "closed",
+    "fri": "16:00-20:15",
+    "sat": "16:00-20:15",
+    "sun": "16:00-20:15"
+   },
+   "hoursExceptions": {
+    "2027-01-06": "16:00-20:15"
+   }
+  },
+  {
+   "id": "castle-square",
+   "name": "כיכר הטירה – עץ ותאורת חג",
+   "nameEn": "Castle Square Christmas lights",
+   "category": "event",
+   "city": "warsaw",
+   "area": "העיר העתיקה",
+   "address": "Plac Zamkowy, 00-277 Warszawa",
+   "lat": 52.2476,
+   "lon": 21.0137,
+   "indoor": false,
+   "tags": [
+    "אורות",
+    "עץ חג המולד",
+    "חינם"
+   ],
+   "summary": "עץ של 21 מטר ודמויות מאגדות ורשה, חינם, עד 14.2.2027. מחשיך ~16:00 – הכי יפה אחרי.",
+   "hours": {
+    "all": "00:00-24:00"
+   }
+  },
+  {
+   "id": "zlote-tarasy",
+   "name": "זלוטה טרסי",
+   "nameEn": "Złote Tarasy",
+   "category": "shopping",
+   "city": "warsaw",
+   "area": "מרכז (צמוד למלון)",
+   "address": "Złota 59, 00-120 Warszawa",
+   "lat": 52.2299,
+   "lon": 21.0025,
+   "indoor": true,
+   "tags": [
+    "קניון",
+    "MediaMarkt",
+    "Sephora",
+    "Tax Free"
+   ],
+   "summary": "הקניון הצמוד למלון ולתחנה. MediaMarkt (מכשיר IPL), Sephora (בשמים), מעילים. Tax Free מעל 200 זל' בקבלה אחת – לבקש בקופה עם דרכון. סגור ב-6.1 (חג) ובראשון.",
+   "hoursExceptions": {
+    "2027-01-06": "closed",
+    "2027-01-10": "closed"
    }
   }
  ],

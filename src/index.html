@@ -156,7 +156,7 @@ const CATS = {
   restaurant:{he:"מסעדה",ico:"🍽️"}, cafe:{he:"בית קפה",ico:"☕"}, bakery:{he:"מאפייה",ico:"🥐"},
   sweets:{he:"מתוקים",ico:"🍰"}, foodhall:{he:"מתחם אוכל",ico:"🍜"}, site:{he:"אתר",ico:"🏛️"},
   museum:{he:"מוזיאון",ico:"🖼️"}, shopping:{he:"קניות",ico:"🛍️"}, hotel:{he:"מלון",ico:"🏨"},
-  transport:{he:"תחבורה",ico:"🚆"}
+  transport:{he:"תחבורה",ico:"🚆"}, event:{he:"אורות ואירועים",ico:"🎄"}
 };
 const catOf = p => CATS[p.category] || {he:"מקום",ico:"📍"};
 
@@ -478,6 +478,7 @@ function findCurrentNext(w) {
   const next = all.find(x => x.start > w.abs) || null;
   return { current, next };
 }
+const altLinks = (ids, tag) => (ids || []).filter(id => PLACES[id]).length ? `<${tag} class="small">📍 גם: ${(ids || []).filter(id => PLACES[id]).map(id => `<a href="#/place/${encodeURIComponent(id)}" data-place-link="${esc(id)}">${esc(PLACES[id].name)}</a>`).join(" · ")}</${tag}>` : "";
 function eventBlock(x, w, kind) {
   const p = x.it.placeId ? PLACES[x.it.placeId] : null;
   const b = x.it.bookingId ? BOOKINGS[x.it.bookingId] : null;
@@ -496,6 +497,7 @@ function eventBlock(x, w, kind) {
       ${dist != null && kind === "next" ? (dist <= WALK_MAX ? `<p>⏱️ זמן הגעה ברגל ${o.label}: ~${walkMinutes(dist)} דק' (${fmtDist(dist)}, הערכה בקו אווירי)</p>` : (dist <= 30000 ? `<p>🚕 ${fmtDist(dist)} ${o.label} – רחוק להליכה, עדיף מונית או תחבורה ציבורית</p>` : "")) : ""}` : ""}
     ${x.it.note ? `<p class="small">${esc(x.it.note)}</p>` : ""}
     ${b ? `<p class="small">📋 ${b.ref ? `הזמנה: <b class="ltr">${esc(b.ref)}</b>` : "יש הזמנה"}${b.people ? ` · ${b.people} אנשים` : ""}</p>` : ""}
+    ${altLinks(x.it.altPlaceIds, "p")}
     ${x.it.backupPlaceId && PLACES[x.it.backupPlaceId] ? `<p class="small">🔁 חלופה: <a href="#/place/${encodeURIComponent(x.it.backupPlaceId)}" data-place-link="${esc(x.it.backupPlaceId)}">${esc(PLACES[x.it.backupPlaceId].name)}</a></p>` : ""}
     ${p && kind === "next" ? navButtons(p) : ""}
   </div>`;
@@ -558,6 +560,7 @@ function renderDays(date) {
       <div><b>${esc(it.title)}</b></div>
       ${p ? `<a href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}">${esc(p.name)}${localName(p) ? ` <span class="name-en">${esc(localName(p))}</span>` : ""}</a>` : ""}
       ${b ? `<div class="small">📋 ${b.ref ? `הזמנה <span class="ltr">${esc(b.ref)}</span>` : "יש הזמנה"}${b.people ? ` · ${b.people} אנשים` : ""}</div>` : ""}
+      ${altLinks(it.altPlaceIds, "div")}
       ${it.backupPlaceId && PLACES[it.backupPlaceId] ? `<div class="small">🔁 חלופה: <a href="#/place/${encodeURIComponent(it.backupPlaceId)}" data-place-link="${esc(it.backupPlaceId)}">${esc(PLACES[it.backupPlaceId].name)}</a></div>` : ""}
       ${it.note ? `<div class="small muted">${esc(it.note)}</div>` : ""}
     </div>`;
@@ -731,7 +734,7 @@ function renderPlace(id) {
     html += `<h2>שעות (שעון פולין)</h2><div class="card"><table>${rows.join("")}</table></div>`;
   } else html += `<h2>שעות</h2><p class="muted">שעות לא ידועות – לבדוק לפני שהולכים.</p>`;
   const usedIn = [];
-  DATA.days.forEach(d => { d.items.forEach(it => { if (it.placeId === p.id) usedIn.push(`<a href="#/days/${d.date}">${esc(fmtDateHe(d.date))} <span class="ltr">${esc(it.time)}</span> · ${esc(it.title)}</a>`); });
+  DATA.days.forEach(d => { d.items.forEach(it => { const rel = it.placeId === p.id ? "" : (it.backupPlaceId === p.id ? " (חלופה)" : ((it.altPlaceIds || []).includes(p.id) ? " (אפשרות)" : null)); if (rel !== null) usedIn.push(`<a href="#/days/${d.date}">${esc(fmtDateHe(d.date))} <span class="ltr">${esc(it.time)}</span> · ${esc(it.title)}${rel}</a>`); });
     ["rain","tired"].forEach(k => ((d.planB||{})[k]||[]).forEach(x => { if (x.placeId === p.id) usedIn.push(`<a href="#/days/${d.date}">${esc(fmtDateHe(d.date))} · תכנית ב' (${k === "rain" ? "גשם" : "עייפות"})</a>`); })); });
   if (usedIn.length) html += `<h2>בתוכנית</h2><div class="card">${usedIn.map(x => `<p>${x}</p>`).join("")}</div>`;
   return html;

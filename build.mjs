@@ -20,7 +20,7 @@ const errors = [], warnings = [];
 const ids = new Set(), bids = new Set(data.bookings.map(b => b.id));
 const timeRe = /^([01]\d|2[0-4]):[0-5]\d$/, dateRe = /^\d{4}-\d{2}-\d{2}$/;
 const rangeOk = s => s === "closed" || s.split(",").every(r => { const [a, b] = r.trim().split("-"); return timeRe.test(a || "") && timeRe.test(b || ""); });
-const CATS = ["restaurant","cafe","bakery","sweets","foodhall","site","museum","shopping","hotel","transport"];
+const CATS = ["restaurant","cafe","bakery","sweets","foodhall","site","museum","shopping","hotel","transport","event"];
 for (const p of data.places) {
   if (ids.has(p.id)) errors.push(`duplicate place id ${p.id}`); ids.add(p.id);
   if (!p.name) errors.push(`${p.id}: missing Hebrew name`);
@@ -46,6 +46,7 @@ for (const d of data.days) {
     if (it.time < prev) errors.push(`day ${d.date}: items not sorted at ${it.time}`); prev = it.time;
     if (it.placeId && !ids.has(it.placeId)) errors.push(`day ${d.date} "${it.title}": unknown place ${it.placeId}`);
     if (it.bookingId && !bids.has(it.bookingId)) errors.push(`day ${d.date} "${it.title}": unknown booking ${it.bookingId}`);
+    for (const a of it.altPlaceIds || []) if (!ids.has(a)) errors.push(`day ${d.date} "${it.title}": unknown alt place ${a}`);
     if (it.backupPlaceId && !ids.has(it.backupPlaceId)) errors.push(`day ${d.date} "${it.title}": unknown backup place ${it.backupPlaceId}`);
   }
   for (const k of ["rain","tired"]) for (const x of (d.planB?.[k] || [])) if (x.placeId && !ids.has(x.placeId)) errors.push(`day ${d.date} planB ${k}: unknown place ${x.placeId}`);
