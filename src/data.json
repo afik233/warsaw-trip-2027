@@ -8,8 +8,8 @@
     "tripEnd": "2027-01-11",
     "timeZone": "Europe/Warsaw",
     "rate": {
-      "ilsPerPln": 0.7943,
-      "date": "2026-12-03",
+      "ilsPerPln": 0.8081,
+      "date": "2026-12-15",
       "source": "Wise"
     },
     "cities": {

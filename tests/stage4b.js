@@ -25,7 +25,7 @@ const BASE = process.env.BASE || 'http://127.0.0.1:8090/';
   check('hint: personal expense says "הוצאה אישית"', (await page.locator('#exForHint').innerText()).includes('אישית'));
   await page.fill('#exWhat', 'בושם'); await page.locator('#exForm button[type=submit]').click(); await page.waitForTimeout(80);
   tx = await main();
-  // balances: Afik +200; Mom: paid 79.43, share 100+39.715 → -60.285; Noam: paid 39.72(personal), share 100+39.715+39.72 → -139.715
+  // balances: Afik +200; Mom: paid 80.81, share 100+40.405 → -59.595; Noam: share 100+40.405 (+personal 40.405) → -140.405
   check('after mixed expenses: אמא חייבת לאפיק ₪60, נועם חייבת לאפיק ₪140', tx.includes('אמא חייבת לאפיק ₪60') && tx.includes('נועם חייבת לאפיק ₪140'), tx.slice(0, 300).replace(/\n/g, ' '));
   check('personal expense labelled "על: אישי"', tx.includes('על: אישי'));
   check('partial expense labelled "על: אמא, נועם"', tx.includes('על: אמא, נועם'));

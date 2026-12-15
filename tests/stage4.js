@@ -13,14 +13,14 @@ const OFFLINE_FILE = 'file:///home/user/app/dist/warsaw-trip-offline.html';
   for (const t of tiles) { await go(t); const tx = await main(); check(`tool tile ${t} opens a tool (not "לא נמצא")`, !tx.includes('לא נמצא')); await page.locator('a.btn', { hasText: 'כלים' }).click(); await page.waitForTimeout(60); check(`"→ כלים" from ${t} returns to tools`, (await page.evaluate(() => location.hash)) === '#/tools'); }
   // converter
   await go('#/tools/convert');
-  await page.fill('#cvPln', '100'); check('converter: 100 zł → ₪79.43', (await page.inputValue('#cvIls')) === '79.43');
-  await page.fill('#cvIls', '100'); check('converter: ₪100 → 125.9 zł', (await page.inputValue('#cvPln')) === '125.9');
+  await page.fill('#cvPln', '100'); check('converter: 100 zł → ₪80.81', (await page.inputValue('#cvIls')) === '80.81');
+  await page.fill('#cvIls', '100'); check('converter: ₪100 → 123.75 zł', (await page.inputValue('#cvPln')) === '123.75');
   await page.fill('#cvIls', ''); check('converter: clearing one clears the other', (await page.inputValue('#cvPln')) === '');
   // split
   await go('#/tools/split');
   await page.fill('#spTotal', '300'); await page.locator('[data-tip="10"]').click(); await page.fill('#spPeople', '3'); await page.waitForTimeout(50);
   let out = await page.locator('#spOut').innerText();
-  check('split: 300 zł +10% → 330 total, 110 each (₪87)', /330\s*zł/.test(out) && /110\s*zł/.test(out) && out.includes('₪87'), out.replace(/\n/g, ' '));
+  check('split: 300 zł +10% → 330 total, 110 each (₪89)', /330\s*zł/.test(out) && /110\s*zł/.test(out) && out.includes('₪89'), out.replace(/\n/g, ' '));
   await page.locator('[data-tip="15"]').click(); out = await page.locator('#spOut').innerText();
   check('split: 15% → 345 total, 115 each', /345\s*zł/.test(out) && /115\s*zł/.test(out));
   await page.reload(); await page.waitForSelector('#spTotal');
@@ -30,12 +30,12 @@ const OFFLINE_FILE = 'file:///home/user/app/dist/warsaw-trip-offline.html';
   await page.fill('#exAmount', '100'); await page.fill('#exWhat', 'צהריים'); await page.selectOption('#exWho', 'אמא'); await page.locator('#exForm button[type=submit]').click(); await page.waitForTimeout(80);
   await page.fill('#exAmount', '50'); await page.selectOption('#exCur', 'ILS'); await page.fill('#exWhat', 'מונית'); await page.locator('#exForm button[type=submit]').click(); await page.waitForTimeout(80);
   let tx = await main();
-  check('expenses: total ₪129 (100 zł=₪79 + ₪50)', tx.includes('₪129'), tx.slice(0, 120).replace(/\n/g, ' '));
-  check('expenses: per-payer totals', /אמא\s+שילם\/ה ₪79/.test(tx) && /אפיק\s+שילם\/ה ₪50/.test(tx), tx.slice(0,400).replace(/\n/g,' '));
+  check('expenses: total ₪131 (100 zł=₪81 + ₪50)', tx.includes('₪131'), tx.slice(0, 120).replace(/\n/g, ' '));
+  check('expenses: per-payer totals', /אמא\s+שילם\/ה ₪81/.test(tx) && /אפיק\s+שילם\/ה ₪50/.test(tx), tx.slice(0,400).replace(/\n/g,' '));
   await page.fill('#exAmount', ''); await page.locator('#exForm button[type=submit]').click(); await page.waitForTimeout(50);
   check('expenses: empty amount is rejected', (await page.$$eval('[data-del-ex]', e => e.length)) === 2);
   await page.reload(); await page.waitForSelector('h1');
-  check('expenses: saved after reload', (await main()).includes('₪129'));
+  check('expenses: saved after reload', (await main()).includes('₪131'));
   await page.locator('[data-del-ex]').first().click();
   check('expenses: first tap on delete asks "בטוח?"', (await page.locator('[data-del-ex]').first().innerText()) === 'בטוח?' && (await page.$$eval('[data-del-ex]', e => e.length)) === 2);
   await page.locator('[data-del-ex]').first().click(); await page.waitForTimeout(60);

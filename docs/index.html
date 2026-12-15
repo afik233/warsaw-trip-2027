@@ -105,6 +105,9 @@ tr.today td{font-weight:800}
 .del{border:0;background:none;color:var(--bad);font-weight:700;min-height:2.6rem;padding:0 .5rem;cursor:pointer}
 details{margin:.5rem 0}
 summary{cursor:pointer;font-weight:700;min-height:2.6rem;display:flex;align-items:center}
+.clock-row{display:flex;gap:.6rem}
+.clock-box{flex:1;text-align:center;background:var(--chip);border-radius:12px;padding:.6rem .4rem}
+.clock-box .big-num{display:block;line-height:1.2}
 .weather-row{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.3rem}
 .weather-day{flex:none;text-align:center;background:var(--chip);border-radius:12px;padding:.5rem .7rem;min-width:4.6rem}
 .weather-day.trip{outline:2px solid var(--accent)}
@@ -332,6 +335,41 @@ async function refreshWeather(force) {
     store.set("weather", out); weatherFailed = false; return out;
   } catch (e) { weatherFailed = true; return cached; } finally { weatherLoading = false; }
 }
+/* ===== Clock card: Israel vs Poland ===== */
+const IL_TZ = "Asia/Jerusalem";
+function partsIn(tz, date) {
+  const f = new Intl.DateTimeFormat("en-CA", { timeZone: tz, year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit", hourCycle:"h23" });
+  const p = {}; f.formatToParts(date).forEach(x => p[x.type] = x.value);
+  return { date: `${p.year}-${p.month}-${p.day}`, min: (+p.hour % 24)*60 + (+p.minute) };
+}
+function instantFromWall(w) {
+  // Warsaw wall time -> real instant (handles simulated ?now=)
+  const guess = dayNum(w.date)*86400000 + w.min*60000;
+  const p = partsIn(TZ, new Date(guess));
+  const off = (dayNum(p.date)*1440 + p.min) - (dayNum(w.date)*1440 + w.min);
+  return new Date(guess - off*60000);
+}
+function clockData() {
+  const w = wall(), inst = instantFromWall(w), il = partsIn(IL_TZ, inst);
+  const diff = Math.round(((dayNum(il.date)*1440 + il.min) - w.abs) / 60);
+  return { pl: fmtMin(w.min), plDate: w.date, il: fmtMin(il.min), ilDate: il.date, diff };
+}
+function clockCard() {
+  const c = clockData();
+  const dateNote = (d, other) => d !== other ? `<span class="small muted">${esc(fmtDateHe(d))}</span>` : "";
+  const diffTxt = c.diff === 0 ? "אותה שעה" : (c.diff > 0 ? `בישראל ${c.diff === 1 ? "שעה אחת" : c.diff + " שעות"} קדימה` : `בישראל ${-c.diff === 1 ? "שעה אחת" : -c.diff + " שעות"} אחורה`);
+  return `<div class="card" id="clockCard"><h3>🕐 השעה עכשיו</h3>
+    <div class="clock-row">
+      <div class="clock-box"><div>🇵🇱 ורשה · קרקוב</div><span class="big-num" data-clock="pl">${c.pl}</span>${dateNote(c.plDate, c.ilDate)}</div>
+      <div class="clock-box"><div>🇮🇱 ישראל</div><span class="big-num" data-clock="il">${c.il}</span>${dateNote(c.ilDate, c.plDate)}</div>
+    </div>
+    <p class="small muted" data-clock="diff" style="margin:.4rem 0 0">${esc(diffTxt)}</p></div>`;
+}
+function tickClock() {
+  const el = $("#clockCard"); if (!el) return;
+  const fresh = document.createElement("div"); fresh.innerHTML = clockCard();
+  const n = fresh.firstElementChild; if (n.innerHTML !== el.innerHTML) el.innerHTML = n.innerHTML;
+}
 function weatherCard(cityKey, highlightDate) {
   const wx = store.get("weather", null);
   const city = DATA.meta.cities[cityKey];
@@ -440,18 +478,20 @@ function renderNow() {
     html += `<div class="card"><h3>יום ראשון: ${esc(d0.title)}</h3><p class="small muted">${esc(fmtDateHe(d0.date))}</p>
       ${d0.items.slice(0,4).map(it => `<p><span class="tl-time">${esc(it.time)}</span> · ${esc(it.title)}</p>`).join("")}
       <a class="btn block" href="#/days/${d0.date}">לכל התוכנית</a></div>`;
+    html += clockCard();
     html += weatherCard("warsaw");
   } else if (w.day > end) {
     html += `<h1>הטיול הסתיים 🏠</h1><p class="muted">אפשר עדיין לעיין בימים ובמקומות.</p>`;
+    html += clockCard();
   } else {
     const today = tripDay(w);
     html += `<h1>${esc(fmtDateHe(w.date))}${today ? ` · ${esc(today.title)}` : ""}</h1>`;
-    html += `<p class="muted small">השעה בפולין: <span class="ltr">${fmtMin(w.min)}</span></p>`;
     const { current, next } = findCurrentNext(w);
     if (current) html += eventBlock(current, w, "current");
     if (next && next.day.date === w.date) html += eventBlock(next, w, "next");
     else if (next) html += `<div class="card"><p>להיום זהו 🌙 מחר: <b>${esc(next.it.title)}</b> ב-<span class="ltr">${esc(next.it.time)}</span></p><a class="btn block" href="#/days/${next.day.date}">לתוכנית של מחר</a></div>`;
     else html += `<div class="card"><p>אין עוד אירועים בטיול.</p></div>`;
+    html += clockCard();
     html += weatherCard(today ? today.city : "warsaw", w.date);
   }
   const hotel = PLACES[DATA.hotel.placeId];
@@ -983,6 +1023,7 @@ window.addEventListener("offline", renderBanners);
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferredInstall = e; const b = $("#installBtn"); if (b) b.hidden = false; });
 document.addEventListener("visibilitychange", () => { if (!document.hidden && !$("#overlay-root").innerHTML && !isTyping()) render(); });
 const isTyping = () => document.activeElement && /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
+setInterval(() => { if (!document.hidden) tickClock(); }, 10000);
 setInterval(() => { if (!document.hidden && !$("#overlay-root").innerHTML && !isTyping()) { const r = route(); if (r.section === "now" || r.section === "days") render(); else applyTheme(); } }, 60000);
 
 async function refreshAll(force) {

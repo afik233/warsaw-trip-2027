@@ -21,7 +21,7 @@ const BASE = process.env.BASE || 'http://127.0.0.1:8090/';
   check('place page shows Hebrew + English name', body.includes('מסעדת דוגמה א') && body.includes('Demo Bistro A'));
   check('"מה להזמין" has family section and "לאפיק בלבד" section', body.includes('מתאים לאמא ונועם') && body.includes('לאפיק בלבד') && body.includes('שוק חזיר'));
   check('pork dish NOT listed under family section', await page.$$eval('.card', cs => { const fam = cs.find(c => c.innerText.includes('✅ מתאים לאמא ונועם')); return fam && !fam.innerText.includes('שוק חזיר'); }));
-  check('prices in ₪ with zł below (39 zł → ₪31)', body.includes('₪31') && /39\s*zł/.test(body), '');
+  check('prices in ₪ with zł below (39 zł → ₪32)', body.includes('₪32') && /39\s*zł/.test(body), '');
   check('booking card on place page (ref DEMO-1001)', body.includes('DEMO-1001') && body.includes('ההזמנה שלנו'));
   check('hours table: 7 rows, today highlighted', (await page.locator('table tr').count()) === 7 && (await page.locator('tr.today').innerText()).includes('(היום)'));
   // "בתוכנית" links → correct day
