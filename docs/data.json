@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "dataVersion": "2026-12-15-restaurants",
-    "demo": true,
+    "dataVersion": "2026-12-15-full",
+    "demo": false,
     "title": "ורשה 2027",
     "tripStart": "2027-01-06",
     "tripEnd": "2027-01-11",
@@ -43,8 +43,7 @@
         "local": "Poproszę rachunek.",
         "he": "אפשר חשבון, בבקשה."
       }
-    ],
-    "demoLabel": "המסעדות אמיתיות · שאר הנתונים עדיין לדוגמה"
+    ]
   },
   "travelers": [
     {
@@ -817,261 +816,6 @@
       "bookingId": "b-hotel"
     },
     {
-      "id": "rest-b",
-      "name": "מסעדת דוגמה ב",
-      "nameEn": "Demo Kitchen B",
-      "category": "restaurant",
-      "city": "warsaw",
-      "area": "מרכז העיר",
-      "address": "ul. Marszałkowska 100, 00-026 Warszawa",
-      "lat": 52.234,
-      "lon": 21.009,
-      "phone": "+48000000020",
-      "indoor": true,
-      "familyOk": true,
-      "hasPork": false,
-      "hasSeafood": false,
-      "priceLevel": 2,
-      "tags": [
-        "איטלקי",
-        "צהריים",
-        "פסטה",
-        "פיצה"
-      ],
-      "summary": "איטלקי לדוגמה, אין חזיר ואין פירות ים בתפריט.",
-      "hours": {
-        "mon": "11:00-22:00",
-        "tue": "11:00-22:00",
-        "wed": "11:00-22:00",
-        "thu": "11:00-22:00",
-        "fri": "11:00-23:00",
-        "sat": "11:00-23:00",
-        "sun": "closed"
-      },
-      "order": {
-        "family": [
-          {
-            "local": "Pizza Margherita",
-            "he": "פיצה מרגריטה",
-            "pln": 42
-          },
-          {
-            "local": "Tagliatelle al tartufo",
-            "he": "טליאטלה כמהין",
-            "pln": 58
-          }
-        ],
-        "afikOnly": []
-      }
-    },
-    {
-      "id": "bakery-a",
-      "name": "מאפיית דוגמה",
-      "nameEn": "Demo Bakery",
-      "category": "bakery",
-      "city": "warsaw",
-      "area": "מרכז העיר",
-      "address": "ul. Chmielna 30, 00-020 Warszawa",
-      "lat": 52.2325,
-      "lon": 21.0105,
-      "indoor": true,
-      "familyOk": true,
-      "sweet": true,
-      "priceLevel": 1,
-      "tags": [
-        "מאפה",
-        "קרואסון",
-        "לדרך"
-      ],
-      "summary": "מאפייה לדוגמה – לוקחים משהו לדרך.",
-      "hours": {
-        "mon": "07:00-19:00",
-        "tue": "07:00-19:00",
-        "wed": "07:00-19:00",
-        "thu": "07:00-19:00",
-        "fri": "07:00-19:00",
-        "sat": "08:00-15:00",
-        "sun": "closed"
-      },
-      "order": {
-        "family": [
-          {
-            "local": "Drożdżówka z serem",
-            "he": "מאפה שמרים עם גבינה",
-            "pln": 9
-          }
-        ],
-        "afikOnly": []
-      }
-    },
-    {
-      "id": "sweet-a",
-      "name": "קונדיטוריית דוגמה",
-      "nameEn": "Demo Pastry",
-      "category": "sweets",
-      "city": "warsaw",
-      "area": "עיר עתיקה",
-      "address": "ul. Piwna 5, 00-265 Warszawa",
-      "lat": 52.2485,
-      "lon": 21.013,
-      "indoor": true,
-      "familyOk": true,
-      "sweet": true,
-      "priceLevel": 1,
-      "tags": [
-        "פונצ'קי",
-        "סופגניה",
-        "עוגה"
-      ],
-      "summary": "פונצ'קי לדוגמה.",
-      "hours": {
-        "all": "09:00-20:00"
-      },
-      "order": {
-        "family": [
-          {
-            "local": "Pączek z różą",
-            "he": "סופגניה במילוי ורדים",
-            "pln": 7
-          }
-        ],
-        "afikOnly": []
-      }
-    },
-    {
-      "id": "sweet-b",
-      "name": "גלידה ועוגות דוגמה",
-      "nameLocal": "Lodziarnia Przykładowa",
-      "category": "sweets",
-      "city": "warsaw",
-      "area": "נובי שביאט",
-      "address": "Nowy Świat 50, 00-363 Warszawa",
-      "lat": 52.2335,
-      "lon": 21.0185,
-      "indoor": true,
-      "familyOk": true,
-      "sweet": true,
-      "priceLevel": 1,
-      "tags": [
-        "עוגה",
-        "גלידה",
-        "שוקולד"
-      ],
-      "summary": "מקום לדוגמה בלי שם באנגלית – מוצג השם הפולני.",
-      "order": {
-        "family": [
-          {
-            "local": "Sernik",
-            "he": "עוגת גבינה",
-            "pln": 18
-          }
-        ],
-        "afikOnly": []
-      }
-    },
-    {
-      "id": "museum-a",
-      "name": "מוזיאון לדוגמה",
-      "nameEn": "Demo Museum",
-      "category": "museum",
-      "city": "warsaw",
-      "area": "מורנוב",
-      "address": "ul. Anielewicza 6, 00-157 Warszawa",
-      "lat": 52.2495,
-      "lon": 20.993,
-      "website": "https://example.com/museum",
-      "indoor": true,
-      "tags": [
-        "מורשת יהודית",
-        "היסטוריה"
-      ],
-      "summary": "מוזיאון לדוגמה. סגור בימי שלישי.",
-      "hours": {
-        "mon": "10:00-18:00",
-        "tue": "closed",
-        "wed": "10:00-18:00",
-        "thu": "10:00-18:00",
-        "fri": "10:00-18:00",
-        "sat": "10:00-20:00",
-        "sun": "10:00-18:00"
-      }
-    },
-    {
-      "id": "site-a",
-      "name": "כיכר העיר העתיקה",
-      "nameEn": "Old Town Market Square",
-      "category": "site",
-      "city": "warsaw",
-      "area": "עיר עתיקה",
-      "address": "Rynek Starego Miasta, 00-272 Warszawa",
-      "lat": 52.2498,
-      "lon": 21.0121,
-      "indoor": false,
-      "tags": [
-        "היסטוריה",
-        "סיור"
-      ],
-      "summary": "אתר פתוח לדוגמה.",
-      "hours": {
-        "all": "00:00-24:00"
-      }
-    },
-    {
-      "id": "mall-a",
-      "name": "קניון לדוגמה",
-      "nameEn": "Demo Mall",
-      "category": "shopping",
-      "city": "warsaw",
-      "area": "מרכז העיר",
-      "address": "ul. Złota 59, 00-120 Warszawa",
-      "lat": 52.23,
-      "lon": 21.003,
-      "indoor": true,
-      "tags": [
-        "קניות",
-        "מעיל",
-        "בשמים"
-      ],
-      "summary": "קניון לדוגמה. סגור בראשון (חוק המסחר בפולין) – נתון דמה.",
-      "hours": {
-        "mon": "09:00-22:00",
-        "tue": "09:00-22:00",
-        "wed": "09:00-22:00",
-        "thu": "09:00-22:00",
-        "fri": "09:00-22:00",
-        "sat": "09:00-22:00",
-        "sun": "closed"
-      },
-      "hoursExceptions": {
-        "2027-01-06": "closed"
-      }
-    },
-    {
-      "id": "foodhall-a",
-      "name": "מתחם אוכל לדוגמה",
-      "nameEn": "Demo Food Hall",
-      "category": "foodhall",
-      "city": "warsaw",
-      "area": "וולה",
-      "address": "ul. Żelazna 51, 00-841 Warszawa",
-      "lat": 52.232,
-      "lon": 20.989,
-      "indoor": true,
-      "familyOk": true,
-      "hasPork": true,
-      "hasSeafood": true,
-      "priceLevel": 2,
-      "tags": [
-        "דוכנים",
-        "מגוון",
-        "בורגר"
-      ],
-      "summary": "מתחם אוכל לדוגמה – כל אחד בוחר דוכן.",
-      "hours": {
-        "all": "08:00-23:00"
-      }
-    },
-    {
       "id": "station-wwa",
       "name": "תחנת ורשה המרכזית",
       "nameEn": "Warszawa Centralna",
@@ -1135,26 +879,6 @@
         "all": "00:00-24:00"
       },
       "website": "https://www.intercity.pl/en/"
-    },
-    {
-      "id": "site-krk",
-      "name": "הכיכר המרכזית בקרקוב",
-      "nameEn": "Main Market Square",
-      "category": "site",
-      "city": "krakow",
-      "area": "קרקוב",
-      "address": "Rynek Główny, 31-042 Kraków",
-      "lat": 50.0617,
-      "lon": 19.9373,
-      "indoor": false,
-      "tags": [
-        "היסטוריה",
-        "סיור"
-      ],
-      "summary": "אתר לדוגמה בקרקוב.",
-      "hours": {
-        "all": "00:00-24:00"
-      }
     },
     {
       "id": "lupo",

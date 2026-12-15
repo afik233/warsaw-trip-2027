@@ -89,6 +89,13 @@ const BASE = 'http://127.0.0.1:8092/';
   const pbBad = pbAll.filter(x => !x.title || /דמה|לדוגמה/.test(x.title) || (x.placeId && (!P[x.placeId] || DEMO.has(x.placeId) || P[x.placeId].city !== x.city))).map(x => x.date + ' ' + x.k + ' ' + x.placeId);
   check('S7 plan B entries real, valid placeIds, in the day\'s city', pbAll.length >= 15 && !pbBad.length, pbBad.join(' | '));
   check('S7 Kraków day (10.1) meets at Kraków station, plan B in Kraków', D.days.find(d => d.date === '2027-01-10').meetingPoint.placeId === 'station-krk');
+  // ---- stage 8: demo removed
+  check('S8 meta.demo off, no demo label', D.meta.demo === false && !D.meta.demoLabel);
+  check('S8 no demo places left in data', !D.places.some(p => DEMO.has(p.id) || /(^|[^א])דמה|לדוגמה|placeholder/i.test(p.name + ' ' + (p.summary || ''))), D.places.filter(p => DEMO.has(p.id)).map(p => p.id).join(','));
+  const allIds = new Set(D.places.map(p => p.id));
+  const refs = [...D.days.flatMap(d => [d.meetingPoint && d.meetingPoint.placeId, ...d.items.flatMap(it => [it.placeId, it.backupPlaceId, ...(it.altPlaceIds || [])]), ...['rain','tired'].flatMap(k => ((d.planB || {})[k] || []).map(x => x.placeId))]), ...D.shopping.map(s => s.placeId), ...D.bookings.map(b => b.placeId), D.hotel.placeId].filter(Boolean);
+  const dangling = refs.filter(r => !allIds.has(r));
+  check('S8 every placeId referenced anywhere exists', !dangling.length, [...new Set(dangling)].join(','));
   // 3. every booking sits on its day: main = item with bookingId at same time; backup = backupPlaceId on that day
   const items = D.days.flatMap(d => d.items.map(it => ({ ...it, date: d.date })));
   const bad = [];
@@ -116,7 +123,7 @@ const BASE = 'http://127.0.0.1:8092/';
   await page.goto(BASE + '#/days/2027-01-06'); await page.waitForSelector('.timeline');
   let t = await page.locator('main').innerText();
   check('day 6.1: Lupo dinner 20:00 with booking + backup Paros', t.includes('ארוחת ערב – לופו') && t.includes('יש הזמנה · 3 אנשים') && t.includes('חלופה: פארוס'));
-  check('banner: real restaurants, rest still demo', (await page.locator('#banners').innerText()).includes('המסעדות אמיתיות'));
+  check('S8 banner: no demo label anymore', !/לדוגמה|נתוני דמה|המסעדות אמיתיות/.test(await page.locator('#banners').innerText()));
   await page.locator('.timeline a[data-place-link="paros"]').click(); await page.waitForSelector('h1');
   t = await page.locator('main').innerText();
   check('backup link opens Paros with its booking card + note', page.url().endsWith('#/place/paros') && t.includes('ההזמנה שלנו') && t.includes('לבטל אחת מהשתיים'));
