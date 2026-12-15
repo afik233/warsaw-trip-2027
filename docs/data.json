@@ -134,6 +134,10 @@
     {
       "date": "2027-01-06",
       "city": "warsaw",
+      "meetingPoint": {
+        "placeId": "site-a",
+        "spot": "דמה: ליד הכניסה הראשית, בצד הכיכר"
+      },
       "title": "נחיתה ועיר עתיקה",
       "items": [
         {
@@ -184,6 +188,10 @@
     {
       "date": "2027-01-07",
       "city": "warsaw",
+      "meetingPoint": {
+        "placeId": "museum-a",
+        "spot": "דמה: מול דלתות הכניסה, בחוץ"
+      },
       "title": "מורשת יהודית",
       "items": [
         {
@@ -240,6 +248,10 @@
     {
       "date": "2027-01-08",
       "city": "warsaw",
+      "meetingPoint": {
+        "placeId": "hotel-demo",
+        "spot": "דמה: בלובי, ליד הקבלה"
+      },
       "title": "יום ספא",
       "items": [
         {
@@ -265,6 +277,10 @@
     {
       "date": "2027-01-09",
       "city": "warsaw",
+      "meetingPoint": {
+        "placeId": "mall-a",
+        "spot": "דמה: ליד הכניסה הראשית, קומת הקרקע"
+      },
       "title": "שבת בעיר",
       "items": [
         {
@@ -315,6 +331,11 @@
     {
       "date": "2027-01-10",
       "city": "krakow",
+      "meetingPoint": {
+        "placeId": "station-krk",
+        "spot": "דמה: מתחת ללוח היציאות הראשי",
+        "note": "אם מישהו פספס את הרכבת חזרה – נפגשים כאן ועולים על הבאה"
+      },
       "title": "טיול יום לקרקוב",
       "items": [
         {
@@ -373,6 +394,10 @@
     {
       "date": "2027-01-11",
       "city": "warsaw",
+      "meetingPoint": {
+        "placeId": "hotel-demo",
+        "spot": "דמה: בלובי, ליד הקבלה"
+      },
       "title": "טיסה הביתה",
       "items": [
         {

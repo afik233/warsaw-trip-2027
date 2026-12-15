@@ -5,7 +5,7 @@ const src = path.join(root, "src"), out = path.join(root, "dist"), site = path.j
 const data = JSON.parse(fs.readFileSync(path.join(src, "data.json"), "utf8"));
 
 // ---- validation ----
-const errors = [];
+const errors = [], warnings = [];
 const ids = new Set(), bids = new Set(data.bookings.map(b => b.id));
 const timeRe = /^([01]\d|2[0-4]):[0-5]\d$/, dateRe = /^\d{4}-\d{2}-\d{2}$/;
 const rangeOk = s => s === "closed" || s.split(",").every(r => { const [a, b] = r.trim().split("-"); return timeRe.test(a || "") && timeRe.test(b || ""); });
@@ -37,7 +37,19 @@ for (const d of data.days) {
     if (it.bookingId && !bids.has(it.bookingId)) errors.push(`day ${d.date} "${it.title}": unknown booking ${it.bookingId}`);
   }
   for (const k of ["rain","tired"]) for (const x of (d.planB?.[k] || [])) if (x.placeId && !ids.has(x.placeId)) errors.push(`day ${d.date} planB ${k}: unknown place ${x.placeId}`);
+  const mp = d.meetingPoint;
+  if (!mp) warnings.push(`day ${d.date}: no meeting point`);
+  else {
+    const mpl = data.places.find(p => p.id === mp.placeId);
+    if (!mpl) errors.push(`day ${d.date} meetingPoint: unknown place ${mp.placeId}`);
+    else {
+      if (mpl.lat == null || mpl.lon == null || !mpl.address) errors.push(`day ${d.date} meetingPoint ${mp.placeId}: needs lat/lon + address (navigation & driver card)`);
+      if (mpl.city !== d.city) warnings.push(`day ${d.date} meetingPoint ${mp.placeId} is in ${mpl.city}, day city is ${d.city}`);
+    }
+    if (!mp.spot || !String(mp.spot).trim()) errors.push(`day ${d.date} meetingPoint: "spot" (exact spot, e.g. by the main entrance) is required`);
+  }
 }
+if (warnings.length) console.warn("DATA WARNINGS:\n" + warnings.join("\n"));
 if (errors.length) { console.error("DATA ERRORS:\n" + errors.join("\n")); process.exit(1); }
 
 // ---- build ----

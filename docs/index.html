@@ -106,6 +106,8 @@ tr.today td{font-weight:800}
 details{margin:.5rem 0}
 summary{cursor:pointer;font-weight:700;min-height:2.6rem;display:flex;align-items:center}
 .clock-row{display:flex;gap:.6rem}
+.meet{border-inline-start:5px solid var(--accent)}
+.meet-spot{font-weight:700;font-size:1.1rem;margin:.4rem 0 .2rem}
 .clock-box{flex:1;text-align:center;background:var(--chip);border-radius:12px;padding:.6rem .4rem}
 .clock-box .big-num{display:block;line-height:1.2}
 .weather-row{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.3rem}
@@ -435,6 +437,21 @@ function toast(msg) {
   document.body.appendChild(t); setTimeout(() => t.remove(), 2600);
 }
 
+/* ===== Meeting point (fixed per day, set in data.json; no sync between phones) ===== */
+function meetCard(day, opts = {}) {
+  const mp = day && day.meetingPoint; const p = mp && PLACES[mp.placeId];
+  if (!p) return "";
+  const title = opts.title || "📍 נקודת מפגש";
+  return `<div class="card meet" data-meet="${esc(day.date)}">
+    <h3>${esc(title)}</h3>
+    <a href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}"><b>${esc(p.name)}</b>${localName(p) ? ` <span class="name-en">${esc(localName(p))}</span>` : ""}</a>
+    <p class="meet-spot">📌 ${esc(mp.spot)}</p>
+    <p class="small muted">${esc(p.address || "")}</p>
+    <p class="small">${esc(mp.note || "אם מתפזרים או שאין קליטה – הולכים לכאן ומחכים.")}</p>
+    ${opts.compact ? `<div class="btns"><button class="btn primary" type="button" data-driver="${esc(p.id)}">הצג לנהג</button><a class="btn" href="${esc(navLinks(p).google)}" target="_blank" rel="noopener" data-link="google">ניווט</a></div>` : navButtons(p)}
+  </div>`;
+}
+
 /* ===== Screen: Now ===== */
 function tripDay(w) { return DATA.days.find(d => d.date === w.date); }
 function itemAbs(day, t) { return dayNum(day.date)*1440 + toMin(t); }
@@ -491,6 +508,7 @@ function renderNow() {
     if (next && next.day.date === w.date) html += eventBlock(next, w, "next");
     else if (next) html += `<div class="card"><p>להיום זהו 🌙 מחר: <b>${esc(next.it.title)}</b> ב-<span class="ltr">${esc(next.it.time)}</span></p><a class="btn block" href="#/days/${next.day.date}">לתוכנית של מחר</a></div>`;
     else html += `<div class="card"><p>אין עוד אירועים בטיול.</p></div>`;
+    html += meetCard(today, { title: "📍 נקודת מפגש היום", compact: true });
     html += clockCard();
     html += weatherCard(today ? today.city : "warsaw", w.date);
   }
@@ -512,6 +530,7 @@ function renderDays(date) {
   let html = `<h1>ימים</h1><div class="chips" role="tablist">` + DATA.days.map(x =>
     `<a class="chip" role="tab" href="#/days/${x.date}" aria-pressed="${x.date === d.date}" style="text-decoration:none">${esc(fmtDateHe(x.date))}</a>`).join("") + `</div>`;
   html += `<h2 style="margin-top:.6rem">${esc(d.title)}</h2><p class="small muted">${esc(DATA.meta.cities[d.city] ? DATA.meta.cities[d.city].name : "")}</p>`;
+  html += meetCard(d, { compact: true });
   const { current } = findCurrentNext(w);
   html += `<div class="timeline">` + d.items.map(it => {
     const p = it.placeId ? PLACES[it.placeId] : null;
@@ -753,7 +772,8 @@ function renderTools(sub) {
   </div>`;
   if (sub === "emergency") {
     const hotel = PLACES[DATA.hotel.placeId];
-    return `${back}<h1>חירום</h1>` + DATA.emergency.map(e => `<div class="card"><h3>${esc(e.label)}</h3>
+    const mToday = DATA.days.find(x => x.date === wall().date);
+    return `${back}<h1>חירום</h1>` + (mToday ? meetCard(mToday, { title: "📍 נקודת מפגש היום", compact: true }) : "") + DATA.emergency.map(e => `<div class="card"><h3>${esc(e.label)}</h3>
       <a class="btn primary block" href="${esc(telHref(e.phone))}" data-link="tel">📞 <span class="ltr">${esc(e.phone)}</span></a>
       ${e.note ? `<p class="small muted">${esc(e.note)}</p>` : ""}</div>`).join("") +
       (hotel ? `<div class="card"><h3>🏨 כתובת המלון</h3><p class="ltr" style="text-align:right">${esc(hotel.address)}</p>

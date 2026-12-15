@@ -113,7 +113,7 @@ const BASE = process.env.BASE || 'http://127.0.0.1:8090/';
   }
   await page.goto(BASE + '?now=2027-01-07T12:10#/now'); await page.waitForSelector('h1');
   const nowTx = await page.locator('main').innerText();
-  check('Now: current = museum, next = lunch with nav buttons + arrival estimate', nowTx.includes('מוזיאון') && nowTx.includes('צהריים') && nowTx.includes('זמן הגעה ברגל') && (await page.locator('main [data-link="google"]').count()) === 1);
+  check('Now: current = museum, next = lunch with nav buttons + arrival estimate', nowTx.includes('מוזיאון') && nowTx.includes('צהריים') && nowTx.includes('זמן הגעה ברגל') && (await page.locator('main .card.hl [data-link="google"]').count()) === 1);
   check('Now: weather card from saved forecast', nowTx.includes('מזג אוויר') && nowTx.includes('-3°'));
   await page.screenshot({ path: '/tmp/shots/s3-now.png', fullPage: true });
   await page.goto(BASE + '?now=2027-01-10T09:00#/now'); await page.waitForSelector('h1');
