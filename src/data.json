@@ -583,7 +583,7 @@
           "end": "17:45",
           "title": "המלצה: אורות בכיכר הטירה + מופע המזרקות ב-17:00",
           "placeId": "castle-square",
-          "note": "מונית ~10 דק'. אופציה: קונצרט שופן ב-18:00 (כיכר הטירה, 95 זל') – אז חייבים את המופע של 17:00.",
+          "note": "מונית ~10 דק'. מופע המזרקות ב-17:00.",
           "altPlaceIds": [
             "fountains"
           ]
@@ -4414,42 +4414,6 @@
         "טיול רגלי"
       ],
       "summary": "רחוב תיירותי מרכזי שממשיך לקרקובסקיה פשדמיישצ'ה ולעיר העתיקה. מסלול הליכה יפה לכיכר הטירה."
-    },
-    {
-      "id": "teatr-wielki",
-      "name": "האופרה הלאומית (טאטר ויילקי)",
-      "nameEn": "Teatr Wielki – Polish National Opera",
-      "category": "event",
-      "city": "warsaw",
-      "area": "פלאץ טאטרלני",
-      "address": "Plac Teatralny 1, 00-950 Warszawa",
-      "lat": 52.2437,
-      "lon": 21.0105,
-      "website": "https://teatrwielki.pl/en/",
-      "indoor": true,
-      "tags": [
-        "אופרה",
-        "הופעה"
-      ],
-      "summary": "⏳ לא הוחלט: \"טוסקה\" 8.1 ב-19:00 (מתנגש עם Stary Dom ב-20:00). כרטיסים באתר."
-    },
-    {
-      "id": "filharmonia",
-      "name": "הפילהרמוניה הלאומית",
-      "nameEn": "Filharmonia Narodowa",
-      "category": "event",
-      "city": "warsaw",
-      "area": "מרכז",
-      "address": "Jasna 5, 00-950 Warszawa",
-      "lat": 52.235,
-      "lon": 21.0117,
-      "website": "https://filharmonia.pl/en",
-      "indoor": true,
-      "tags": [
-        "קונצרט",
-        "הופעה"
-      ],
-      "summary": "⏳ לא הוחלט: קונצרט סימפוני 8.1 או 9.1. 10 דק' הליכה מהמלון. תוכנית וכרטיסים באתר."
     }
   ],
   "shopping": [

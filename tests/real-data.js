@@ -74,12 +74,12 @@ const BASE = 'http://127.0.0.1:8092/';
   check('S5 HOOD has Koszyki nearby as an option; Starka has Pod Wawelem', dayItems.some(it => it.placeId === 'hood' && (it.altPlaceIds || []).includes('koszyki')) && dayItems.some(it => it.placeId === 'starka' && (it.altPlaceIds || []).includes('pod-wawelem')));
   const DOWS = ['mon','tue','wed','thu','fri','sat','sun'];
   // S6: shopping, opera, philharmonic + real shopping list
-  const S6 = ['shop-8a','arkadia','galeria-mokotow','wars-sawa-junior','chmielna','nowy-swiat','teatr-wielki','filharmonia'];
+  const S6 = ['shop-8a','arkadia','galeria-mokotow','wars-sawa-junior','chmielna','nowy-swiat'];
   check('S6 all 8 shopping/event places exist', S6.every(id => P[id]));
   check('S6 shopping list is real (no demo), every placeId valid', D.shopping.length >= 5 && D.shopping.every(s => !/דמה/.test(s.title) && (!s.placeId || P[s.placeId])) && ['ipl','perfume','coat'].every(id => D.shopping.some(s => s.id === id)));
   check('S6 IPL + perfume point to Złote Tarasy, coat to 8a.pl', D.shopping.find(s => s.id === 'ipl').placeId === 'zlote-tarasy' && D.shopping.find(s => s.id === 'perfume').placeId === 'zlote-tarasy' && D.shopping.find(s => s.id === 'coat').placeId === 'shop-8a');
   check('S6 stores closed on holiday 6.1 and Sunday 10.1', ['zlote-tarasy','shop-8a','arkadia','galeria-mokotow','wars-sawa-junior'].every(id => (P[id].hoursExceptions || {})['2027-01-06'] === 'closed' && (P[id].hoursExceptions || {})['2027-01-10'] === 'closed'));
-  check('S6 opera/philharmonic marked undecided (⏳)', ['teatr-wielki','filharmonia'].every(id => /⏳/.test(P[id].summary)));
+  check('no concerts/shows (AFIK 15.12)', !P['teatr-wielki'] && !P['filharmonia'] && !D.days.some(d => d.items.some(it => /קונצרט|טוסקה|אופרה/.test(it.title + ' ' + (it.note || '')))));
   const partialH = D.places.filter(p => p.hours && !p.hours.all && DOWS.some(k => p.hours[k] == null)).map(p => p.id);
   check('every place with hours covers all 7 days (no silent "closed")', !partialH.length, partialH.join(','));
   // ---- stage 7: real meeting points + plan B
