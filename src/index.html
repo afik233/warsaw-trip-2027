@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ורשה 2027</title>
+<meta name="theme-color" content="#f6f4ef" id="metaTheme">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ורשה 2027">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+:root{
+  --bg:#f6f4ef; --card:#ffffff; --text:#1b1b1b; --muted:#5d5d5d; --line:#e3dfd6;
+  --accent:#9b2335; --accent-ink:#ffffff; --ok:#1f7a3a; --warn:#a15c00; --bad:#b3261e;
+  --chip:#ece8df; --chip-on:#1b1b1b; --chip-on-ink:#ffffff; --shadow:0 1px 3px rgba(0,0,0,.08);
+  --tab-h:4.4rem;
+}
+html[data-theme="dark"]{
+  --bg:#121212; --card:#1e1e1e; --text:#f2f2f2; --muted:#b4b4b4; --line:#333;
+  --accent:#ff8a8a; --accent-ink:#1b1b1b; --ok:#6fd08c; --warn:#ffb74d; --bad:#ff8a80;
+  --chip:#2a2a2a; --chip-on:#f2f2f2; --chip-on-ink:#121212; --shadow:none;
+}
+html{font-size:18px}
+html[data-size="l"]{font-size:21px}
+html[data-size="xl"]{font-size:24px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+main{padding:1rem 1rem calc(var(--tab-h) + 1.5rem + env(safe-area-inset-bottom));max-width:40rem;margin:0 auto;min-height:100vh}
+h1{font-size:1.5rem;margin:.2rem 0 .8rem;line-height:1.25}
+h2{font-size:1.15rem;margin:1.4rem 0 .6rem}
+h3{font-size:1.05rem;margin:.2rem 0}
+p{margin:.4rem 0}
+.muted{color:var(--muted)}
+.small{font-size:.85rem}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:.7rem 0;box-shadow:var(--shadow)}
+.card.hl{border-color:var(--accent);border-width:2px}
+.row{display:flex;gap:.6rem;align-items:center}
+.wrap{flex-wrap:wrap}
+.grow{flex:1;min-width:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:3rem;padding:.55rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.block{display:flex;width:100%}
+.btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.5rem,1fr));gap:.5rem;margin:.6rem 0}
+.chips{display:flex;gap:.45rem;overflow-x:auto;padding:.2rem 0 .5rem;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips.wrap{flex-wrap:wrap;overflow:visible}
+.chips.compact .chip{min-height:2.4rem;padding:.3rem .75rem;font-size:.9rem}
+.chip{flex:none;border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:.45rem .9rem;min-height:2.6rem;cursor:pointer;font-weight:600;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
+.badge{display:inline-block;font-size:.8rem;font-weight:700;border-radius:8px;padding:.1rem .5rem;background:var(--chip)}
+.badge.ok{color:var(--ok)} .badge.bad{color:var(--bad)} .badge.warn{color:var(--warn)}
+.list-link{display:block;text-decoration:none}
+.name-en{font-size:.85rem;color:var(--muted);direction:ltr;unicode-bidi:isolate;display:inline-block}
+.banner{background:var(--warn);color:#fff;padding:.5rem 1rem;text-align:center;font-weight:600;font-size:.9rem}
+html[data-theme="dark"] .banner{color:#121212}
+.banner.demo{background:var(--chip);color:var(--muted);font-size:.8rem;padding:.3rem 1rem;font-weight:500}
+input[type=search],input[type=number],input[type=text],select{width:100%;min-height:3rem;border:1px solid var(--line);border-radius:12px;padding:.5rem .8rem;background:var(--card)}
+label{font-weight:600;display:block;margin:.6rem 0 .2rem}
+.timeline{border-inline-start:3px solid var(--line);margin-inline-start:.4rem;padding-inline-start:.9rem}
+.tl-item{position:relative;margin:.2rem 0 .9rem}
+.tl-item::before{content:"";position:absolute;inset-inline-start:-1.42rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--line)}
+.tl-item.now::before{background:var(--accent)}
+.tl-item.past{opacity:.55}
+.tl-time{font-weight:700;direction:ltr;unicode-bidi:isolate}
+.countdown{font-size:1.6rem;font-weight:800;margin:.2rem 0}
+.big-num{font-size:2rem;font-weight:800;direction:ltr;unicode-bidi:isolate}
+table{width:100%;border-collapse:collapse}
+td{padding:.3rem 0;border-bottom:1px solid var(--line)}
+tr.today td{font-weight:800}
+.dish{display:flex;justify-content:space-between;gap:.6rem;padding:.45rem 0;border-bottom:1px solid var(--line)}
+.dish:last-child{border-bottom:0}
+.price{text-align:left;white-space:nowrap}
+.tabbar{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;height:var(--tab-h);text-decoration:none;font-size:.85rem;font-weight:600;color:var(--muted)}
+.tabbar a[aria-current="page"]{color:var(--accent)}
+.tabbar svg{width:1.6rem;height:1.6rem;margin-bottom:.15rem}
+.overlay{position:fixed;inset:0;background:#000;color:#fff;z-index:50;display:flex;flex-direction:column;padding:1.2rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));overflow:auto}
+.overlay.light{background:#fff;color:#000}
+.overlay .close{align-self:flex-start;background:#fff;color:#000;border:0;border-radius:12px;font-size:1.1rem;font-weight:700;min-height:3rem;padding:.4rem 1.2rem}
+.overlay.light .close{background:#000;color:#fff}
+.driver-text{direction:ltr;text-align:left;font-weight:800;line-height:1.2;margin:auto 0;word-break:break-word}
+.driver-name{font-size:2.6rem}
+.driver-addr{font-size:2.2rem;margin-top:1rem}
+.driver-phrase{font-size:1.3rem;font-weight:600;margin-top:1.4rem;opacity:.9}
+.waiter-list{direction:ltr;text-align:left}
+.waiter-list .w-item{font-size:1.6rem;font-weight:800;padding:.6rem 0;border-bottom:1px solid #ccc}
+.waiter-list .w-he{direction:rtl;text-align:right;font-size:1rem;font-weight:400;color:#555}
+.toast{position:fixed;bottom:calc(var(--tab-h) + 1rem + env(safe-area-inset-bottom));left:1rem;right:1rem;background:var(--text);color:var(--bg);padding:.8rem 1rem;border-radius:12px;z-index:40;text-align:center;font-weight:600}
+.empty{text-align:center;color:var(--muted);padding:2rem 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.tool-tile{display:flex;flex-direction:column;gap:.3rem;padding:1rem;min-height:6rem;text-decoration:none;font-weight:700}
+.tool-tile .ico{font-size:1.6rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.check{display:flex;align-items:center;gap:.8rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.check input{width:1.6rem;height:1.6rem;flex:none}
+.check.done .grow{text-decoration:line-through;color:var(--muted)}
+.del{border:0;background:none;color:var(--bad);font-weight:700;min-height:2.6rem;padding:0 .5rem;cursor:pointer}
+details{margin:.5rem 0}
+summary{cursor:pointer;font-weight:700;min-height:2.6rem;display:flex;align-items:center}
+.weather-row{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.3rem}
+.weather-day{flex:none;text-align:center;background:var(--chip);border-radius:12px;padding:.5rem .7rem;min-width:4.6rem}
+.weather-day.trip{outline:2px solid var(--accent)}
+</style>
+</head>
+<body>
+<div id="banners"></div>
+<main id="app" tabindex="-1"><p class="empty">טוען…</p></main>
+<nav class="tabbar" aria-label="ניווט ראשי">
+  <a href="#/now" data-tab="now"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>עכשיו</a>
+  <a href="#/days" data-tab="days"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>ימים</a>
+  <a href="#/places" data-tab="places"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>מקומות</a>
+  <a href="#/tools" data-tab="tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>כלים</a>
+</nav>
+<div id="overlay-root"></div>
+<script type="application/json" id="inline-data"></script>
+<script>
+"use strict";
+/* ===== Basics ===== */
+const APP_VERSION = "1.0.0";
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+let DATA = null, PLACES = {}, BOOKINGS = {};
+const DOW = ["sun","mon","tue","wed","thu","fri","sat"];
+const DOW_HE = ["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"];
+const CATS = {
+  restaurant:{he:"מסעדה",ico:"🍽️"}, cafe:{he:"בית קפה",ico:"☕"}, bakery:{he:"מאפייה",ico:"🥐"},
+  sweets:{he:"מתוקים",ico:"🍰"}, foodhall:{he:"מתחם אוכל",ico:"🍜"}, site:{he:"אתר",ico:"🏛️"},
+  museum:{he:"מוזיאון",ico:"🖼️"}, shopping:{he:"קניות",ico:"🛍️"}, hotel:{he:"מלון",ico:"🏨"},
+  transport:{he:"תחבורה",ico:"🚆"}
+};
+const catOf = p => CATS[p.category] || {he:"מקום",ico:"📍"};
+
+/* ===== Time (Warsaw wall clock) =====
+   Everything works in Warsaw local "wall time": {date:'YYYY-MM-DD', min:0..1439, dow:0..6, day:<days since epoch>}.
+   ?now=2027-01-07T14:00 simulates a Warsaw wall time (for checking). */
+const TZ = "Europe/Warsaw";
+const dayNum = d => { const [y,m,dd] = d.split("-").map(Number); return Math.round(Date.UTC(y, m-1, dd) / 86400000); };
+const dateFromNum = n => new Date(n * 86400000).toISOString().slice(0,10);
+const dowOf = d => new Date(dayNum(d) * 86400000).getUTCDay();
+const toMin = t => { const [h,m] = t.split(":").map(Number); return h*60 + m; };
+const fmtMin = m => { m = ((m % 1440) + 1440) % 1440; return String(Math.floor(m/60)).padStart(2,"0") + ":" + String(m%60).padStart(2,"0"); };
+function simulatedNow() {
+  const q = new URLSearchParams(location.search).get("now");
+  if (!q) return null;
+  const m = q.match(/^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}):(\d{2}))?$/);
+  return m ? { date: m[1], min: m[2] ? (+m[2])*60 + (+m[3]) : 600 } : null;
+}
+function wallParts(date) {
+  const f = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit", hourCycle:"h23" });
+  const p = {}; f.formatToParts(date).forEach(x => p[x.type] = x.value);
+  return { date: `${p.year}-${p.month}-${p.day}`, min: (+p.hour % 24)*60 + (+p.minute) };
+}
+function wall() {
+  const w = simulatedNow() || wallParts(new Date());
+  w.dow = dowOf(w.date); w.day = dayNum(w.date); w.abs = w.day*1440 + w.min;
+  return w;
+}
+const fmtDateHe = d => { const [y,m,dd] = d.split("-"); return `${DOW_HE[dowOf(d)]} ${+dd}.${+m}`; };
+function fmtDuration(mins) {
+  if (mins < 1) return "עכשיו";
+  if (mins < 60) return `${mins} דק'`;
+  const h = Math.floor(mins/60), m = mins % 60;
+  if (h >= 48) return `${Math.round(h/24)} ימים`;
+  return m ? `${h} ש' ו-${m} דק'` : `${h} ש'`;
+}
+
+/* ===== Opening hours ===== */
+function parseRanges(s) {
+  if (!s || s === "closed") return [];
+  return s.split(",").map(r => { const [a,b] = r.trim().split("-"); const o = toMin(a); let c = toMin(b); if (c <= o) c += 1440; return [o, c]; });
+}
+function hasHours(p) { return !!(p.hours && Object.keys(p.hours).length); }
+function rangesFor(p, date) {
+  if (p.hoursExceptions && p.hoursExceptions[date] != null) return parseRanges(p.hoursExceptions[date]);
+  const h = p.hours || {};
+  const key = DOW[dowOf(date)];
+  return parseRanges(h[key] != null ? h[key] : h.all);
+}
+function hoursText(p, date) {
+  if (p.hoursExceptions && p.hoursExceptions[date] != null) return p.hoursExceptions[date];
+  const h = p.hours || {}; const key = DOW[dowOf(date)];
+  return h[key] != null ? h[key] : (h.all || "");
+}
+/* returns {known, open, label, cls} */
+function openState(p, w) {
+  if (!hasHours(p)) return { known:false, open:false, label:"שעות לא ידועות", cls:"" };
+  const today = rangesFor(p, w.date);
+  if (today.some(r => r[0] === 0 && r[1] >= 1440)) {
+    // 24h today: check it is also 24h tomorrow-ish -> simply "open 24h"
+    if (today.length === 1 && today[0][1] === 1440) return { known:true, open:true, label:"פתוח 24 שעות", cls:"ok" };
+  }
+  const yest = rangesFor(p, dateFromNum(w.day - 1)).map(r => [r[0]-1440, r[1]-1440]);
+  const all = yest.concat(today);
+  const cur = all.find(r => w.min >= r[0] && w.min < r[1]);
+  if (cur) {
+    const left = cur[1] - w.min;
+    if (left <= 60) return { known:true, open:true, label:`נסגר בעוד ${left} דק'`, cls:"warn" };
+    return { known:true, open:true, label:`פתוח · עד ${fmtMin(cur[1])}`, cls:"ok" };
+  }
+  const later = today.filter(r => r[0] > w.min).sort((a,b) => a[0]-b[0])[0];
+  if (later) return { known:true, open:false, label:`סגור · נפתח ב-${fmtMin(later[0])}`, cls:"bad" };
+  for (let i = 1; i <= 7; i++) {
+    const d = dateFromNum(w.day + i); const r = rangesFor(p, d)[0];
+    if (r) return { known:true, open:false, label: i === 1 ? `סגור · נפתח מחר ב-${fmtMin(r[0])}` : `סגור · נפתח ב${fmtDateHe(d)} ${fmtMin(r[0])}`, cls:"bad" };
+  }
+  return { known:true, open:false, label:"סגור", cls:"bad" };
+}
+
+/* ===== Geo ===== */
+let GEO = store.get("lastGeo", null); // {lat,lon,ts}
+let geoState = "idle"; // idle | asking | ok | denied | unavailable
+function hav(a, b) {
+  const R = 6371000, toR = x => x * Math.PI / 180;
+  const dLat = toR(b.lat - a.lat), dLon = toR(b.lon - a.lon);
+  const s = Math.sin(dLat/2)**2 + Math.cos(toR(a.lat))*Math.cos(toR(b.lat))*Math.sin(dLon/2)**2;
+  return 2 * R * Math.asin(Math.sqrt(s));
+}
+function walkMinutes(m) { return Math.max(1, Math.round(m * 1.3 / 80)); } // ~4.8 km/h, streets ~30% longer than straight line
+function fmtDist(m) { return m < 1000 ? `${Math.round(m/10)*10} מ'` : `${(m/1000).toFixed(1)} ק"מ`; }
+function requestGeo() {
+  return new Promise(res => {
+    if (!navigator.geolocation) { geoState = "unavailable"; return res(null); }
+    geoState = "asking";
+    navigator.geolocation.getCurrentPosition(pos => {
+      GEO = { lat: pos.coords.latitude, lon: pos.coords.longitude, ts: Date.now() };
+      store.set("lastGeo", GEO); geoState = "ok"; res(GEO);
+    }, err => { geoState = err && err.code === 1 ? "denied" : "unavailable"; res(null); },
+    { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
+  });
+}
+function origin() {
+  if (GEO && Date.now() - GEO.ts < 30*60000) return { lat: GEO.lat, lon: GEO.lon, label: "ממך" };
+  const h = PLACES[DATA.hotel.placeId];
+  return h ? { lat: h.lat, lon: h.lon, label: "מהמלון" } : null;
+}
+
+/* ===== Links ===== */
+const telHref = p => "tel:" + String(p).replace(/[^\d+]/g, "");
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
+const localName = p => p.nameEn || p.nameLocal || "";
+function navLinks(p) {
+  const ll = `${p.lat},${p.lon}`;
+  const label = localName(p) || p.name;
+  return {
+    google: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(ll)}&travelmode=walking`,
+    googleSearch: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(label + ", " + (p.address || ""))}`,
+    waze: `https://waze.com/ul?ll=${encodeURIComponent(ll)}&navigate=yes`,
+    uber: "https://m.uber.com/ul/?action=setPickup&pickup=my_location" +
+      `&dropoff[latitude]=${p.lat}&dropoff[longitude]=${p.lon}` +
+      `&dropoff[nickname]=${encodeURIComponent(label)}&dropoff[formatted_address]=${encodeURIComponent(p.address || "")}`
+  };
+}
+function navButtons(p) {
+  if (p.lat == null || p.lon == null) return "";
+  const l = navLinks(p);
+  return `<div class="btns">
+    <a class="btn" href="${esc(l.google)}" target="_blank" rel="noopener" data-link="google">Google Maps</a>
+    <a class="btn" href="${esc(l.waze)}" target="_blank" rel="noopener" data-link="waze">Waze</a>
+    <a class="btn" href="${esc(l.uber)}" target="_blank" rel="noopener" data-link="uber">Uber</a>
+    <button class="btn primary" type="button" data-driver="${esc(p.id)}">הצג לנהג</button>
+  </div>`;
+}
+
+/* ===== Money ===== */
+const rate = () => DATA.meta.rate.ilsPerPln;
+const ils = pln => Math.round(pln * rate());
+const fmtIls = n => `₪${Math.round(n).toLocaleString("he-IL")}`;
+const fmtPln = n => `${(Math.round(n*100)/100).toLocaleString("pl-PL")} zł`;
+const priceHtml = pln => `<div class="price"><b>${fmtIls(ils(pln))}</b><div class="small muted ltr">(${fmtPln(pln)})</div></div>`;
+
+/* ===== Theme & size ===== */
+function sunTimes(dateStr, lat, lon) {
+  // NOAA approximation; returns {rise,set} in UTC minutes of that date
+  const n = dayNum(dateStr) - dayNum(dateStr.slice(0,4) + "-01-01") + 1;
+  const g = 2*Math.PI/365 * (n - 1);
+  const eqt = 229.18*(0.000075+0.001868*Math.cos(g)-0.032077*Math.sin(g)-0.014615*Math.cos(2*g)-0.040849*Math.sin(2*g));
+  const decl = 0.006918-0.399912*Math.cos(g)+0.070257*Math.sin(g)-0.006758*Math.cos(2*g)+0.000907*Math.sin(2*g)-0.002697*Math.cos(3*g)+0.00148*Math.sin(3*g);
+  const r = Math.PI/180;
+  const ha = Math.acos(Math.cos(90.833*r)/(Math.cos(lat*r)*Math.cos(decl)) - Math.tan(lat*r)*Math.tan(decl)) / r;
+  return { rise: 720 - 4*(lon + ha) - eqt, set: 720 - 4*(lon - ha) - eqt };
+}
+function warsawOffsetMin(dateStr) {
+  const d = new Date(dateStr + "T12:00:00Z");
+  const p = wallParts(d); return toMin(fmtMin(p.min)) - 720 + (dayNum(p.date) - dayNum(dateStr)) * 1440;
+}
+function isEvening(w) {
+  const c = DATA ? DATA.meta.cities.warsaw : { lat: 52.23, lon: 21.01 };
+  const s = sunTimes(w.date, c.lat, c.lon), off = warsawOffsetMin(w.date);
+  return w.min < s.rise + off || w.min >= s.set + off;
+}
+function applyTheme() {
+  const pref = store.get("theme", "auto");
+  const dark = pref === "dark" || (pref === "auto" && isEvening(wall()));
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  $("#metaTheme").setAttribute("content", dark ? "#121212" : "#f6f4ef");
+  document.documentElement.dataset.size = store.get("size", "m");
+}
+
+/* ===== Weather (saved for offline) ===== */
+const WCODE = {0:["בהיר","☀️"],1:["בהיר ברובו","🌤️"],2:["מעונן חלקית","⛅"],3:["מעונן","☁️"],45:["ערפל","🌫️"],48:["ערפל","🌫️"],51:["טפטוף","🌦️"],53:["טפטוף","🌦️"],55:["טפטוף","🌦️"],56:["טפטוף קופא","🌧️"],57:["טפטוף קופא","🌧️"],61:["גשם קל","🌧️"],63:["גשם","🌧️"],65:["גשם חזק","🌧️"],66:["גשם קופא","🌧️"],67:["גשם קופא","🌧️"],71:["שלג קל","🌨️"],73:["שלג","🌨️"],75:["שלג כבד","❄️"],77:["גרגרי שלג","🌨️"],80:["ממטרים","🌦️"],81:["ממטרים","🌧️"],82:["ממטרים חזקים","🌧️"],85:["ממטרי שלג","🌨️"],86:["ממטרי שלג","❄️"],95:["סופת רעמים","⛈️"],96:["סופת רעמים","⛈️"],99:["סופת רעמים","⛈️"]};
+let weatherLoading = false, weatherFailed = false;
+async function refreshWeather(force) {
+  const cached = store.get("weather", null);
+  if (!force && cached && Date.now() - cached.fetchedAt < 60*60000) return cached;
+  if (!navigator.onLine || weatherLoading) return cached;
+  weatherLoading = true;
+  try {
+    const c = DATA.meta.cities;
+    const keys = Object.keys(c);
+    const url = "https://api.open-meteo.com/v1/forecast?latitude=" + keys.map(k => c[k].lat).join(",") +
+      "&longitude=" + keys.map(k => c[k].lon).join(",") +
+      "&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Europe%2FWarsaw&forecast_days=16";
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 12000);
+    const r = await fetch(url, { signal: ctl.signal }); clearTimeout(t);
+    if (!r.ok) throw new Error("weather " + r.status);
+    let j = await r.json(); if (!Array.isArray(j)) j = [j];
+    if (j.length !== keys.length || j.some(x => !x || x.error || !x.daily || !Array.isArray(x.daily.time))) throw new Error("weather bad payload");
+    const out = { fetchedAt: Date.now(), cities: {} };
+    keys.forEach((k, i) => out.cities[k] = j[i]);
+    store.set("weather", out); weatherFailed = false; return out;
+  } catch (e) { weatherFailed = true; return cached; } finally { weatherLoading = false; }
+}
+function weatherCard(cityKey, highlightDate) {
+  const wx = store.get("weather", null);
+  const city = DATA.meta.cities[cityKey];
+  if (!wx || !wx.cities[cityKey]) return `<div class="card"><h3>מזג אוויר ב${esc(city.name)}</h3><p class="muted">${!navigator.onLine ? "אין קליטה ואין תחזית שמורה עדיין." : (weatherFailed ? "התחזית לא זמינה כרגע. ננסה שוב בפתיחה הבאה." : "טוען…")}</p></div>`;
+  const d = wx.cities[cityKey];
+  const age = Math.round((Date.now() - wx.fetchedAt) / 60000);
+  const cur = d.current ? `<div class="row"><span class="big-num">${Math.round(d.current.temperature_2m)}°</span><span>${(WCODE[d.current.weather_code]||["",""])[1]} ${esc((WCODE[d.current.weather_code]||["לא ידוע"])[0])}</span></div>` : "";
+  const days = (d.daily && d.daily.time || []).map((t, i) => {
+    const wc = WCODE[d.daily.weather_code[i]] || ["", "❔"];
+    const rain = d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[i] : null;
+    const inTrip = t >= DATA.meta.tripStart && t <= DATA.meta.tripEnd;
+    return `<div class="weather-day${t === highlightDate ? " trip" : ""}${inTrip ? "" : ""}"><div class="small">${esc(fmtDateHe(t))}</div><div>${wc[1]}</div><div class="ltr"><b>${Math.round(d.daily.temperature_2m_max[i])}°</b> / ${Math.round(d.daily.temperature_2m_min[i])}°</div>${rain != null ? `<div class="small muted">☔ ${rain}%</div>` : ""}</div>`;
+  }).join("");
+  const tripCovered = d.daily && d.daily.time && d.daily.time.includes(DATA.meta.tripStart);
+  return `<div class="card"><h3>מזג אוויר ב${esc(city.name)} עכשיו</h3>${cur}
+    <div class="weather-row" style="margin-top:.5rem">${days}</div>
+    <p class="small muted">${age < 2 ? "עודכן הרגע" : "עודכן לפני " + esc(fmtDuration(age))}${navigator.onLine ? "" : " · מוצג מידע שמור"}${tripCovered ? "" : " · תחזית לימי הטיול תופיע כשנתקרב (עד 16 יום קדימה)"}</p></div>`;
+}
+
+/* ===== Data loading ===== */
+async function loadData() {
+  const inline = $("#inline-data");
+  if (inline && inline.textContent.trim().startsWith("{")) return JSON.parse(inline.textContent);
+  try {
+    const r = await fetch("data.json", { cache: "no-cache" });
+    if (r.ok) { const d = await r.json(); store.set("tripData", d); return d; }
+  } catch (e) {}
+  const c = store.get("tripData", null);
+  if (c) return c;
+  throw new Error("no-data");
+}
+function indexData() {
+  PLACES = {}; BOOKINGS = {};
+  DATA.places.forEach(p => PLACES[p.id] = p);
+  DATA.bookings.forEach(b => BOOKINGS[b.id] = b);
+}
+
+/* ===== Small render helpers ===== */
+function placeTitle(p, tag = "h3") {
+  const en = localName(p);
+  return `<${tag}>${esc(p.name)}${en ? ` <span class="name-en">${esc(en)}</span>` : ""}</${tag}>`;
+}
+function placeCard(p, w, extra = "") {
+  const st = openState(p, w), o = origin();
+  const dist = o && p.lat != null ? hav(o, p) : null;
+  return `<a class="card list-link" href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}">
+    ${placeTitle(p)}
+    <div class="row wrap small" style="margin-top:.3rem">
+      <span>${catOf(p).ico} ${esc(catOf(p).he)}</span>
+      ${p.area ? `<span class="muted">· ${esc(p.area)}</span>` : ""}
+      <span class="badge ${st.cls}">${esc(st.label)}</span>
+      ${dist != null ? (dist < 40 ? `<span class="muted">· ממש כאן</span>` : `<span class="muted">· ${fmtDist(dist)} ${o.label} (~${walkMinutes(dist)} דק' הליכה)</span>`) : ""}
+    </div>
+    <div class="row wrap small" style="margin-top:.3rem">
+      ${p.familyOk ? `<span class="badge ok">מתאים לאמא ונועם</span>` : (p.familyOk === false ? `<span class="badge bad">לא מתאים לאמא ונועם</span>` : "")}
+      ${p.indoor === false ? `<span class="badge">בחוץ</span>` : ""}
+      ${extra}
+    </div>
+  </a>`;
+}
+function toast(msg) {
+  const t = document.createElement("div"); t.className = "toast"; t.setAttribute("role","status"); t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 2600);
+}
+
+/* ===== Screen: Now ===== */
+function tripDay(w) { return DATA.days.find(d => d.date === w.date); }
+function itemAbs(day, t) { return dayNum(day.date)*1440 + toMin(t); }
+function findCurrentNext(w) {
+  const all = [];
+  DATA.days.forEach(d => d.items.forEach(it => all.push({ day: d, it, start: itemAbs(d, it.time), end: it.end ? itemAbs(d, it.end) : itemAbs(d, it.time) + 60 })));
+  all.sort((a,b) => a.start - b.start);
+  const current = all.find(x => w.abs >= x.start && w.abs < x.end) || null;
+  const next = all.find(x => x.start > w.abs) || null;
+  return { current, next };
+}
+function eventBlock(x, w, kind) {
+  const p = x.it.placeId ? PLACES[x.it.placeId] : null;
+  const b = x.it.bookingId ? BOOKINGS[x.it.bookingId] : null;
+  const until = x.start - w.abs;
+  const o = origin();
+  const dist = p && o ? hav(o, p) : null;
+  let when = "";
+  if (kind === "next") when = `<p class="countdown">בעוד ${esc(fmtDuration(until))}</p>`;
+  else when = `<p class="small muted">עד <span class="ltr">${esc(x.it.end || "")}</span></p>`;
+  return `<div class="card ${kind === "next" ? "hl" : ""}">
+    <div class="small muted">${kind === "next" ? "הבא בתור" : "עכשיו"} · ${esc(fmtDateHe(x.day.date))} · <span class="ltr">${esc(x.it.time)}</span></div>
+    <h2 style="margin:.3rem 0">${esc(x.it.title)}</h2>
+    ${when}
+    ${p ? `<a href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}"><b>${esc(p.name)}</b>${localName(p) ? ` <span class="name-en">${esc(localName(p))}</span>` : ""}</a>
+      <p class="small muted">${esc(p.address || "")}</p>
+      ${dist != null && kind === "next" ? `<p>⏱️ זמן הגעה ברגל ${o.label}: ~${walkMinutes(dist)} דק' (${fmtDist(dist)}, הערכה בקו אווירי)</p>` : ""}` : ""}
+    ${x.it.note ? `<p class="small">${esc(x.it.note)}</p>` : ""}
+    ${b ? `<p class="small">📋 הזמנה: <b class="ltr">${esc(b.ref || "")}</b>${b.people ? ` · ${b.people} אנשים` : ""}</p>` : ""}
+    ${p && kind === "next" ? navButtons(p) : ""}
+  </div>`;
+}
+function renderNow() {
+  const w = wall();
+  const start = dayNum(DATA.meta.tripStart), end = dayNum(DATA.meta.tripEnd);
+  let html = "";
+  if (w.day < start) {
+    const n = start - w.day;
+    html += `<h1>עוד ${n === 1 ? "יום אחד" : n + " ימים"} לוורשה ✈️</h1>`;
+    const d0 = DATA.days[0];
+    html += `<div class="card"><h3>יום ראשון: ${esc(d0.title)}</h3><p class="small muted">${esc(fmtDateHe(d0.date))}</p>
+      ${d0.items.slice(0,4).map(it => `<p><span class="tl-time">${esc(it.time)}</span> · ${esc(it.title)}</p>`).join("")}
+      <a class="btn block" href="#/days/${d0.date}">לכל התוכנית</a></div>`;
+    html += weatherCard("warsaw");
+  } else if (w.day > end) {
+    html += `<h1>הטיול הסתיים 🏠</h1><p class="muted">אפשר עדיין לעיין בימים ובמקומות.</p>`;
+  } else {
+    const today = tripDay(w);
+    html += `<h1>${esc(fmtDateHe(w.date))}${today ? ` · ${esc(today.title)}` : ""}</h1>`;
+    html += `<p class="muted small">השעה בפולין: <span class="ltr">${fmtMin(w.min)}</span></p>`;
+    const { current, next } = findCurrentNext(w);
+    if (current) html += eventBlock(current, w, "current");
+    if (next && next.day.date === w.date) html += eventBlock(next, w, "next");
+    else if (next) html += `<div class="card"><p>להיום זהו 🌙 מחר: <b>${esc(next.it.title)}</b> ב-<span class="ltr">${esc(next.it.time)}</span></p><a class="btn block" href="#/days/${next.day.date}">לתוכנית של מחר</a></div>`;
+    else html += `<div class="card"><p>אין עוד אירועים בטיול.</p></div>`;
+    html += weatherCard(today ? today.city : "warsaw", w.date);
+  }
+  const hotel = PLACES[DATA.hotel.placeId];
+  html += `<h2>מהיר</h2><div class="btns">
+    ${hotel ? `<button class="btn" type="button" data-driver="${esc(hotel.id)}">🏨 כתובת המלון לנהג</button>` : ""}
+    <button class="btn" type="button" data-sweet="1">🍰 בא לי משהו מתוק</button>
+    <a class="btn" href="#/tools/emergency">🆘 חירום</a>
+    <a class="btn" href="#/tools/convert">₪ ↔ zł</a>
+  </div>`;
+  return html;
+}
+
+/* ===== Screen: Days ===== */
+function renderDays(date) {
+  const w = wall();
+  const d = DATA.days.find(x => x.date === date) ||
+    DATA.days.find(x => x.date === w.date) || DATA.days[0];
+  let html = `<h1>ימים</h1><div class="chips" role="tablist">` + DATA.days.map(x =>
+    `<a class="chip" role="tab" href="#/days/${x.date}" aria-pressed="${x.date === d.date}" style="text-decoration:none">${esc(fmtDateHe(x.date))}</a>`).join("") + `</div>`;
+  html += `<h2 style="margin-top:.6rem">${esc(d.title)}</h2><p class="small muted">${esc(DATA.meta.cities[d.city] ? DATA.meta.cities[d.city].name : "")}</p>`;
+  const { current } = findCurrentNext(w);
+  html += `<div class="timeline">` + d.items.map(it => {
+    const p = it.placeId ? PLACES[it.placeId] : null;
+    const b = it.bookingId ? BOOKINGS[it.bookingId] : null;
+    const s = itemAbs(d, it.time), e = it.end ? itemAbs(d, it.end) : s + 60;
+    const cls = current && current.it === it ? "now" : (e <= w.abs ? "past" : "");
+    return `<div class="tl-item ${cls}">
+      <div><span class="tl-time">${esc(it.time)}${it.end ? "–" + esc(it.end) : ""}</span>${cls === "now" ? ` <span class="badge ok">עכשיו</span>` : ""}</div>
+      <div><b>${esc(it.title)}</b></div>
+      ${p ? `<a href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}">${esc(p.name)}${localName(p) ? ` <span class="name-en">${esc(localName(p))}</span>` : ""}</a>` : ""}
+      ${b ? `<div class="small">📋 הזמנה <span class="ltr">${esc(b.ref || "")}</span></div>` : ""}
+      ${it.note ? `<div class="small muted">${esc(it.note)}</div>` : ""}
+    </div>`;
+  }).join("") + `</div>`;
+  const pb = d.planB || {};
+  const pbList = (arr) => (arr && arr.length) ? arr.map(x => {
+    const p = x.placeId ? PLACES[x.placeId] : null;
+    return `<p>• ${esc(x.title)}${p ? ` – <a href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}">${esc(p.name)}</a>` : ""}</p>`;
+  }).join("") : `<p class="muted small">אין תכנית ב' ליום הזה.</p>`;
+  html += `<h2>תכנית ב'</h2>
+    <details class="card"><summary>🌧️ אם יורד גשם</summary>${pbList(pb.rain)}</details>
+    <details class="card"><summary>😴 אם עייפים</summary>${pbList(pb.tired)}</details>`;
+  html += weatherCard(d.city, d.date);
+  return html;
+}
+
+/* ===== Screen: Places (search + filters) ===== */
+const normalize = s => String(s || "").toLowerCase()
+  .normalize("NFD").replace(/[̀-ͯ]/g, "")
+  .replace(/ł/g, "l").replace(/[֑-ׇ]/g, "")
+  .replace(/ם/g,"מ").replace(/ן/g,"נ").replace(/ץ/g,"צ").replace(/ף/g,"פ").replace(/ך/g,"כ")
+  .replace(/["'׳״`]/g, "").replace(/\s+/g, " ").trim();
+function haystack(p) {
+  if (p._hay) return p._hay;
+  const dishes = p.order ? [].concat(p.order.family || [], p.order.afikOnly || []).map(d => d.local + " " + d.he).join(" ") : "";
+  p._hay = normalize([p.name, p.nameEn, p.nameLocal, catOf(p).he, p.area, p.address, (p.tags || []).join(" "), p.summary, dishes,
+    p.familyOk ? "מתאים לאמא ונועם" : "", p.sweet ? "מתוק מתוקים קינוח" : "", p.indoor ? "מקורה" : ""].join(" "));
+  p._name = normalize([p.name, p.nameEn, p.nameLocal].join(" "));
+  return p._hay;
+}
+function searchScore(p, tokens) {
+  const hay = haystack(p);
+  let score = 0;
+  for (const t of tokens) {
+    if (!hay.includes(t)) return -1;
+    if (p._name.split(" ").some(w => w.startsWith(t))) score += 3;
+    else if (p._name.includes(t)) score += 2;
+    else score += 1;
+  }
+  return score;
+}
+let PF = store.get("placeFilters", { q: "", family: false, open: false, near: false, indoor: false, cat: "" });
+function filteredPlaces(w) {
+  const tokens = normalize(PF.q).split(" ").filter(Boolean);
+  const o = origin();
+  let list = DATA.places.map(p => ({ p, s: tokens.length ? searchScore(p, tokens) : 0 })).filter(x => x.s >= 0);
+  let hiddenUnknown = 0;
+  list = list.filter(({ p }) => {
+    if (PF.family && !p.familyOk) return false;
+    if (PF.indoor && !p.indoor) return false;
+    if (PF.cat && p.category !== PF.cat) return false;
+    if (PF.open) { const st = openState(p, w); if (!st.known) { hiddenUnknown++; return false; } if (!st.open) return false; }
+    return true;
+  });
+  if (PF.near && o) list.forEach(x => x.d = hav(o, x.p));
+  list.sort((a, b) => (PF.near && o) ? a.d - b.d : (b.s - a.s) || a.p.name.localeCompare(b.p.name, "he"));
+  return { list: list.map(x => x.p), hiddenUnknown };
+}
+function renderPlaces() {
+  const cats = [...new Set(DATA.places.map(p => p.category))];
+  return `<h1>מקומות</h1>
+    <label for="q" class="sr">חיפוש</label>
+    <input id="q" type="search" placeholder="חיפוש: שם, מנה, אזור, סוג…" value="${esc(PF.q)}" autocomplete="off" enterkeyhint="search">
+    <div class="chips wrap" style="margin-top:.6rem">
+      <button class="chip" type="button" data-f="family" aria-pressed="${PF.family}">בלי חזיר/פירות ים</button>
+      <button class="chip" type="button" data-f="open" aria-pressed="${PF.open}">פתוח עכשיו</button>
+      <button class="chip" type="button" data-f="near" aria-pressed="${PF.near}">בקרבתי</button>
+      <button class="chip" type="button" data-f="indoor" aria-pressed="${PF.indoor}">מקורה</button>
+    </div>
+    <label for="catSel" class="sr">סוג מקום</label>
+    <select id="catSel" style="margin-bottom:.6rem">
+      <option value="">כל הסוגים</option>
+      ${Object.keys(CATS).filter(c => cats.includes(c)).map(c => `<option value="${esc(c)}" ${PF.cat === c ? "selected" : ""}>${CATS[c].ico} ${esc(CATS[c].he)}</option>`).join("")}
+    </select>
+    <button class="btn primary block" type="button" data-sweet="1">🍰 בא לי משהו מתוק</button>
+    <div id="geoNote"></div>
+    <div id="results"></div>`;
+}
+function renderResults() {
+  const w = wall();
+  const { list, hiddenUnknown } = filteredPlaces(w);
+  const o = origin();
+  let note = "";
+  if (PF.near) {
+    if (geoState === "asking") note = `<p class="small muted">מאתר מיקום…</p>`;
+    else if (o && o.label === "מהמלון") note = `<p class="small muted">אין גישה למיקום – המרחקים מחושבים מהמלון.</p>`;
+  }
+  $("#geoNote").innerHTML = note;
+  $("#results").innerHTML =
+    `<div class="row"><p class="small muted grow" aria-live="polite">${list.length} מקומות${hiddenUnknown ? ` · ${hiddenUnknown} בלי שעות ידועות הוסתרו` : ""}</p>${anyFilter() ? `<button class="chip" type="button" id="clearFilters">ניקוי מסננים</button>` : ""}</div>` +
+    (list.length ? list.map(p => placeCard(p, w)).join("") : `<p class="empty">לא נמצא כלום. נסו לנקות מסננים.</p>`);
+}
+function savePF() { store.set("placeFilters", PF); }
+const anyFilter = () => !!(PF.q || PF.family || PF.open || PF.near || PF.indoor || PF.cat);
+
+/* ===== Sweet ===== */
+let lastSweet = null;
+function pickSweet() {
+  const w = wall(), o = origin();
+  const all = DATA.places.filter(p => p.sweet || p.category === "sweets");
+  if (!all.length) return null;
+  const today = tripDay(w);
+  const cityKey = today ? today.city : "warsaw";
+  const pool = all.filter(p => p.city === cityKey);
+  const base = pool.length ? pool : all;
+  const scored = base.map(p => {
+    const st = openState(p, w);
+    let s = st.open ? 100 : (st.known ? 0 : 40);
+    if (o) s -= Math.min(60, hav(o, p) / 100);
+    s += Math.random() * 25; // variety
+    if (lastSweet && p.id === lastSweet && base.length > 1) s -= 1000;
+    return { p, s };
+  }).sort((a,b) => b.s - a.s);
+  lastSweet = scored[0].p.id;
+  return scored[0].p;
+}
+function showSweet() {
+  const p = pickSweet();
+  if (!p) { toast("אין עדיין מקומות מתוקים ברשימה"); return; }
+  const w = wall();
+  openOverlay(`<div class="overlay light" role="dialog" aria-modal="true" aria-label="בא לי משהו מתוק">
+    <button class="close" type="button" data-close>✕ סגור</button>
+    <div style="margin:auto 0;direction:rtl">
+      <p style="font-size:1.3rem">🍰 מה דעתכם על…</p>
+      ${placeCard(p, w, (p.order && p.order.family && p.order.family[0]) ? `<span class="badge">לנסות: ${esc(p.order.family[0].he)}</span>` : "")}
+      <div class="btns"><button class="btn" type="button" data-sweet="1">🎲 עוד אחד</button><a class="btn primary" href="#/place/${encodeURIComponent(p.id)}">לדף המקום</a></div>
+    </div></div>`);
+}
+
+/* ===== Screen: Place ===== */
+function dishList(arr, emptyText) {
+  if (!arr || !arr.length) return `<p class="muted small">${esc(emptyText)}</p>`;
+  return arr.map(d => `<div class="dish"><div class="grow"><div><b>${esc(d.he)}</b></div><div class="small muted ltr" style="text-align:right">${esc(d.local)}</div></div>${d.pln != null ? priceHtml(d.pln) : ""}</div>`).join("");
+}
+function renderPlace(id) {
+  const p = PLACES[id];
+  if (!p) return `<h1>המקום לא נמצא</h1><a class="btn" href="#/places">חזרה למקומות</a>`;
+  const w = wall(), st = openState(p, w);
+  const b = p.bookingId ? BOOKINGS[p.bookingId] : DATA.bookings.find(x => x.placeId === p.id);
+  const web = safeUrl(p.website), menu = safeUrl(p.menuUrl);
+  let html = `<button class="btn" type="button" data-back>→ חזרה</button>
+    <div style="margin-top:.8rem">${placeTitle(p, "h1")}</div>
+    <div class="row wrap small"><span>${catOf(p).ico} ${esc(catOf(p).he)}</span>${p.area ? `<span class="muted">· ${esc(p.area)}</span>` : ""}<span class="badge ${st.cls}">${esc(st.label)}</span>${p.indoor === false ? `<span class="badge">בחוץ</span>` : (p.indoor ? `<span class="badge">מקורה</span>` : "")}</div>
+    ${p.summary ? `<p>${esc(p.summary)}</p>` : ""}
+    <p class="small muted ltr" style="text-align:right">${esc(p.address || "")}</p>
+    ${navButtons(p)}
+    <div class="btns">
+      ${p.phone ? `<a class="btn" href="${esc(telHref(p.phone))}" data-link="tel">📞 התקשר</a>` : ""}
+      ${web ? `<a class="btn" href="${esc(web)}" target="_blank" rel="noopener" data-link="web">🌐 אתר</a>` : ""}
+      ${menu ? `<a class="btn" href="${esc(menu)}" target="_blank" rel="noopener" data-link="menu">📄 תפריט מלא</a>` : ""}
+    </div>`;
+  if (b) html += `<div class="card hl"><h3>📋 ההזמנה שלנו</h3>
+      <p>${esc(fmtDateHe(b.date))} · <span class="ltr">${esc(b.time)}</span>${b.people ? ` · ${b.people} אנשים` : ""}</p>
+      ${b.ref ? `<p>מספר הזמנה: <b class="ltr">${esc(b.ref)}</b></p>` : ""}
+      ${b.note ? `<p class="small muted">${esc(b.note)}</p>` : ""}
+      <div class="btns">${b.phone ? `<a class="btn" href="${esc(telHref(b.phone))}" data-link="tel">📞 למקום</a>` : ""}${safeUrl(b.manageUrl) ? `<a class="btn" href="${esc(b.manageUrl)}" target="_blank" rel="noopener" data-link="manage">ניהול הזמנה</a>` : ""}</div></div>`;
+  if (p.order && ((p.order.family || []).length || (p.order.afikOnly || []).length)) {
+    html += `<h2>מה להזמין</h2>
+      <div class="card"><h3>✅ מתאים לאמא ונועם</h3>${dishList(p.order.family, "אין מנות מתאימות ברשימה.")}</div>
+      ${(p.order.afikOnly || []).length ? `<div class="card"><h3>🐷 לאפיק בלבד</h3>${dishList(p.order.afikOnly, "")}</div>` : ""}
+      <button class="btn primary block" type="button" data-waiter="${esc(p.id)}">🧾 להראות למלצר</button>`;
+  } else if (["restaurant","cafe","foodhall","bakery","sweets"].includes(p.category)) {
+    html += `<button class="btn block" type="button" data-waiter="${esc(p.id)}">🧾 משפטים למלצר</button>`;
+  }
+  if (hasHours(p)) {
+    const rows = [];
+    for (let i = 0; i < 7; i++) { const d = dateFromNum(w.day + i); const t = hoursText(p, d); rows.push(`<tr class="${i === 0 ? "today" : ""}"><td>${esc(fmtDateHe(d))}${i === 0 ? " (היום)" : ""}</td><td class="ltr" style="text-align:left">${t === "closed" ? "סגור" : esc(t === "00:00-24:00" ? "24 שעות" : t)}</td></tr>`); }
+    html += `<h2>שעות (שעון פולין)</h2><div class="card"><table>${rows.join("")}</table></div>`;
+  } else html += `<h2>שעות</h2><p class="muted">שעות לא ידועות – לבדוק לפני שהולכים.</p>`;
+  const usedIn = [];
+  DATA.days.forEach(d => { d.items.forEach(it => { if (it.placeId === p.id) usedIn.push(`<a href="#/days/${d.date}">${esc(fmtDateHe(d.date))} <span class="ltr">${esc(it.time)}</span> · ${esc(it.title)}</a>`); });
+    ["rain","tired"].forEach(k => ((d.planB||{})[k]||[]).forEach(x => { if (x.placeId === p.id) usedIn.push(`<a href="#/days/${d.date}">${esc(fmtDateHe(d.date))} · תכנית ב' (${k === "rain" ? "גשם" : "עייפות"})</a>`); })); });
+  if (usedIn.length) html += `<h2>בתוכנית</h2><div class="card">${usedIn.map(x => `<p>${x}</p>`).join("")}</div>`;
+  return html;
+}
+function showWaiter(id) {
+  const p = PLACES[id]; if (!p) return;
+  const dishes = p.order ? (p.order.family || []).concat(p.order.afikOnly || []) : [];
+  openOverlay(`<div class="overlay light" role="dialog" aria-modal="true" aria-label="להראות למלצר">
+    <button class="close" type="button" data-close>✕ סגור</button>
+    <div class="waiter-list" style="margin-top:1rem">
+      ${DATA.meta.waiterPhrases.map(ph => `<div class="w-item">${esc(ph.local)}<div class="w-he">${esc(ph.he)}</div></div>`).join("")}
+      ${dishes.length ? `<div class="w-item" style="border:0;font-size:1.1rem;margin-top:1rem">Poproszę:</div>` : ""}
+      ${dishes.map(d => `<div class="w-item">${esc(d.local)}<div class="w-he">${esc(d.he)}${(p.order.afikOnly||[]).includes(d) ? " · לאפיק בלבד" : ""}</div></div>`).join("")}
+    </div></div>`);
+}
+let wakeLock = null;
+async function keepAwake(on) {
+  try { if (on && "wakeLock" in navigator) wakeLock = await navigator.wakeLock.request("screen"); else if (!on && wakeLock) { await wakeLock.release(); wakeLock = null; } } catch (e) {}
+}
+function showDriver(id) {
+  const p = PLACES[id]; if (!p) return;
+  const nm = localName(p) || p.name;
+  openOverlay(`<div class="overlay" role="dialog" aria-modal="true" aria-label="הצג לנהג">
+    <button class="close" type="button" data-close>✕ סגור</button>
+    <div class="driver-text">
+      <div class="driver-name">${esc(nm)}</div>
+      <div class="driver-addr">${esc(p.address || "")}</div>
+      <div class="driver-phrase">Proszę nas zawieźć pod ten adres. Dziękuję!</div>
+    </div></div>`);
+  keepAwake(true);
+}
+function openOverlay(html) {
+  const root = $("#overlay-root");
+  root.innerHTML = html;
+  document.body.style.overflow = "hidden";
+  const c = root.querySelector("[data-close]"); if (c) c.focus();
+  if (!history.state || !history.state.overlay) history.pushState({ overlay: true }, "");
+}
+function closeOverlay(fromPop) {
+  const root = $("#overlay-root");
+  if (!root.innerHTML) return false;
+  root.innerHTML = ""; document.body.style.overflow = ""; keepAwake(false);
+  if (!fromPop && history.state && history.state.overlay) history.back();
+  return true;
+}
+
+/* ===== Screen: Tools ===== */
+function renderTools(sub) {
+  const back = `<a class="btn" href="#/tools">→ כלים</a>`;
+  if (!sub) return `<h1>כלים</h1><div class="grid2">
+    <a class="card tool-tile" href="#/tools/emergency"><span class="ico">🆘</span>חירום</a>
+    <a class="card tool-tile" href="#/tools/bookings"><span class="ico">📋</span>הזמנות</a>
+    <a class="card tool-tile" href="#/tools/convert"><span class="ico">💱</span>₪ ↔ זלוטי</a>
+    <a class="card tool-tile" href="#/tools/split"><span class="ico">🧮</span>חשבון וטיפ</a>
+    <a class="card tool-tile" href="#/tools/expenses"><span class="ico">💳</span>הוצאות ומי חייב</a>
+    <a class="card tool-tile" href="#/tools/shopping"><span class="ico">🛍️</span>רשימת קניות</a>
+    <a class="card tool-tile" href="#/tools/settings"><span class="ico">⚙️</span>תצוגה והתקנה</a>
+  </div>`;
+  if (sub === "emergency") {
+    const hotel = PLACES[DATA.hotel.placeId];
+    return `${back}<h1>חירום</h1>` + DATA.emergency.map(e => `<div class="card"><h3>${esc(e.label)}</h3>
+      <a class="btn primary block" href="${esc(telHref(e.phone))}" data-link="tel">📞 <span class="ltr">${esc(e.phone)}</span></a>
+      ${e.note ? `<p class="small muted">${esc(e.note)}</p>` : ""}</div>`).join("") +
+      (hotel ? `<div class="card"><h3>🏨 כתובת המלון</h3><p class="ltr" style="text-align:right">${esc(hotel.address)}</p>
+${navButtons(hotel)}</div>` : "");
+  }
+  if (sub === "bookings") {
+    const list = DATA.bookings.slice().sort((a,b) => (a.date + a.time).localeCompare(b.date + b.time));
+    return `${back}<h1>הזמנות</h1>` + (list.length ? list.map(b => { const p = PLACES[b.placeId]; return `<div class="card">
+      <div class="small muted">${esc(fmtDateHe(b.date))} · <span class="ltr">${esc(b.time)}</span></div>
+      <h3>${esc(b.title)}</h3>
+      ${b.ref ? `<p>מספר: <b class="ltr">${esc(b.ref)}</b>${b.people ? ` · ${b.people} אנשים` : ""}</p>` : ""}
+      ${b.note ? `<p class="small muted">${esc(b.note)}</p>` : ""}
+      <div class="btns">${p ? `<a class="btn" href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}">לדף המקום</a>` : ""}${b.phone ? `<a class="btn" href="${esc(telHref(b.phone))}" data-link="tel">📞 התקשר</a>` : ""}${safeUrl(b.manageUrl) ? `<a class="btn" href="${esc(b.manageUrl)}" target="_blank" rel="noopener" data-link="manage">ניהול</a>` : ""}</div></div>`; }).join("") : `<p class="empty">אין הזמנות עדיין.</p>`);
+  }
+  if (sub === "convert") return `${back}<h1>₪ ↔ זלוטי</h1><div class="card">
+      <label for="cvPln">זלוטי (zł)</label><input id="cvPln" type="number" inputmode="decimal" min="0" step="any" placeholder="0">
+      <label for="cvIls">שקלים (₪)</label><input id="cvIls" type="number" inputmode="decimal" min="0" step="any" placeholder="0">
+      <p class="small muted">שער: 1 zł = ₪${rate()} (${esc(DATA.meta.rate.source)}, ${esc(DATA.meta.rate.date.split("-").reverse().join("."))})</p></div>
+      <div class="card"><h3>טבלה מהירה</h3><table>${[5,10,20,50,100,200,500].map(n => `<tr><td class="ltr" style="text-align:right">${fmtPln(n)}</td><td><b>${fmtIls(n*rate())}</b></td></tr>`).join("")}</table></div>`;
+  if (sub === "split") {
+    const s = store.get("split", { total: "", tip: 10, people: 3 });
+    return `${back}<h1>חשבון וטיפ</h1><div class="card">
+      <label for="spTotal">סכום החשבון (zł)</label><input id="spTotal" type="number" inputmode="decimal" min="0" step="any" value="${esc(s.total)}" placeholder="0">
+      <label>טיפ</label><div class="chips">${[0,5,10,15].map(t => `<button class="chip" type="button" data-tip="${t}" aria-pressed="${s.tip === t}">${t}%</button>`).join("")}</div>
+      <label for="spPeople">כמה משלמים</label><input id="spPeople" type="number" inputmode="numeric" min="1" max="20" step="1" value="${esc(s.people)}">
+      <div id="spOut" style="margin-top:1rem"></div></div>
+      <div class="card small"><b>טוב לדעת:</b> בפולין טיפ של כ-10% מקובל במסעדה עם שירות. כשמשלמים במזומן ואומרים "dziękuję" בזמן התשלום, המלצר עלול להבין שהעודף נשאר לו. לפעמים יש "serwis" כלול בחשבון לקבוצות – כדאי לבדוק בחשבון.</div>`;
+  }
+  if (sub === "expenses") {
+    const ex = store.get("expenses", []);
+    const names = DATA.travelers.map(t => t.name);
+    const total = ex.reduce((a, e) => a + exIls(e), 0);
+    const st = settle(ex);
+    const draft = store.get("exDraftFor", names);
+    return `${back}<h1>הוצאות ומי חייב למי</h1>
+      <p class="small muted">טלפון אחד מנהל את החשבון: כל ההוצאות נרשמות כאן, בטלפון הזה בלבד.</p>
+      <div class="card hl"><h3>מי חייב למי</h3>
+        ${st.transfers.length ? st.transfers.map(t => `<p style="font-size:1.1rem">💸 <b>${esc(t.from)}</b> ${owesWord(t.from)} ל<b>${esc(t.to)}</b> <b>${fmtIls(t.ils)}</b> <span class="small muted ltr">(${fmtPln(Math.round(t.ils / rate()))})</span></p>`).join("") : `<p>${ex.length ? "✅ הכול מאוזן, אף אחד לא חייב" : "עוד אין הוצאות."}</p>`}
+        ${ex.length ? `<div class="btns"><a class="btn primary" href="${esc("https://wa.me/?text=" + encodeURIComponent(summaryText(ex, st)))}" target="_blank" rel="noopener" data-link="whatsapp" id="waShare">שליחה ל-WhatsApp</a><button class="btn" type="button" id="copySummary">העתקת סיכום</button></div>` : ""}
+      </div>
+      <div class="card"><div class="row"><div class="grow">סה"כ הוצאות</div><div class="big-num">${fmtIls(total)}</div></div>
+        ${ex.length ? `<table>${names.map(n => `<tr><td>${esc(n)}</td><td class="small">שילם/ה ${fmtIls(st.paid[n] || 0)}</td><td class="small">חלקו/ה ${fmtIls(st.share[n] || 0)}</td></tr>`).join("")}</table>` : ""}</div>
+      <form class="card" id="exForm" autocomplete="off">
+        <h3>הוצאה חדשה</h3>
+        <label for="exAmount">סכום</label>
+        <div class="row"><input id="exAmount" type="number" inputmode="decimal" min="0" step="any" required placeholder="0" class="grow">
+          <select id="exCur" style="width:6.5rem" aria-label="מטבע"><option value="PLN">zł</option><option value="ILS">₪</option></select></div>
+        <label for="exWhat">על מה</label><input id="exWhat" type="text" placeholder="למשל: ארוחת צהריים" maxlength="60">
+        <label for="exWho">מי שילם</label><select id="exWho">${names.map(n => `<option>${esc(n)}</option>`).join("")}</select>
+        <label>על מי ההוצאה</label>
+        <div class="chips wrap" id="exFor">${names.map(n => `<button class="chip" type="button" data-for="${esc(n)}" aria-pressed="${draft.includes(n)}">${esc(n)}</button>`).join("")}
+          <button class="chip" type="button" data-for-all="1">כולם</button></div>
+        <p class="small muted" id="exForHint"></p>
+        <button class="btn primary block" type="submit" style="margin-top:.8rem">הוספה</button>
+      </form>
+      <div class="card">${ex.length ? ex.slice().reverse().map(e => `<div class="dish"><div class="grow"><b>${esc(e.what || "הוצאה")}</b><div class="small muted">${esc(e.who)} שילם/ה · על: ${esc(forLabel(e))} · ${esc(new Date(e.ts).toLocaleDateString("he-IL", { day:"numeric", month:"numeric" }))}</div></div>
+        <div class="price"><b>${fmtIls(exIls(e))}</b>${e.cur === "PLN" ? `<div class="small muted ltr">(${fmtPln(e.amount)})</div>` : ""}</div>
+        <button class="del" type="button" data-del-ex="${esc(e.id)}" aria-label="מחיקה">מחק</button></div>`).join("") : `<p class="empty">עוד אין הוצאות.</p>`}</div>
+      <p class="small muted">חישוב בשקלים לפי שער ${rate()}. החובות מחושבים כך שיהיו כמה שפחות העברות.</p>`;
+  }
+  if (sub === "shopping") {
+    const done = store.get("shopDone", {}), custom = store.get("shopCustom", []);
+    const items = DATA.shopping.concat(custom.map(c => ({ ...c, custom: true })));
+    return `${back}<h1>רשימת קניות</h1><div class="card">` + (items.length ? items.map(it => {
+      const p = it.placeId ? PLACES[it.placeId] : null;
+      return `<div class="check ${done[it.id] ? "done" : ""}"><input type="checkbox" id="sh-${esc(it.id)}" data-shop="${esc(it.id)}" ${done[it.id] ? "checked" : ""}>
+        <label for="sh-${esc(it.id)}" class="grow" style="margin:0;font-weight:600">${esc(it.title)}${it.where || p ? `<div class="small muted" style="font-weight:400">${esc(it.where || "")}${p ? ` · ${esc(p.name)}` : ""}</div>` : ""}</label>
+        ${p ? `<a class="small" href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}">מקום</a>` : ""}
+        ${it.custom ? `<button class="del" type="button" data-del-shop="${esc(it.id)}">מחק</button>` : ""}</div>`;
+    }).join("") : `<p class="empty">הרשימה ריקה.</p>`) + `</div>
+      <form class="card" id="shForm" autocomplete="off"><label for="shNew">פריט חדש</label><input id="shNew" type="text" maxlength="60" required placeholder="מה לקנות?"><button class="btn primary block" type="submit" style="margin-top:.6rem">הוספה</button></form>
+      <p class="small muted">הסימונים נשמרים רק בטלפון הזה.</p>`;
+  }
+  if (sub === "settings") {
+    const th = store.get("theme", "auto"), sz = store.get("size", "m");
+    return `${back}<h1>תצוגה והתקנה</h1>
+      <div class="card"><h3>מצב תצוגה</h3><div class="chips">
+        <button class="chip" type="button" data-theme-set="auto" aria-pressed="${th === "auto"}">אוטומטי (כהה בערב)</button>
+        <button class="chip" type="button" data-theme-set="light" aria-pressed="${th === "light"}">בהיר</button>
+        <button class="chip" type="button" data-theme-set="dark" aria-pressed="${th === "dark"}">כהה</button></div>
+        <p class="small muted">באוטומטי: כהה מהשקיעה ועד הזריחה בוורשה.</p></div>
+      <div class="card"><h3>גודל טקסט</h3><div class="chips">
+        <button class="chip" type="button" data-size-set="m" aria-pressed="${sz === "m"}">רגיל</button>
+        <button class="chip" type="button" data-size-set="l" aria-pressed="${sz === "l"}">גדול</button>
+        <button class="chip" type="button" data-size-set="xl" aria-pressed="${sz === "xl"}">גדול מאוד</button></div></div>
+      <div class="card"><h3>התקנה בטלפון</h3>
+        <p><b>אייפון (Safari):</b> כפתור השיתוף ⬆️ ← "הוסף למסך הבית".</p>
+        <p><b>אנדרואיד (Chrome):</b> תפריט ⋮ ← "התקנת אפליקציה" / "הוספה למסך הבית".</p>
+        <button class="btn primary block" type="button" id="installBtn" ${deferredInstall ? "" : "hidden"}>התקנה עכשיו</button></div>
+      <div class="card small muted">גרסה ${APP_VERSION} · נתונים: ${esc(DATA.meta.dataVersion)}${location.protocol === "file:" ? " · עותק אופליין" : ""}
+        <br><button class="btn" type="button" id="refreshData" style="margin-top:.5rem">רענון נתונים ומזג אוויר</button></div>`;
+  }
+  return `<h1>לא נמצא</h1>${back}`;
+}
+function updateSplit() {
+  const s = store.get("split", { total: "", tip: 10, people: 3 });
+  const total = parseFloat($("#spTotal").value) || 0, people = Math.max(1, parseInt($("#spPeople").value, 10) || 1);
+  s.total = $("#spTotal").value; s.people = people; store.set("split", s);
+  const withTip = total * (1 + s.tip / 100), each = withTip / people;
+  $("#spOut").innerHTML = total ? `<div class="dish"><div class="grow">טיפ (${s.tip}%)</div>${priceHtml(total * s.tip / 100)}</div>
+    <div class="dish"><div class="grow">סה"כ לתשלום</div>${priceHtml(withTip)}</div>
+    <div class="dish"><div class="grow"><b>לכל אחד (${people})</b></div>${priceHtml(each)}</div>` : `<p class="muted small">הקלידו סכום.</p>`;
+}
+
+
+/* ===== Expenses: one phone keeps the books ===== */
+const exIls = e => e.cur === "PLN" ? e.amount * rate() : e.amount;
+const exFor = e => (e.for && e.for.length) ? e.for : DATA.travelers.map(t => t.name);
+function forLabel(e) {
+  const f = exFor(e), all = DATA.travelers.map(t => t.name);
+  if (f.length === all.length && all.every(n => f.includes(n))) return "כולם";
+  if (f.length === 1 && f[0] === e.who) return "אישי";
+  return f.join(", ");
+}
+const owesWord = n => { const t = DATA.travelers.find(x => x.name === n); return t && t.female ? "חייבת" : "חייב"; };
+function settle(ex) {
+  const names = DATA.travelers.map(t => t.name);
+  const paid = {}, share = {}, bal = {};
+  names.forEach(n => { paid[n] = 0; share[n] = 0; bal[n] = 0; });
+  ex.forEach(e => {
+    const v = Math.round(exIls(e) * 100), f = exFor(e).filter(n => n in bal);
+    if (!f.length || !(e.who in bal)) return;
+    paid[e.who] += v; bal[e.who] += v;
+    const base = Math.floor(v / f.length); let rest = v - base * f.length;
+    f.forEach(n => { const part = base + (rest-- > 0 ? 1 : 0); share[n] += part; bal[n] -= part; });
+  });
+  const debt = names.filter(n => bal[n] < 0).map(n => ({ n, v: -bal[n] })).sort((a,b) => b.v - a.v);
+  const cred = names.filter(n => bal[n] > 0).map(n => ({ n, v: bal[n] })).sort((a,b) => b.v - a.v);
+  const transfers = [];
+  let i = 0, j = 0;
+  while (i < debt.length && j < cred.length) {
+    const x = Math.min(debt[i].v, cred[j].v);
+    if (x >= 100) transfers.push({ from: debt[i].n, to: cred[j].n, ils: Math.round(x / 100) });
+    debt[i].v -= x; cred[j].v -= x;
+    if (debt[i].v < 1) i++; if (cred[j].v < 1) j++;
+  }
+  const toIls = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v / 100]));
+  return { transfers, paid: toIls(paid), share: toIls(share) };
+}
+function summaryText(ex, st) {
+  const lines = ["💰 הוצאות טיול ורשה – סיכום", ""];
+  lines.push(st.transfers.length ? "מי חייב למי:" : "הכול מאוזן ✅");
+  st.transfers.forEach(t => lines.push(`• ${t.from} ${owesWord(t.from)} ל${t.to} ₪${t.ils} (${Math.round(t.ils / rate())} zł)`));
+  lines.push("", `סה"כ הוצאות: ₪${Math.round(ex.reduce((a, e) => a + exIls(e), 0))}`, "", "פירוט:");
+  ex.forEach(e => lines.push(`- ${e.what || "הוצאה"}: ${e.cur === "PLN" ? `${e.amount} zł (₪${Math.round(exIls(e))})` : `₪${e.amount}`} · שילם/ה ${e.who} · על ${forLabel(e)}`));
+  lines.push("", `שער: 1 zł = ₪${rate()}`);
+  return lines.join("\n");
+}
+function updateForHint() {
+  const h = $("#exForHint"); if (!h) return;
+  const sel = [...document.querySelectorAll("[data-for][aria-pressed='true']")].map(b => b.dataset.for);
+  const who = $("#exWho").value;
+  h.textContent = !sel.length ? "צריך לבחור לפחות אחד" : (sel.length === 1 && sel[0] === who ? "הוצאה אישית – לא נכנסת לחובות" : (sel.length === DATA.travelers.length ? "מתחלק שווה בין כולם" : "מתחלק שווה בין: " + sel.join(", ")));
+}
+
+/* ===== Router ===== */
+let deferredInstall = null;
+function route() {
+  const h = location.hash.replace(/^#\/?/, "");
+  const [section, arg] = h.split("/").map(x => x ? decodeURIComponent(x) : x);
+  return { section: section || "now", arg };
+}
+function render() {
+  if (!DATA) return;
+  applyTheme();
+  const r = route();
+  const tab = r.section === "place" ? "places" : r.section;
+  document.querySelectorAll(".tabbar a").forEach(a => a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  let html;
+  switch (r.section) {
+    case "now": html = renderNow(); break;
+    case "days": html = renderDays(r.arg); break;
+    case "places": html = renderPlaces(); break;
+    case "place": html = renderPlace(r.arg); break;
+    case "tools": html = renderTools(r.arg); break;
+    default: html = `<h1>הדף לא נמצא</h1><a class="btn" href="#/now">למסך הראשי</a>`;
+  }
+  const app = $("#app");
+  app.innerHTML = html;
+  if (r.section === "places") renderResults();
+  if (r.section === "days") { const c = app.querySelector('.chip[aria-pressed="true"]'); if (c) c.scrollIntoView({ block: "nearest", inline: "center" }); }
+  if (r.section === "tools" && r.arg === "split") updateSplit();
+  if (r.section === "tools" && r.arg === "expenses") updateForHint();
+  renderBanners();
+}
+function renderBanners() {
+  let b = "";
+  if (!navigator.onLine) b += `<div class="banner" role="status">אין קליטה – מוצג מידע שמור</div>`;
+  const info = [];
+  if (DATA && DATA.meta.demo) info.push("נתוני דמה");
+  if (simulatedNow()) { const n = simulatedNow(); info.push(`זמן בדיקה: ${fmtDateHe(n.date)} ${fmtMin(n.min)}`); }
+  if (info.length) b += `<div class="banner demo">${esc(info.join(" · "))}</div>`;
+  $("#banners").innerHTML = b;
+}
+
+/* ===== Events ===== */
+document.addEventListener("click", e => {
+  const t = e.target.closest("button, a, input");
+  if (!t) return;
+  if (t.matches("[data-close]")) { closeOverlay(false); return; }
+  if (t.matches("[data-back]")) { if (navCount > 0) history.back(); else location.hash = "#/places"; return; }
+  if (t.dataset.driver) { showDriver(t.dataset.driver); return; }
+  if (t.dataset.waiter) { showWaiter(t.dataset.waiter); return; }
+  if (t.dataset.sweet) { showSweet(); return; }
+  if (t.closest("#overlay-root") && t.matches("a[href^='#/']")) { closeOverlay(true); history.replaceState(null, "", t.getAttribute("href")); render(); window.scrollTo(0,0); e.preventDefault(); return; }
+  if (t.dataset.f) {
+    const f = t.dataset.f; PF[f] = !PF[f]; savePF(); t.setAttribute("aria-pressed", PF[f]);
+    if (f === "near" && PF.near) { requestGeo().then(renderResults); }
+    renderResults(); return;
+  }
+  if (t.dataset.tip != null) { const s = store.get("split", { total:"", tip:10, people:3 }); s.tip = +t.dataset.tip; store.set("split", s);
+    document.querySelectorAll("[data-tip]").forEach(c => c.setAttribute("aria-pressed", +c.dataset.tip === s.tip)); updateSplit(); return; }
+  if (t.dataset.delEx) {
+    if (t.dataset.armed) { store.set("expenses", store.get("expenses", []).filter(x => x.id !== t.dataset.delEx)); render(); }
+    else { t.dataset.armed = "1"; t.textContent = "בטוח?"; setTimeout(() => { if (t.isConnected) { delete t.dataset.armed; t.textContent = "מחק"; } }, 3000); }
+    return;
+  }
+  if (t.dataset.for) { t.setAttribute("aria-pressed", t.getAttribute("aria-pressed") !== "true"); updateForHint(); return; }
+  if (t.dataset.forAll) { document.querySelectorAll("[data-for]").forEach(b => b.setAttribute("aria-pressed", "true")); updateForHint(); return; }
+  if (t.id === "copySummary") {
+    const ex = store.get("expenses", []); const txt = summaryText(ex, settle(ex));
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast("הסיכום הועתק – אפשר להדביק בוואטסאפ"), () => { window.prompt("העתיקו את הסיכום:", txt); });
+    return;
+  }
+  if (t.dataset.delShop) { store.set("shopCustom", store.get("shopCustom", []).filter(x => x.id !== t.dataset.delShop)); render(); return; }
+  if (t.dataset.themeSet) { store.set("theme", t.dataset.themeSet); render(); return; }
+  if (t.dataset.sizeSet) { store.set("size", t.dataset.sizeSet); render(); return; }
+  if (t.id === "installBtn" && deferredInstall) { deferredInstall.prompt(); deferredInstall = null; t.hidden = true; return; }
+  if (t.id === "clearFilters") { PF = { q: "", family: false, open: false, near: false, indoor: false, cat: "" }; savePF(); render(); return; }
+  if (t.id === "refreshData") { refreshAll(true).then(() => toast(navigator.onLine ? "עודכן" : "אין קליטה – נשאר המידע השמור")); return; }
+});
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.id === "exWho") { updateForHint(); return; }
+  if (t.id === "catSel") { PF.cat = t.value; savePF(); renderResults(); return; }
+  if (t.dataset.shop) { const d = store.get("shopDone", {}); d[t.dataset.shop] = t.checked; store.set("shopDone", d); t.closest(".check").classList.toggle("done", t.checked); }
+});
+document.addEventListener("input", e => {
+  const t = e.target;
+  if (t.id === "q") { PF.q = t.value; savePF(); renderResults(); }
+  if (t.id === "cvPln") { const v = parseFloat(t.value); $("#cvIls").value = isNaN(v) ? "" : (Math.round(v * rate() * 100) / 100); }
+  if (t.id === "cvIls") { const v = parseFloat(t.value); $("#cvPln").value = isNaN(v) ? "" : (Math.round(v / rate() * 100) / 100); }
+  if (t.id === "spTotal" || t.id === "spPeople") updateSplit();
+});
+document.addEventListener("submit", e => {
+  e.preventDefault();
+  if (e.target.id === "exForm") {
+    const amount = parseFloat($("#exAmount").value);
+    if (!(amount > 0)) { toast("צריך סכום"); return; }
+    const forList = [...document.querySelectorAll("[data-for][aria-pressed='true']")].map(b => b.dataset.for);
+    if (!forList.length) { toast("צריך לבחור על מי ההוצאה"); return; }
+    const ex = store.get("expenses", []);
+    ex.push({ id: "e" + Date.now().toString(36), ts: Date.now(), amount, cur: $("#exCur").value, what: $("#exWhat").value.trim(), who: $("#exWho").value, for: forList });
+    store.set("expenses", ex); store.set("exDraftFor", DATA.travelers.map(t => t.name)); render(); toast("נוסף");
+  }
+  if (e.target.id === "shForm") {
+    const v = $("#shNew").value.trim(); if (!v) return;
+    const c = store.get("shopCustom", []); c.push({ id: "c" + Date.now().toString(36), title: v }); store.set("shopCustom", c); render();
+  }
+});
+let navCount = 0;
+window.addEventListener("hashchange", () => { navCount++; closeOverlay(true); render(); window.scrollTo(0, 0); });
+window.addEventListener("popstate", () => { closeOverlay(true); });
+window.addEventListener("keydown", e => { if (e.key === "Escape") closeOverlay(false); });
+window.addEventListener("online", () => { renderBanners(); refreshAll(false); });
+window.addEventListener("offline", renderBanners);
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferredInstall = e; const b = $("#installBtn"); if (b) b.hidden = false; });
+document.addEventListener("visibilitychange", () => { if (!document.hidden && !$("#overlay-root").innerHTML && !isTyping()) render(); });
+const isTyping = () => document.activeElement && /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
+setInterval(() => { if (!document.hidden && !$("#overlay-root").innerHTML && !isTyping()) { const r = route(); if (r.section === "now" || r.section === "days") render(); else applyTheme(); } }, 60000);
+
+async function refreshAll(force) {
+  if (location.protocol.startsWith("http")) {
+    try { const r = await fetch("data.json", { cache: "no-cache" }); if (r.ok) { DATA = await r.json(); store.set("tripData", DATA); indexData(); } } catch (e) {}
+  }
+  await refreshWeather(force);
+  if (!$("#overlay-root").innerHTML && !isTyping()) render();
+}
+
+/* ===== Boot ===== */
+(async function boot() {
+  applyTheme();
+  try { DATA = await loadData(); }
+  catch (e) { $("#app").innerHTML = `<h1>אין נתונים</h1><p>צריך להתחבר לאינטרנט פעם אחת כדי לטעון את הטיול.</p>`; return; }
+  indexData();
+  if (!location.hash) history.replaceState(null, "", "#/now");
+  render();
+  refreshWeather(false).then(w => { if (!$("#overlay-root").innerHTML && !isTyping()) { const r = route(); if (r.section === "now" || r.section === "days") render(); } });
+  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+})();
+</script>
+</body>
+</html>
