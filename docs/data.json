@@ -1622,9 +1622,34 @@
         "גיבוי",
         "ערב"
       ],
-      "summary": "גיבוי בלי הזמנה, במלון. ערב בלבד 18:00–22:00. צדפות וסקאלופ – לא לאמא ונועם.",
+      "summary": "גיבוי בלי הזמנה, במסעדת המלון. ערב בלבד 18:00–22:00, יוקרתי. צדפות וסקאלופס – לא לאמא ונועם.",
       "hours": {
         "all": "18:00-22:00"
+      },
+      "order": {
+        "family": [
+          {
+            "local": "Fish Soup",
+            "he": "מרק דגים",
+            "pln": 58
+          },
+          {
+            "local": "Wild Mushroom Risotto",
+            "he": "ריזוטו פטריות יער",
+            "pln": 98
+          },
+          {
+            "local": "Duck Confit Pierogi",
+            "he": "\"פירוגי\" ברווז קונפי",
+            "pln": 68
+          },
+          {
+            "local": "Tuna Cheeks",
+            "he": "לחיי טונה",
+            "pln": 149
+          }
+        ],
+        "afikOnly": []
       }
     }
   ],
@@ -1648,6 +1673,289 @@
     }
   ],
   "menus": {
+    "anawa": {
+      "placeId": "anawa",
+      "source": "https://anawarestaurant.pl/en/dinner-menu/",
+      "checked": "2026-12-15",
+      "notes": [
+        "תפריט הערב (18:00–22:00) במסעדת המלון. מטבח פולני מודרני, יוקרתי.",
+        "סטייקים ונתחי \"קצבייה\" – רובם במחיר ל-100 ג'. לשאול כמה שוקל הנתח.",
+        "באתר אין קינוחים ותפריט היין נפרד – לא תורגמו."
+      ],
+      "sections": [
+        {
+          "he": "ראשונות",
+          "en": "Appetizers",
+          "items": [
+            {
+              "he": "לחם ביתי",
+              "en": "Homemade bread",
+              "local": "Homemade Bread",
+              "desc": "עם חמאה חומה ושמן קנולה",
+              "pln": 21,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "קוויאר אוסייטרה 30 ג'",
+              "en": "Antonius Oscietra caviar 5*, 30 g",
+              "local": "Antonius Oscietra Caviar",
+              "desc": "עם שמנת חמוצה, עירית ובריוש",
+              "pln": 395,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "צדפות ז'ילרדו (ליחידה)",
+              "en": "Gillardeau oysters (per piece)",
+              "local": "Gillardeau Oysters",
+              "desc": "עם לימון ורוטב מיניונט",
+              "pln": 32,
+              "tags": [
+                "seafood"
+              ]
+            },
+            {
+              "he": "טונה נא 120 ג'",
+              "en": "Tuna King Greg, 120 g",
+              "local": "Tuna King Greg",
+              "desc": "טרגון, צנונית וכוסברה",
+              "pln": 96,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "\"פירוגי\" סלק צעיר וגבינה מעושנת",
+              "en": "Young beets & smoked cheese \"pierogi\"",
+              "local": "Young Beets & Smoked Cheese Pierogi",
+              "desc": "כוסמת ירוקה, פסטו לוביסטיק ובצל ירוק",
+              "pln": 68,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "סקאלופס 170 ג'",
+              "en": "St. Jacob scallops, 170 g",
+              "local": "St. Jacob Scallops",
+              "desc": "קרם כרובית, גזר כבוש חריף ושמן וניל-אגוזי לוז עם קארי",
+              "pln": 89,
+              "tags": [
+                "seafood"
+              ]
+            },
+            {
+              "he": "אווז מפורק",
+              "en": "Pulled goose",
+              "local": "Pulled Goose",
+              "desc": "פירה ארטישוק ירושלמי, כרוב אדום ורוטב אווז בטימין",
+              "pln": 76
+            },
+            {
+              "he": "סלט קיסר עם עוף חופש",
+              "en": "Caesar salad with free-range chicken",
+              "local": "Caesar Salad with Free-Range Chicken",
+              "desc": "רוטב צלפים ואנשובי, פקורינו, חסה רומית וקרוטונים",
+              "pln": 74,
+              "tags": [
+                "fish"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "מרקים",
+          "en": "Soups",
+          "items": [
+            {
+              "he": "קרם פטריות יער",
+              "en": "Wild mushroom velouté",
+              "local": "Wild Mushroom Velouté",
+              "pln": 41,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "מרק דגים",
+              "en": "Fish soup",
+              "local": "Fish Soup",
+              "desc": "עם סשימי משלושה דגים, כוסברה ועירית",
+              "pln": 58,
+              "tags": [
+                "fish"
+              ]
+            }
+          ]
+        },
+        {
+          "he": "עיקריות",
+          "en": "Main courses",
+          "items": [
+            {
+              "he": "\"פירוגי\" ברווז קונפי",
+              "en": "Duck confit \"pierogi\"",
+              "local": "Duck Confit Pierogi",
+              "desc": "רוטב בצל צלוי, עוגת דבש ואוכמניות אדומות",
+              "pln": 68
+            },
+            {
+              "he": "ריזוטו פטריות יער",
+              "en": "Wild mushroom risotto",
+              "local": "Wild Mushroom Risotto",
+              "desc": "צנוברים, רוזמרין פריך ושמן אגוזי לוז",
+              "pln": 98,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "לחיי טונה",
+              "en": "Tuna cheeks",
+              "local": "Tuna Cheeks",
+              "desc": "סלרי ותפו\"א עם ממרח סויה ופלפל מותסס, תפו\"א פריך ובר בלאן עם עירית",
+              "pln": 149,
+              "tags": [
+                "fish"
+              ]
+            },
+            {
+              "he": "סול (דובר) 100 ג'",
+              "en": "Dover sole, per 100 g",
+              "local": "Dover Sole",
+              "desc": "חמאת לובסטר, צלפים, עירית ושאלוט, תפו\"א בשמנת וסלט",
+              "pln": 98,
+              "tags": [
+                "fish",
+                "seafood"
+              ],
+              "note": "לבקש בלי חמאת לובסטר (bez masła z homara) – ואז מתאים לאמא ונועם"
+            },
+            {
+              "he": "חזה ברווז",
+              "en": "Duck breast",
+              "local": "Duck Breast",
+              "desc": "פירה גזר בחמאה חומה וג'ינג'ר, ריבה עם בייקון, דלעת וג'ינג'ר, רוטב ברווז וקפה קלוי",
+              "pln": 139,
+              "tags": [
+                "pork"
+              ],
+              "note": "יש בייקון בריבה – אפשר לבקש בלי (bez bekonu)"
+            },
+            {
+              "he": "אוכף טלה",
+              "en": "Lamb saddle",
+              "local": "Lamb Saddle",
+              "desc": "אפונה, פירה קישוא-בזיליקום-נענע ורוטב טלה עם זיתים וצלפים",
+              "pln": 210
+            }
+          ]
+        },
+        {
+          "he": "קצבייה וסטייקים",
+          "en": "Butcher experience & steaks",
+          "items": [
+            {
+              "he": "טרטר בקר עם תוספות מסורתיות",
+              "en": "Beef tartare with traditional condiments",
+              "local": "Beef Tartare",
+              "desc": "עירית, שאלוט, צלפים, חרדל, ביצת שליו לבקשה. כמהין טרי 28 zł לגרם",
+              "priceText": "מחיר לפי הנתח – לשאול"
+            },
+            {
+              "he": "פילה בקר פולני",
+              "en": "Polish beef tenderloin (Limousine)",
+              "local": "Polish Beef Tenderloin",
+              "pln": 89
+            },
+            {
+              "he": "פלאנק סטייק רוביה גאייגה (ל-100 ג')",
+              "en": "Beef flank, Rubia Gallega (per 100 g)",
+              "local": "Beef Flank",
+              "pln": 89
+            },
+            {
+              "he": "סטריפלוין פולני (ל-100 ג')",
+              "en": "Beef striploin, Limousine (per 100 g)",
+              "local": "Beef Striploin",
+              "pln": 79
+            },
+            {
+              "he": "אנטריקוט פולני 28 יום יישון (ל-100 ג')",
+              "en": "Polish ribeye, dry-aged 28 days (per 100 g)",
+              "local": "Polish Beef Ribeye",
+              "pln": 86
+            },
+            {
+              "he": "אנטריקוט אוסטרלי 21 יום יישון (ל-100 ג')",
+              "en": "Australian ribeye, dry-aged 21 days (per 100 g)",
+              "local": "Australian Beef Ribeye",
+              "pln": 68
+            },
+            {
+              "he": "פילה בקר (ל-100 ג')",
+              "en": "Beef tenderloin (per 100 g)",
+              "local": "Beef Tenderloin",
+              "pln": 75
+            },
+            {
+              "he": "טומהוק לשניים (כ-1.2 ק\"ג)",
+              "en": "Tomahawk steak for two (~1.2 kg)",
+              "local": "Tomahawk Steak",
+              "pln": 390
+            }
+          ]
+        },
+        {
+          "he": "תוספות ורטבים",
+          "en": "Sides & sauces",
+          "items": [
+            {
+              "he": "צ'יפס מטוגן בשומן בקר",
+              "en": "Beef tallow-fried French fries",
+              "local": "Beef Tallow-Fried French Fries",
+              "pln": 24
+            },
+            {
+              "he": "תפו\"א צלויים באש עם שמנת ובצל",
+              "en": "Fire-roasted potatoes, sour cream & onion",
+              "local": "Fire-Roasted Potatoes",
+              "pln": 24,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "תרד ופטריות בחמאה",
+              "en": "Spinach & mushrooms, butter emulsion",
+              "local": "Spinach & Mushrooms",
+              "pln": 24,
+              "tags": [
+                "veg"
+              ]
+            },
+            {
+              "he": "סלט עלים",
+              "en": "Mixed salad, herb dressing",
+              "local": "Mixed Salad",
+              "pln": 24,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "he": "רוטב לבחירה",
+              "en": "Sauce: green peppercorn / hollandaise / truffle jus",
+              "local": "Sauce",
+              "pln": 19
+            }
+          ]
+        }
+      ]
+    },
     "butchery": {
       "placeId": "butchery",
       "source": "https://butcheryandwine.pl/wp-content/uploads/2023/03/BW_Warszawa_menu.pdf",
