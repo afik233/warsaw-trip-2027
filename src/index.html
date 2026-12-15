@@ -267,6 +267,7 @@ function navLinks(p) {
       `&dropoff[nickname]=${encodeURIComponent(label)}&dropoff[formatted_address]=${encodeURIComponent(p.address || "")}`
   };
 }
+const WALK_MAX = 4000; // metres; beyond this a walking estimate is misleading
 function navButtons(p) {
   if (p.lat == null || p.lon == null) return "";
   const l = navLinks(p);
@@ -423,7 +424,7 @@ function placeCard(p, w, extra = "") {
       <span>${catOf(p).ico} ${esc(catOf(p).he)}</span>
       ${p.area ? `<span class="muted">· ${esc(p.area)}</span>` : ""}
       <span class="badge ${st.cls}">${esc(st.label)}</span>
-      ${dist != null ? (dist < 40 ? `<span class="muted">· ממש כאן</span>` : `<span class="muted">· ${fmtDist(dist)} ${o.label} (~${walkMinutes(dist)} דק' הליכה)</span>`) : ""}
+      ${dist != null ? (dist < 40 ? `<span class="muted">· ממש כאן</span>` : `<span class="muted">· ${fmtDist(dist)} ${o.label}${dist <= WALK_MAX ? ` (~${walkMinutes(dist)} דק' הליכה)` : ""}</span>`) : ""}
     </div>
     <div class="row wrap small" style="margin-top:.3rem">
       ${p.familyOk ? `<span class="badge ok">מתאים לאמא ונועם</span>` : (p.familyOk === false ? `<span class="badge bad">לא מתאים לאמא ונועם</span>` : "")}
@@ -478,7 +479,7 @@ function eventBlock(x, w, kind) {
     ${when}
     ${p ? `<a href="#/place/${encodeURIComponent(p.id)}" data-place-link="${esc(p.id)}"><b>${esc(p.name)}</b>${localName(p) ? ` <span class="name-en">${esc(localName(p))}</span>` : ""}</a>
       <p class="small muted">${esc(p.address || "")}</p>
-      ${dist != null && kind === "next" ? `<p>⏱️ זמן הגעה ברגל ${o.label}: ~${walkMinutes(dist)} דק' (${fmtDist(dist)}, הערכה בקו אווירי)</p>` : ""}` : ""}
+      ${dist != null && kind === "next" ? (dist <= WALK_MAX ? `<p>⏱️ זמן הגעה ברגל ${o.label}: ~${walkMinutes(dist)} דק' (${fmtDist(dist)}, הערכה בקו אווירי)</p>` : (dist <= 30000 ? `<p>🚕 ${fmtDist(dist)} ${o.label} – רחוק להליכה, עדיף מונית או תחבורה ציבורית</p>` : "")) : ""}` : ""}
     ${x.it.note ? `<p class="small">${esc(x.it.note)}</p>` : ""}
     ${b ? `<p class="small">📋 הזמנה: <b class="ltr">${esc(b.ref || "")}</b>${b.people ? ` · ${b.people} אנשים` : ""}</p>` : ""}
     ${p && kind === "next" ? navButtons(p) : ""}
