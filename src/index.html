@@ -730,7 +730,7 @@ function renderPlace(id) {
   }
   if (hasHours(p)) {
     const rows = [];
-    for (let i = 0; i < 7; i++) { const d = dateFromNum(w.day + i); const t = hoursText(p, d); rows.push(`<tr class="${i === 0 ? "today" : ""}"><td>${esc(fmtDateHe(d))}${i === 0 ? " (היום)" : ""}</td><td class="ltr" style="text-align:left">${t === "closed" ? "סגור" : esc(t === "00:00-24:00" ? "24 שעות" : t)}</td></tr>`); }
+    for (let i = 0; i < 7; i++) { const d = dateFromNum(w.day + i); const t = hoursText(p, d); rows.push(`<tr class="${i === 0 ? "today" : ""}"><td>${esc(fmtDateHe(d))}${i === 0 ? " (היום)" : ""}</td><td class="ltr" style="text-align:left">${t === "closed" ? "סגור" : esc(t === "00:00-24:00" ? "24 שעות" : t.split(",").join(" · "))}</td></tr>`); }
     html += `<h2>שעות (שעון פולין)</h2><div class="card"><table>${rows.join("")}</table></div>`;
   } else html += `<h2>שעות</h2><p class="muted">שעות לא ידועות – לבדוק לפני שהולכים.</p>`;
   const usedIn = [];
