@@ -1,5 +1,5 @@
 /* Service worker: app shell cache-first (refreshed in background), data.json network-first with cache fallback. */
-const VERSION = "a8187b6c0f";
+const VERSION = "4a88a2d8b7";
 const CACHE = "warsaw-trip-" + VERSION;
 const SHELL = ["./", "index.html", "data.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => {
